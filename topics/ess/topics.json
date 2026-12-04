@@ -1,0 +1,451 @@
+{
+  "schemaVersion": 1,
+  "version": "1.0.0",
+  "reviewedOn": "2026-12-04",
+  "publisher": "EduNinja",
+  "license": {
+    "id": "CC-BY-NC-4.0",
+    "url": "https://creativecommons.org/licenses/by-nc/4.0/"
+  },
+  "onlinePlanner": "https://eduninja.net/ib/ia-planner",
+  "boards": [
+    {
+      "subject": "ESS",
+      "edition": "first-2026",
+      "scope": "IB Environmental Systems and Societies individual investigation for the first-2026 course, SL and HL.",
+      "caveats": [
+        "Choose a specific environmental issue, a measurable question and an implemented or proposed strategy with a genuine tension between perspectives.",
+        "In secondary-data work, preview the data before committing and document dates, labels, units, selection rules and missing rows. Match comparisons in time or place and avoid causal claims from an association alone.",
+        "Use safe public access or documented permission. Avoid handling wildlife, waste or hazardous water and obtain approval for any people-related data."
+      ],
+      "sources": [
+        {
+          "id": "ess-guide",
+          "kind": "official",
+          "title": "IB ESS guide, first assessment 2026",
+          "url": "https://www.ibo.org/globalassets/new-structure/university-admission/pdfs/subject-guides/environmental-systems-societies-guide.pdf#page=126",
+          "note": "See the individual investigation and the strategy criterion. The 2026 examiner instructions identify the November 2025 update."
+        },
+        {
+          "id": "ess-examiner",
+          "kind": "official",
+          "title": "IB 2026 ESS examiner instructions",
+          "url": "https://ibpublishing.ibo.org/exinst/apps/exinst/index.html?chapter=5&doc=EX_instructions_2026_e&part=11",
+          "note": "Identifies the November 2025 update and the student-designed individual ESS investigation."
+        },
+        {
+          "id": "ess-strategy",
+          "kind": "official",
+          "title": "IB ESS teacher support material, strategy guidance (public mirror)",
+          "url": "https://img1.wsimg.com/blobby/go/6cfefa3c-838c-4214-82f4-762d73bd72ba/downloads/ESS.pdf?ver=1732270100644#page=64",
+          "note": "Clarifies that the topic can investigate the issue rather than test the solution itself. Students can discuss a relevant implemented or proposed strategy."
+        },
+        {
+          "id": "ess-lichen",
+          "kind": "example",
+          "title": "ESS assessed student work, roadside lichen investigation (teacher-hosted PDF)",
+          "url": "https://mrgsessclass.weebly.com/uploads/4/7/3/1/47319301/ia_example_1_marked.pdf",
+          "note": "Legacy student investigation that illustrates an environmental indicator and a field gradient. Use the 2026 guide for the current assessment criteria."
+        },
+        {
+          "id": "ess-quadrat",
+          "kind": "community",
+          "title": "ESS student discussion of field transects and quadrats",
+          "url": "https://www.reddit.com/r/IBO/comments/1l6yvw6",
+          "note": "A participant reported sampling biodiversity along an environmental gradient with quadrats."
+        },
+        {
+          "id": "ess-snow",
+          "kind": "community",
+          "title": "ESS student account of a proposed local snowfall investigation",
+          "url": "https://www.reddit.com/r/IBO/comments/twxnsv",
+          "note": "Students discussed organising a specific local question around meteorological records. The thread predates the 2026 guide."
+        },
+        {
+          "id": "ess-data",
+          "kind": "community",
+          "title": "ESS student discussion of equipment and secondary data",
+          "url": "https://www.reddit.com/r/IBO/comments/1m32nct",
+          "note": "Students describe faulty equipment and a fallback using historical records. Their opinions about assessment are anecdotal."
+        },
+        {
+          "id": "epa-water",
+          "kind": "data",
+          "title": "EPA and USGS Water Quality Portal",
+          "url": "https://waterqualitydata.epa.gov/",
+          "note": "Filter station records by site, period, medium and monitored characteristic. Check units, censoring and dates."
+        },
+        {
+          "id": "epa-air",
+          "kind": "data",
+          "title": "EPA AirData daily download",
+          "url": "https://www.epa.gov/outdoor-air-quality-data/download-daily-data",
+          "note": "Download monitor-level daily observations in US locations. Check comparable siting and instrument metadata."
+        },
+        {
+          "id": "ghcn",
+          "kind": "data",
+          "title": "NOAA Global Historical Climatology Network Daily",
+          "url": "https://www.ncei.noaa.gov/products/land-based-station/global-historical-climatology-network-daily",
+          "note": "Daily station temperature, precipitation, snowfall and snow-depth fields are available where recorded."
+        },
+        {
+          "id": "epa-green",
+          "kind": "data",
+          "title": "US EPA Green Infrastructure",
+          "url": "https://www.epa.gov/green-infrastructure",
+          "note": "Background on stormwater interventions. Pair with an actual local strategy and measured observations."
+        },
+        {
+          "id": "viirs",
+          "kind": "data",
+          "title": "Earth Observation Group VIIRS nighttime lights",
+          "url": "https://eogdata.mines.edu/products/vnl/",
+          "note": "Annual radiance composites and geographic/grid coverage. Check tile access and choose an area large enough for the resolution."
+        },
+        {
+          "id": "eia-grid",
+          "kind": "data",
+          "title": "EIA electricity grid monitor",
+          "url": "https://www.eia.gov/electricity/gridmonitor/",
+          "note": "US balancing-area hourly demand and other grid metrics. Confirm the series and its geographic scope before assigning an emissions factor."
+        },
+        {
+          "id": "noaa-tide",
+          "kind": "data",
+          "title": "NOAA CO-OPS observed water levels",
+          "url": "https://api.tidesandcurrents.noaa.gov/api/prod/",
+          "note": "The provider documents station, product, datum and interval parameters for water-level observations and predictions."
+        }
+      ],
+      "topics": [
+        {
+          "id": "less-mowing-and-more-flowering-plants",
+          "title": "Less mowing and more flowering plants",
+          "kind": "common",
+          "pick": true,
+          "question": "How do flowering-plant richness and floral cover differ between frequently mown and reduced-mowing plots within one park?",
+          "access": "Quadrat, camera and manager permission",
+          "data": "Survey matched plots using a fixed area, record flowers and cover by consistent identification categories, and obtain mowing dates.",
+          "analysis": "Compare plot-level richness and floral cover with matched differences and record habitat covariates.",
+          "check": "Find a documented mowing programme first. Compare pollinator habitat goals with recreation, access or sightline concerns.",
+          "sourceIds": [
+            "ess-quadrat"
+          ],
+          "variants": [
+            "Compare park margins versus formal lawns where a published plan sets different cutting regimes."
+          ]
+        },
+        {
+          "id": "roadside-trees-and-lichen-cover",
+          "title": "Roadside trees and lichen cover",
+          "kind": "common",
+          "pick": false,
+          "question": "How does observed lichen cover change across a road-distance gradient on a single host-tree species?",
+          "access": "Safe public footpaths and a printed grid",
+          "data": "Record distance, lichen cover, trunk aspect, bark features and canopy conditions at independently selected trees.",
+          "analysis": "Plot cover against distance and compare the relationship after matching trunk and habitat characteristics.",
+          "check": "Find a clean-air or traffic-management strategy and compare freight access with air-quality priorities. Lichen is an indicator, not a direct pollutant reading.",
+          "sourceIds": [
+            "ess-lichen",
+            "ess-quadrat"
+          ]
+        },
+        {
+          "id": "water-quality-upstream-and-downstream-of-a-land-use-boundary",
+          "title": "Water quality upstream and downstream of a land-use boundary",
+          "kind": "common",
+          "pick": false,
+          "question": "How do comparable nitrate measurements vary above and below one agricultural reach over shared sampling dates?",
+          "access": "Water Quality Portal or local monitoring CSV",
+          "data": "Identify paired sites in one watershed, then obtain nitrate, dates, reporting units and detection qualifiers.",
+          "analysis": "Compare same-date paired differences and explore their relationship with flow or recent rain where a comparable record is available.",
+          "check": "Verify overlapping dates and consistent nitrate units. Compare nutrient-buffer goals with farmers’ concern about loss of productive land.",
+          "sourceIds": [
+            "epa-water"
+          ]
+        },
+        {
+          "id": "urban-shade-and-ground-temperature",
+          "title": "Urban shade and ground temperature",
+          "kind": "common",
+          "pick": true,
+          "question": "How large is the surface-temperature difference between shaded and nearby unshaded locations of the same surface type?",
+          "access": "Infrared thermometer, safe routes and shade map",
+          "data": "Take paired surface readings on matching pavement, record local time and shade type across several independently selected sites.",
+          "analysis": "Estimate paired temperature differences by surface and time window, separating tree and built shade where possible.",
+          "check": "Find a real tree or shade programme and compare cooling goals against maintenance or space needs. Confirm what your thermometer actually measures.",
+          "sourceIds": []
+        },
+        {
+          "id": "waste-sorting-and-bin-placement",
+          "title": "Waste sorting and bin placement",
+          "kind": "common",
+          "pick": false,
+          "question": "How does the proportion of visibly misplaced items differ between labelled paired-bin stations and standalone bins on campus?",
+          "access": "Facilities permission and anonymous visual audit",
+          "data": "Collect category counts at several matched stations and comparable collection times without handling waste.",
+          "analysis": "Compare per-station contamination proportions and stratify by location or day.",
+          "check": "Protect privacy and verify what materials the hauler actually accepts. Compare easier sorting with custodial costs and workflow.",
+          "sourceIds": []
+        },
+        {
+          "id": "runoff-from-lawn-compacted-ground-and-paving",
+          "title": "Runoff from lawn, compacted ground and paving",
+          "kind": "common",
+          "pick": false,
+          "question": "How does infiltration rate differ between comparable planted and compacted soil patches on campus?",
+          "access": "Simple infiltration ring, water and site permission",
+          "data": "Measure infiltration over repeated positions with similar slope, antecedent moisture and soil conditions.",
+          "analysis": "Compare site-level rates and test whether any differences persist after excluding unusual sites.",
+          "check": "Obtain permission to test soil and choose an actual drainage strategy. Compare flood control priorities with access and space concerns.",
+          "sourceIds": [
+            "epa-green"
+          ]
+        },
+        {
+          "id": "local-snowfall-patterns",
+          "title": "Local snowfall patterns",
+          "kind": "common",
+          "pick": false,
+          "question": "How has the fraction of cool-season precipitation days recorded with snowfall changed at one station over an agreed period?",
+          "access": "NOAA station data and spreadsheet",
+          "data": "Download snowfall, temperature and precipitation, then use consistent dates and quality flags.",
+          "analysis": "Calculate seasonal fractions and estimate a trend with a sensitivity check for missing seasons.",
+          "check": "Find a concrete snow-reliability or water-storage adaptation and compare user priorities. Include the possibility of changes in station practice.",
+          "sourceIds": [
+            "ghcn",
+            "ess-snow"
+          ]
+        },
+        {
+          "id": "air-pollution-around-a-transport-policy",
+          "title": "Air pollution around a transport policy",
+          "kind": "common",
+          "pick": false,
+          "question": "Did typical daily NO₂ at a fixed station change around the introduction of a low-emission zone compared with a reference station?",
+          "access": "Monitoring downloads and a dated local policy source",
+          "data": "Use matched daily concentrations, matching seasonal windows and monitor metadata for both sites.",
+          "analysis": "Compare pre/post seasonal medians and the target-minus-reference gap, noting weather and unrelated traffic changes.",
+          "check": "A documented policy date and comparable stations are essential. Contrast public-health benefits with cost or access concerns for drivers and businesses.",
+          "sourceIds": [
+            "epa-air"
+          ]
+        },
+        {
+          "id": "food-waste-across-lunch-service-formats",
+          "title": "Food waste across lunch-service formats",
+          "kind": "common",
+          "pick": true,
+          "question": "How much edible plate waste per meal is associated with fixed versus selectable portions of one comparable school menu?",
+          "access": "Catering approval and anonymised weighed totals",
+          "data": "Obtain tray counts and aggregated kitchen-staff waste weights across several matched service days.",
+          "analysis": "Calculate waste per meal, compare by menu/day block and report variation across days.",
+          "check": "Find a portioning strategy in use or proposed. Compare food-waste savings with food choice and service-time constraints. Staff should handle waste.",
+          "sourceIds": []
+        },
+        {
+          "id": "campus-electricity-during-school-breaks",
+          "title": "Campus electricity during school breaks",
+          "kind": "common",
+          "pick": false,
+          "question": "How does weekday evening electricity use differ between school nights and holiday periods within one metered building?",
+          "access": "Facilities approval and building-level interval data",
+          "data": "Request anonymised hourly load with dates, occupancy schedule and exterior temperature if available.",
+          "analysis": "Compare evening loads across matched temperature or weekday groups and estimate the recurring demand difference.",
+          "check": "Confirm meter granularity. Compare a real shutdown or scheduling plan with ventilation, security or after-hours access needs.",
+          "sourceIds": []
+        },
+        {
+          "id": "water-temperature-and-stream-shade",
+          "title": "Water temperature and stream shade",
+          "kind": "common",
+          "pick": false,
+          "question": "How do stream temperatures at shaded and exposed public-access points differ at comparable times?",
+          "access": "Shore-access sites and thermometer or monitoring records",
+          "data": "Gather repeated paired readings from safe access points or matched archive stations, plus shade and flow observations.",
+          "analysis": "Compare paired differences and examine how time and flow may explain the spread.",
+          "check": "Stay on the bank. Find a documented riparian planting or shade strategy, and discuss land access and maintenance constraints.",
+          "sourceIds": [
+            "epa-water"
+          ]
+        },
+        {
+          "id": "performance-of-existing-rain-gardens",
+          "title": "Performance of existing rain gardens",
+          "kind": "less-common",
+          "pick": false,
+          "question": "How does time to visible drainage after comparable storms differ across established public rain gardens with different maintenance histories?",
+          "access": "Safe observation routes, storm records and site notes",
+          "data": "Observe water presence or photographed water depth from the perimeter and gather rainfall and maintenance dates.",
+          "analysis": "Compare event-level drainage times where storms are comparable and discuss design differences.",
+          "check": "Verify managers maintain documentation. Contrast flood-control ambition with upkeep burden; do not enter drainage features.",
+          "sourceIds": [
+            "epa-green"
+          ]
+        },
+        {
+          "id": "night-lighting-near-dark-corridors",
+          "title": "Night lighting near dark corridors",
+          "kind": "less-common",
+          "pick": true,
+          "question": "Did annual satellite-observed radiance change relative to reference areas around a documented lighting retrofit near a protected corridor?",
+          "access": "VIIRS annual composites, public lighting policy and basic GIS",
+          "data": "Download same-product annual composites for a pre/post window and select nonoverlapping matched zones large enough for the grid resolution.",
+          "analysis": "Calculate zone-level median radiance and compare its change with a reference area, then repeat after excluding brightly lit arterial sites.",
+          "check": "A single small park is below the useful spatial scale. Compare ecological dark-corridor goals with the lighting needs cited by residents or road managers.",
+          "sourceIds": [
+            "viirs"
+          ]
+        },
+        {
+          "id": "seasonal-emission-estimates-from-shifting-school-loads",
+          "title": "Seasonal emission estimates from shifting school loads",
+          "kind": "less-common",
+          "pick": false,
+          "question": "How much could a planned load shift change school electricity-related emissions under alternative grid factor assumptions?",
+          "access": "Building interval data and published locally relevant factors",
+          "data": "Obtain flexible load assumptions, interval use and matching regional time-varying factors, if available.",
+          "analysis": "Compute a scenario range with alternative timings and test assumptions about the fraction of flexible load.",
+          "check": "If only annual emissions factors exist, omit the shifting claim. Discuss school operations versus climate benefits.",
+          "sourceIds": [
+            "eia-grid"
+          ]
+        },
+        {
+          "id": "feeding-wildlife-and-urban-pond-litter",
+          "title": "Feeding wildlife and urban pond litter",
+          "kind": "less-common",
+          "pick": true,
+          "question": "How does visible food and packaging litter density differ around pond access points with and without feeding restrictions?",
+          "access": "Public observations, map and area measurement",
+          "data": "Sample comparable shoreline segments after matching season and approximate visitor pressure with anonymous counts.",
+          "analysis": "Calculate density per sampled length, compare across independent segments and check visitor pressure as an alternative explanation.",
+          "check": "Check signage and restrictions are real. Contrast visitor enjoyment with habitat impacts and cleaning costs. Avoid contact with wildlife.",
+          "sourceIds": []
+        },
+        {
+          "id": "high-tide-closures-at-a-coastal-access-point",
+          "title": "High-tide closures at a coastal access point",
+          "kind": "less-common",
+          "pick": false,
+          "question": "How often would a documented proposed access-height threshold have been exceeded at a nearby tide gauge in two comparable recent years?",
+          "access": "NOAA water-level records and a dated coastal-access plan",
+          "data": "Download observed hourly levels and match the plan’s elevation threshold to the gauge datum with a documented conversion.",
+          "analysis": "Calculate exceedance duration and seasonal frequency, then test sensitivity to plausible uncertainty in elevation.",
+          "check": "A distant gauge or unmatched datum can mislead. Compare road/access reliability with the coastal habitat or shoreline space affected by the adaptation.",
+          "sourceIds": [
+            "noaa-tide"
+          ]
+        },
+        {
+          "id": "uneven-distribution-of-electric-bus-benefits",
+          "title": "Uneven distribution of electric bus benefits",
+          "kind": "less-common",
+          "pick": false,
+          "question": "Are routes selected for an actual electric-bus rollout the same routes with the highest diesel service activity near exposure-sensitive sites?",
+          "access": "Transit schedules, agency fleet plan and public site maps",
+          "data": "Compile scheduled bus kilometres and a transparent exposure proxy such as school-front route distance.",
+          "analysis": "Rank routes under service-frequency and exposure criteria, then compare overlap with published rollout order.",
+          "check": "The result is a proxy, so avoid claiming measured emissions or health effects. Compare depot readiness with equity priorities.",
+          "sourceIds": []
+        },
+        {
+          "id": "disposable-versus-reusable-event-cups",
+          "title": "Disposable versus reusable event cups",
+          "kind": "less-common",
+          "pick": false,
+          "question": "At what return rate does a documented reusable-cup plan reduce an event’s estimated materials burden?",
+          "access": "Event counts, vendor weights and published life-cycle factors if available",
+          "data": "Record initial stock, returns, single-use baseline and washing assumptions, with explicit item weights.",
+          "analysis": "Build separate break-even estimates for material mass and any comparable impact metric, then vary uncertain return and lifetime assumptions.",
+          "check": "Check whether reuse actually displaces new purchases. Contrast organiser logistics and attendee convenience with waste prevention.",
+          "sourceIds": []
+        },
+        {
+          "id": "composting-participation-across-collection-arrangements",
+          "title": "Composting participation across collection arrangements",
+          "kind": "less-common",
+          "pick": false,
+          "question": "How does collected food-scrap mass per participating household vary across documented collection arrangements in one municipality?",
+          "access": "Municipal public records and explanatory policy documents",
+          "data": "Find collection tonnage, participating household counts and dates, then separate route or period definitions.",
+          "analysis": "Compare normalised yields and check if differences persist across comparable seasonal windows.",
+          "check": "If participants are not counted, report per eligible household and state the consequence. Compare service access and collection costs.",
+          "sourceIds": []
+        },
+        {
+          "id": "school-grounds-after-a-native-plant-retrofit",
+          "title": "School grounds after a native-plant retrofit",
+          "kind": "less-common",
+          "pick": false,
+          "question": "How does the frequency of pollinator visits per unit observation time differ between newly planted native strips and matched ordinary beds?",
+          "access": "Permission, observation sheet and camera",
+          "data": "Record visits, bloom abundance, weather and time at several matched beds without handling animals.",
+          "analysis": "Compare independent bed-level rates using fixed observation windows, with a sensitivity check for bloom density.",
+          "check": "Avoid claiming the retrofit caused the difference without baseline data. Compare biodiversity goals with upkeep and the availability of planting space.",
+          "sourceIds": []
+        },
+        {
+          "id": "a-water-saving-device-under-real-use",
+          "title": "A water-saving device under real use",
+          "kind": "less-common",
+          "pick": false,
+          "question": "How much tap-water use could an aerator or a timed tap save under observed typical short and long use patterns in one public building?",
+          "access": "Facilities approval and aggregate measurements",
+          "data": "Measure discharge over timed intervals under comparable pressure and obtain anonymised aggregate cycle counts.",
+          "analysis": "Estimate water per event, then project a range under realistic use-frequency assumptions.",
+          "check": "Observe fixtures, not users. Compare conservation benefits with accessibility, hygiene needs or maintenance.",
+          "sourceIds": []
+        },
+        {
+          "id": "protected-shoreline-versus-visitor-access",
+          "title": "Protected shoreline versus visitor access",
+          "kind": "less-common",
+          "pick": false,
+          "question": "How does visible vegetation damage vary between fenced and unfenced paths across matched sections of one reserve?",
+          "access": "Public observation paths, map and reserve rules",
+          "data": "Measure or photo-score visible bare ground from permitted paths and obtain route status and visitor counts where available.",
+          "analysis": "Compare matched segments and test whether slope or substrate explains outliers.",
+          "check": "Verify zones have comparable habitat and enforcement. Contrast ecosystem restoration with access priorities. Stay outside fenced sections.",
+          "sourceIds": []
+        },
+        {
+          "id": "map-of-missing-drinking-fountains",
+          "title": "Map of missing drinking fountains",
+          "kind": "less-common",
+          "pick": false,
+          "question": "How unevenly are verified refill locations distributed around an event venue or neighbourhood relative to publicly observable demand proxies?",
+          "access": "Maps and safe field verification",
+          "data": "Record working public fountains, route lengths and demand proxies such as venue capacity.",
+          "analysis": "Compare population- or capacity-weighted distances, then test one realistic relocation scenario.",
+          "check": "Link to a documented single-use-plastic reduction strategy and distinguish potential access from actual bottle sales or use. Discuss siting and maintenance costs.",
+          "sourceIds": []
+        },
+        {
+          "id": "leaf-litter-retained-by-street-tree-planting-strips",
+          "title": "Leaf litter retained by street-tree planting strips",
+          "kind": "less-common",
+          "pick": true,
+          "question": "Do existing vegetated kerb strips retain more visible leaf litter after comparable rainfall than nearby hard kerbs?",
+          "access": "Fixed-length street observations and rainfall archive",
+          "data": "Record retained litter cover or count in matched safe segments, with tree canopy, cleaning schedule and recent rain.",
+          "analysis": "Compare matched segments and check whether drainage-contributing area alters the result.",
+          "check": "Choose an actual stormwater management plan, compare reduced drain loading with maintenance costs and local preferences, and avoid roads or drain outlets.",
+          "sourceIds": [
+            "epa-green",
+            "ghcn"
+          ]
+        }
+      ],
+      "id": "ess",
+      "assessment": "Environmental Systems and Societies (2026)",
+      "relatedPlannerPages": [
+        {
+          "label": "ESS",
+          "url": "https://eduninja.net/ib/ess/ia-planner"
+        }
+      ]
+    }
+  ]
+}

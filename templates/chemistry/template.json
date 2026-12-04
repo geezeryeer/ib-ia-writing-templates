@@ -1,0 +1,350 @@
+{
+  "schemaVersion": 1,
+  "title": "EduNinja IA Writing Templates",
+  "publisher": "EduNinja",
+  "website": "https://eduninja.net/",
+  "onlinePlanner": "https://eduninja.net/ib/ia-planner",
+  "license": {
+    "id": "CC-BY-NC-4.0",
+    "url": "https://creativecommons.org/licenses/by-nc/4.0/",
+    "notice": "© 2026 EduNinja. CC BY-NC 4.0. Commercial use requires separate permission."
+  },
+  "templates": [
+    {
+      "subject": "Chemistry",
+      "edition": "first-2025",
+      "revision": 3,
+      "guide": {
+        "task": "Scientific investigation",
+        "frame": "How does [chemical condition or composition] affect [measurable chemical outcome] in [defined system] within [range]?",
+        "session": "First assessment 2025 · SL and HL",
+        "totalMarks": 24,
+        "scoringNote": "One scientific investigation of your own research question, submitted as a written report, is worth 20% at both SL and HL. The report limit is 3,000 words. Collect or select and analyse quantitative data. Depending on the question, practical work, fieldwork, modelling, databases or simulations may be suitable. If adapting a familiar or prescribed practical, extend the investigation meaningfully. IB marks each criterion by best fit. A criterion earns 0 when the work falls below its first band. The outline below is an EduNinja planning aid.",
+        "source": "https://ibo.org/globalassets/new-structure/university-admission/pdfs/subject-guides/chemistry-guide.pdf#page=83",
+        "topics": [
+          {
+            "title": "Concentration and conductivity",
+            "question": "How does sodium chloride concentration affect the conductivity of dilute aqueous solutions at a fixed temperature?",
+            "evidence": "Repeated conductivity readings, concentration calculations, calibration records and solution temperatures.",
+            "firstCheck": "Ask whether a calibrated conductivity probe is available and check its usable range."
+          },
+          {
+            "title": "Acidity of fruit juices",
+            "question": "How does titratable acidity compare across three unsweetened apple juice brands?",
+            "evidence": "Repeat endpoint volumes for matched samples and calculate acid-equivalent concentration. Record product batches.",
+            "firstCheck": "Confirm a teacher-approved titration method and check whether juice colour obscures the endpoint."
+          }
+        ],
+        "criteria": [
+          {
+            "name": "Research design",
+            "marks": 6,
+            "evidence": "1–2: The question lacks context, key data-collection choices are only listed, and a reader cannot repeat the work from the method.\n3–4: There is broad context, the choices for obtaining sufficient relevant data are described, and the method can be repeated with minor gaps.\n5–6: The question identifies variables and the system in a specific scientific context. Explain why the chosen measurement or dataset, range, repeats and controls yield enough relevant data, and give a reproducible method. Address relevant safety, ethical and environmental issues."
+          },
+          {
+            "name": "Data analysis",
+            "marks": 6,
+            "evidence": "1–2: Data recording and processing are hard to follow or use, uncertainty receives little attention, and substantial processing flaws prevent a valid answer.\n3–4: Recording and processing are clear or precise, but important problems in processing or uncertainty still limit the conclusion.\n5–6: Show raw and processed data clearly with conventions appropriate to the subject, address relevant uncertainty, and process the relevant data accurately enough to answer the question."
+          },
+          {
+            "name": "Conclusion",
+            "marks": 6,
+            "evidence": "1–2: The answer addresses the question but lacks support from the analysis, and the scientific comparison is superficial.\n3–4: The answer is only partly consistent with the analysis and makes a relevant comparison to existing scientific knowledge.\n5–6: Justify a direct answer using processed findings and their uncertainties. Explain what a comparison with a traceable scientific source or accepted value means for the conclusion."
+          },
+          {
+            "name": "Evaluation",
+            "marks": 6,
+            "evidence": "1–2: The report lists broadly applicable weaknesses or limitations and states practicable improvements.\n3–4: It describes weaknesses specific to the investigation and describes relevant improvements.\n5–6: Explain which specific weaknesses or limitations matter most and how they affect the result or its scope. Explain why each feasible change addresses the corresponding issue."
+          }
+        ],
+        "sections": [
+          {
+            "id": "design",
+            "title": "Research design",
+            "prompt": "Ground the question in relevant chemistry. Specify the measurable quantity and justify how measurements or existing data, the range, controls and repeats can isolate the chemical relationship.",
+            "criteria": [
+              "Research design"
+            ]
+          },
+          {
+            "id": "analysis",
+            "title": "Data analysis",
+            "prompt": "Identify raw measurements, conversions, units and uncertainty. Choose how to express the chemical trend quantitatively and check that calculations and displays answer the question.",
+            "criteria": [
+              "Data analysis"
+            ]
+          },
+          {
+            "id": "conclusion",
+            "title": "Conclusion",
+            "prompt": "Plan to compare the measured trend or value with a traceable reference or chemical model using the processed evidence and uncertainty.",
+            "criteria": [
+              "Conclusion"
+            ]
+          },
+          {
+            "id": "evaluation",
+            "title": "Evaluation",
+            "prompt": "Identify specific weaknesses in the chemical measurement, controls or assumptions. Explain which would most alter the conclusion and what feasible improvement tests or reduces each weakness.",
+            "criteria": [
+              "Evaluation"
+            ]
+          }
+        ],
+        "template": {
+          "schemaVersion": 1,
+          "blocks": [
+            {
+              "type": "heading",
+              "id": "heading-1",
+              "level": 1,
+              "text": "[Investigation title]"
+            },
+            {
+              "type": "paragraph",
+              "text": "Candidate personal code [ ]     Group members’ personal codes, where applicable [ ]     Word count [ ]"
+            },
+            {
+              "type": "heading",
+              "id": "heading-2",
+              "level": 1,
+              "text": "1. Introduction"
+            },
+            {
+              "type": "heading",
+              "id": "heading-3",
+              "level": 2,
+              "text": "Chemical context and rationale"
+            },
+            {
+              "type": "paragraph",
+              "text": "In [chemical system], [relevant reaction, equilibrium or process] determines [target chemical quantity]. The chemical relationship is [equation, equilibrium expression or model, with citation]. Under [relevant conditions], changing [factor] is expected to change [quantity] because [chemical mechanism or principle]."
+            },
+            {
+              "type": "heading",
+              "id": "heading-4",
+              "level": 2,
+              "text": "Aim and research question"
+            },
+            {
+              "type": "paragraph",
+              "text": "This investigation examines [chemical relationship or comparison]. Research question: How does [factor, tested range and unit] affect [quantitative chemical response and unit] in [system]? I estimate the response from [direct signal] using [stoichiometric relationship, calibration or other measurement model]."
+            },
+            {
+              "type": "heading",
+              "id": "heading-5",
+              "level": 1,
+              "text": "2. Method"
+            },
+            {
+              "type": "heading",
+              "id": "heading-6",
+              "level": 2,
+              "text": "Conditions and measurement approach"
+            },
+            {
+              "type": "paragraph",
+              "text": "I selected [conditions] because [chemical or practical justification]. The composition and preparation of relevant materials were [concentration, purity or specification]. [Explain the instrument, calibration, blank or control where relevant, and how each reading corresponds to the target quantity.]"
+            },
+            {
+              "type": "table",
+              "caption": "Table 1. Conditions and apparatus",
+              "columns": [
+                "Variable or material",
+                "Value, range or concentration",
+                "Measurement or control",
+                "Resolution or uncertainty"
+              ],
+              "rows": [
+                [
+                  "[ ]",
+                  "[ ]",
+                  "[ ]",
+                  "[ ]"
+                ],
+                [
+                  "[ ]",
+                  "[ ]",
+                  "[ ]",
+                  "[ ]"
+                ]
+              ]
+            },
+            {
+              "type": "heading",
+              "id": "heading-7",
+              "level": 2,
+              "text": "Procedure and precautions"
+            },
+            {
+              "type": "paragraph",
+              "text": "[Describe preparation, measurement sequence and repeated trials as performed. Explain how relevant conditions were controlled and how data were recorded. State applicable hazard controls and disposal. For secondary data, give source, conditions and reproducible filtering.]"
+            },
+            {
+              "type": "figure",
+              "caption": "Figure 1. [Insert a labelled apparatus or measurement workflow if useful.]",
+              "placeholder": "[Insert your own figure here]"
+            },
+            {
+              "type": "heading",
+              "id": "heading-8",
+              "level": 1,
+              "text": "3. Results and analysis"
+            },
+            {
+              "type": "paragraph",
+              "text": "Table 2 shows [direct readings and meaningful qualitative observations]. The target quantity was calculated from [signal] using [reaction ratio, calibration or model]. For [trial], [worked conversion with units and relevant uncertainty]. [Explain reference values, anomalies and corrections where used.]"
+            },
+            {
+              "type": "table",
+              "caption": "Table 2. Primary observations",
+              "columns": [
+                "Condition",
+                "Trial",
+                "Primary reading [unit]",
+                "Uncertainty",
+                "Observation"
+              ],
+              "rows": [
+                [
+                  "[ ]",
+                  "[ ]",
+                  "[ ]",
+                  "[ ]",
+                  "[ ]"
+                ],
+                [
+                  "[ ]",
+                  "[ ]",
+                  "[ ]",
+                  "[ ]",
+                  "[ ]"
+                ]
+              ]
+            },
+            {
+              "type": "table",
+              "caption": "Table 3. Derived chemical results",
+              "columns": [
+                "Condition",
+                "Derived quantity [unit]",
+                "Variation or uncertainty",
+                "Method of conversion"
+              ],
+              "rows": [
+                [
+                  "[ ]",
+                  "[ ]",
+                  "[ ]",
+                  "[ ]"
+                ],
+                [
+                  "[ ]",
+                  "[ ]",
+                  "[ ]",
+                  "[ ]"
+                ]
+              ]
+            },
+            {
+              "type": "figure",
+              "caption": "Figure 2. [Insert the main relationship or comparison, with units and any relevant uncertainty.]",
+              "placeholder": "[Insert your own figure here]"
+            },
+            {
+              "type": "paragraph",
+              "text": "The processed results show [quantified trend or difference]. [Explain how the plotted relationship or comparison addresses the question and why any model used suits the data.]"
+            },
+            {
+              "type": "heading",
+              "id": "heading-9",
+              "level": 1,
+              "text": "4. Discussion"
+            },
+            {
+              "type": "paragraph",
+              "text": "The pattern is chemically consistent with [mechanism and citation]. It [agrees/differs] with [traceable comparison] under [conditions]. A relevant difference in [method or chemical conditions] could [explain the effect]."
+            },
+            {
+              "type": "heading",
+              "id": "heading-10",
+              "level": 1,
+              "text": "5. Conclusion"
+            },
+            {
+              "type": "paragraph",
+              "text": "Within [conditions], [direct answer], supported by [specific processed result and uncertainty]."
+            },
+            {
+              "type": "heading",
+              "id": "heading-11",
+              "level": 1,
+              "text": "6. Evaluation"
+            },
+            {
+              "type": "paragraph",
+              "text": "[Specific chemical or measurement limitation] could affect [derived result] by [reason and direction or uncertainty]. [Evidence] suggests [relative importance]. I would change [concrete step] because [explain why that change would improve the measurement]."
+            },
+            {
+              "type": "table",
+              "caption": "Table 4. Evaluation",
+              "columns": [
+                "Evidence of limitation",
+                "Chemical or measurement effect",
+                "Importance",
+                "Targeted improvement"
+              ],
+              "rows": [
+                [
+                  "[ ]",
+                  "[ ]",
+                  "[ ]",
+                  "[ ]"
+                ],
+                [
+                  "[ ]",
+                  "[ ]",
+                  "[ ]",
+                  "[ ]"
+                ]
+              ]
+            },
+            {
+              "type": "heading",
+              "id": "heading-12",
+              "level": 1,
+              "text": "References"
+            },
+            {
+              "type": "paragraph",
+              "text": "[Add references for the background chemistry, adopted method, comparison, data and figures.]"
+            }
+          ],
+          "sources": [
+            {
+              "title": "IB Chemistry guide, scientific investigation criteria",
+              "url": "https://ibo.org/globalassets/new-structure/university-admission/pdfs/subject-guides/chemistry-guide.pdf#page=83"
+            },
+            {
+              "title": "Largo High School, Chemistry IA Rough Draft Template",
+              "url": "https://resources.finalsite.net/images/v1778591220/pcsborg/txhvvgp8cswvjm7ozjzr/IAOutlineTemplate.pdf"
+            },
+            {
+              "title": "Dublin City Schools Emerald Campus, Chemistry IA Sample Layout",
+              "url": "https://sites.google.com/dublinschools.net/ib-chemistry-ebook2025/the-internal-assessment-ia"
+            }
+          ]
+        }
+      },
+      "citation": {
+        "title": "EduNinja Chemistry IA Writing Template",
+        "publisher": "EduNinja",
+        "canonicalUrl": "https://eduninja.net/ib/chemistry/ia-planner",
+        "packageVersion": "1.1.0",
+        "reviewedOn": "2026-12-04"
+      }
+    }
+  ],
+  "releaseVersion": "1.1.0",
+  "reviewedOn": "2026-12-04"
+}

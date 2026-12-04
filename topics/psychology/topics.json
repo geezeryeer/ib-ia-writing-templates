@@ -1,0 +1,514 @@
+{
+  "schemaVersion": 1,
+  "version": "1.0.0",
+  "reviewedOn": "2026-12-04",
+  "publisher": "EduNinja",
+  "license": {
+    "id": "CC-BY-NC-4.0",
+    "url": "https://creativecommons.org/licenses/by-nc/4.0/"
+  },
+  "onlinePlanner": "https://eduninja.net/ib/ia-planner",
+  "boards": [
+    {
+      "subject": "Psychology",
+      "edition": "first-2027",
+      "scope": "Research proposal starting points for the first-assessment-2027 course. Each proposed study names a plausible population and chooses one method.",
+      "caveats": [
+        "This is a hypothetical proposal. Draft the instrument and explain what its data could show without recruiting, collecting responses or presenting invented results.",
+        "Tie the aim to a real problem for a specific population and two relevant pieces of published research. Method examples are starting points for finding that literature.",
+        "Create your own data collection tool and include it in the appendix. The revised guide specifies at least five items for a survey or questionnaire, structured interview, or controlled observation. Explain consent, withdrawal, confidentiality and design limits.",
+        "The only public new-edition worked proposal used here is illustrative. The first assessment takes place in May 2027."
+      ],
+      "sources": [
+        {
+          "id": "ib",
+          "kind": "official",
+          "title": "IB Psychology guide, first assessment 2027",
+          "url": "https://www.ibo.org/globalassets/new-structure/university-admission/pdfs/subject-guides/psychology-first-assessment-2027-guide-sbs.pdf#page=59",
+          "note": "Use the research-proposal assessment section and confirm the latest method-specific instructions with the school."
+        },
+        {
+          "id": "ib-revised",
+          "kind": "official",
+          "title": "IB Psychology guide, December 2025 revision notes",
+          "url": "https://peda.net/p/Markus%20Lajunen/ib-psychology-first-assessment-2027/the-ib-psychology-guide/ibpsychologyguidefirst2027revised.pdf%3Afile/download/fb3bc04cc7d9f2ae311786530793b324f9dd5905/IBPsychologyGuideFirst2027Revised.pdf#page=81",
+          "note": "The revision limits the five-item requirement to surveys, structured interviews and controlled observations."
+        },
+        {
+          "id": "ib-update",
+          "kind": "official",
+          "title": "IB Psychology curriculum update",
+          "url": "https://www.ibo.org/university-admission/latest-curriculum-updates/psychology-updates/",
+          "note": "Confirms the first assessment date and research proposal for a population of interest."
+        },
+        {
+          "id": "reddit-method",
+          "kind": "community",
+          "title": "r/IBO discussion about method requirements in the 2027 IA",
+          "url": "https://www.reddit.com/r/IBO/comments/1u33wn8/psychology_ia_for_2027_syllabus/",
+          "note": "A student asks about how item requirements apply to study design. Use the guide for the rule and make the proposed instrument explicit."
+        },
+        {
+          "id": "reddit-resources",
+          "kind": "community",
+          "title": "r/IBO request for 2027 Psychology resources",
+          "url": "https://www.reddit.com/r/IBO/comments/1vxxcc6/psychology_new_syllabus_2027_resources/",
+          "note": "The thread illustrates student demand for edition-specific resources. Treat commercial replies as promotional."
+        },
+        {
+          "id": "sample",
+          "kind": "example",
+          "title": "Heptavo's illustrative 2027 research proposal",
+          "url": "https://heptavo.com/learn/psychology-ia-example/",
+          "note": "The publisher describes the worked proposal as illustrative. It shows how a problem, target population and instrument can fit together."
+        },
+        {
+          "id": "older-student-example",
+          "kind": "example",
+          "title": "Bonica and Hausman classroom archive of earlier Psychology IAs",
+          "url": "https://tuhspsych.weebly.com/ib-internal-assessment.html",
+          "note": "Includes an earlier-course submitted IA on question wording and memory. The previous experimental report format does not apply to 2027."
+        },
+        {
+          "id": "retrieval",
+          "kind": "research",
+          "title": "Roediger and Karpicke on test-enhanced learning",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/16507066/",
+          "note": "Primary study linking retrieval practice to delayed retention and separating delayed from immediate outcomes."
+        },
+        {
+          "id": "spacing",
+          "kind": "research",
+          "title": "Cepeda and colleagues on learning intervals",
+          "url": "https://escholarship.org/uc/item/0kp5q19x",
+          "note": "Primary study on the relationship between study gaps and retention intervals."
+        },
+        {
+          "id": "notification",
+          "kind": "research",
+          "title": "Stothart, Mitchum and Yehnert on notifications and attention",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/26121498/",
+          "note": "Primary experiment separating receipt of a notification from active use of a phone."
+        },
+        {
+          "id": "framing",
+          "kind": "research",
+          "title": "Tversky and Kahneman on decision framing",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/7455683/",
+          "note": "Primary study motivating equivalent options described in different frames."
+        },
+        {
+          "id": "defaults",
+          "kind": "research",
+          "title": "Johnson and Goldstein on default effects",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/14631022/",
+          "note": "Primary work motivating a low-stakes adaptation of a preselected option."
+        },
+        {
+          "id": "wording",
+          "kind": "research",
+          "title": "Loftus and Palmer on wording and memory",
+          "url": "https://web.stanford.edu/class/psych205/papers/Loftus-Palmer-1974.pdf",
+          "note": "Original study connects post-event wording with memory judgments."
+        },
+        {
+          "id": "exposure",
+          "kind": "research",
+          "title": "Zajonc and colleagues on exposure and affect",
+          "url": "https://doi.org/10.3758/BF03329178",
+          "note": "Primary field experiment motivating a controlled comparison of exposure frequencies on liking."
+        },
+        {
+          "id": "planning",
+          "kind": "research",
+          "title": "Gollwitzer and Brandstätter on implementation intentions",
+          "url": "https://sparq.stanford.edu/sites/g/files/sbiybj19021/files/media/file/gollwitzer_brandstatter_1997_-_implementation_intentions_effective_goal_pursuit.pdf",
+          "note": "Primary studies distinguish planning a cue and response from forming a general intention."
+        },
+        {
+          "id": "word-freq",
+          "kind": "research",
+          "title": "Brysbaert and New's SUBTLEX-US frequency study",
+          "url": "https://biblio.ugent.be/publication/599801",
+          "note": "Provides a source for stimulus frequency and a research link to word-recognition time."
+        },
+        {
+          "id": "feedback",
+          "kind": "research",
+          "title": "Yeager and colleagues on trust and critical feedback",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/23937186/",
+          "note": "Primary studies motivate questions about how students interpret feedback and decide to revise."
+        },
+        {
+          "id": "belonging",
+          "kind": "research",
+          "title": "Walton and Cohen on social belonging",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/21415354/",
+          "note": "Primary study motivates questions about transitions and belonging. Its population and intervention are specific."
+        },
+        {
+          "id": "multitasking",
+          "kind": "research",
+          "title": "Sana, Weston and Cepeda on laptop multitasking",
+          "url": "https://doi.org/10.1016/j.compedu.2012.10.003",
+          "note": "Primary study distinguishes effects of multitasking by the learner from exposure to a nearby multitasking peer."
+        },
+        {
+          "id": "multimedia",
+          "kind": "research",
+          "title": "Mayer and Anderson on multimedia learning",
+          "url": "https://eric.ed.gov/?id=EJ442338",
+          "note": "Primary article indexed by ERIC motivates separating recall from transfer when comparing instructional formats."
+        },
+        {
+          "id": "goals",
+          "kind": "research",
+          "title": "Ames and Archer on classroom achievement goals",
+          "url": "https://doi.org/10.1037/0022-0663.80.3.260",
+          "note": "Primary classroom questionnaire study motivating mastery and performance interpretations of motivation."
+        }
+      ],
+      "topics": [
+        {
+          "id": "retrieval-practice",
+          "title": "Retrieval practice and delayed recall",
+          "kind": "common",
+          "pick": true,
+          "question": "Would low-stakes practice questions improve delayed recall of unfamiliar science terms among first-year diploma students?",
+          "access": "Experiment proposal",
+          "data": "A parallel record sheet for practice condition, study minutes, immediate score and a delayed recall score.",
+          "analysis": "Propose an equal-time retrieval-versus-rereading comparison and specify the primary delayed outcome before designing the instrument.",
+          "check": "Match term difficulty and total exposure. Use practice material divorced from assessed classroom grades.",
+          "sourceIds": [
+            "retrieval",
+            "spacing"
+          ],
+          "variants": [
+            "Compare one longer practice session with spaced sessions if timing is the research question."
+          ]
+        },
+        {
+          "id": "phone-notifications",
+          "title": "Notifications and attention errors",
+          "kind": "common",
+          "pick": true,
+          "question": "Would an irrelevant notification cue change error rates in a short attention task for adult evening students?",
+          "access": "Experiment proposal",
+          "data": "A standard cue, a short target-detection task, and a response sheet for errors and response times.",
+          "analysis": "Compare a cue condition with a matched no-cue condition. Use errors as the primary outcome and explain the role of response speed.",
+          "check": "Use identical devices and avoid reading private messages. Separate receiving a cue from performing a second task.",
+          "sourceIds": [
+            "notification"
+          ]
+        },
+        {
+          "id": "framing",
+          "title": "Framing and choices about a campus recycling initiative",
+          "kind": "common",
+          "pick": false,
+          "question": "Would a gain versus loss description change first-year university students' choices between two equivalent recycling plans?",
+          "access": "Experiment proposal",
+          "data": "Two matched decision vignettes and a choice record.",
+          "analysis": "Propose comparing the proportion choosing each option by version while holding probabilities and consequences constant.",
+          "check": "The arithmetic must be equivalent. Avoid mixing a change in frame with a different argument or moral appeal.",
+          "sourceIds": [
+            "framing"
+          ]
+        },
+        {
+          "id": "default-choice",
+          "title": "Defaults in a student event form",
+          "kind": "less-common",
+          "pick": true,
+          "question": "Would preselecting a materials preference change the choices of student club members in a mock event registration?",
+          "access": "Experiment proposal",
+          "data": "Two mock form screens, final selection and a standardised check about how easy it was to change the selection.",
+          "analysis": "Compare final choices under active selection and a default; discuss inertia and implied recommendation as different explanations.",
+          "check": "Use a hypothetical, non-sensitive choice and make switching equally easy. The form must involve no real commitment.",
+          "sourceIds": [
+            "defaults"
+          ]
+        },
+        {
+          "id": "event-wording",
+          "title": "Question wording and memory for a harmless scene",
+          "kind": "common",
+          "pick": false,
+          "question": "Would a presupposing question affect reports of a small object in a neutral video among first-year adult learners?",
+          "access": "Experiment proposal",
+          "data": "A researcher-made clip, alternate question wording and a recognition sheet with a confidence item.",
+          "analysis": "Separate false recognition from confidence and compare these hypothetical outcomes between matched wording conditions.",
+          "check": "Use a harmless scene and exact stimulus equivalence. Plan appropriate briefing and debriefing in the proposal.",
+          "sourceIds": [
+            "wording",
+            "older-student-example"
+          ]
+        },
+        {
+          "id": "symbol-exposure",
+          "title": "Repeated exposure and preference for unfamiliar symbols",
+          "kind": "less-common",
+          "pick": false,
+          "question": "Would repeated exposure change students' liking of unfamiliar icons when selecting a fictional club logo?",
+          "access": "Experiment proposal",
+          "data": "Independently pre-rated icon sets, counterbalanced exposure lists and a brief liking scale.",
+          "analysis": "Compare ratings for frequent and infrequent icons while rotating which icons receive each exposure frequency.",
+          "check": "Control visual complexity and initial liking. Use unfamiliar symbols rather than recognised brands.",
+          "sourceIds": [
+            "exposure"
+          ]
+        },
+        {
+          "id": "verbal-processing",
+          "title": "Word frequency and recognition in adult bilingual learners",
+          "kind": "less-common",
+          "pick": false,
+          "question": "Would more frequent English words be recognised faster by adult second-language learners when length and familiarity are controlled?",
+          "access": "Experiment proposal",
+          "data": "A small frequency-normed stimulus list and a response sheet carrying both accuracy and planned reaction time.",
+          "analysis": "Specify a high- versus low-frequency comparison and how inaccurate trials and response timing would be handled.",
+          "check": "Check word length and likely proficiency. Use common device timing and avoid interpreting speed differences as intelligence.",
+          "sourceIds": [
+            "word-freq"
+          ]
+        },
+        {
+          "id": "if-then-planning",
+          "title": "If–then reminders and remembering a future action",
+          "kind": "less-common",
+          "pick": true,
+          "question": "Would forming an if–then plan help adult learners remember a delayed task in an online orientation scenario?",
+          "access": "Experiment proposal",
+          "data": "A standard cue, a mock task sequence and a yes/no completion record.",
+          "analysis": "Compare cue-linked planning with a general intention and distinguish noticing the cue from remembering the action.",
+          "check": "Give both groups the same task and reminder environment. Standardise how easy the cue is to see.",
+          "sourceIds": [
+            "planning"
+          ]
+        },
+        {
+          "id": "study-environment",
+          "title": "Study-location choice and perceived distraction",
+          "kind": "common",
+          "pick": false,
+          "question": "How are study-space choices related to reported distraction among adults who commute to college?",
+          "access": "Survey / questionnaire proposal",
+          "data": "Items distinguishing quiet, predictability, availability and self-reported distraction in a defined week.",
+          "analysis": "Plan a comparison of distraction ratings across space-use patterns and consider schedules as a confounder.",
+          "check": "Operationalise location use as frequency or time. Self-report cannot show that a setting reduces distraction.",
+          "sourceIds": [
+            "multitasking"
+          ]
+        },
+        {
+          "id": "goal-orientation",
+          "title": "Mastery goals and willingness to seek feedback",
+          "kind": "less-common",
+          "pick": false,
+          "question": "Among adult students in an introductory course, how is mastery-oriented motivation related to willingness to request feedback?",
+          "access": "Survey / questionnaire proposal",
+          "data": "Separate, clearly worded item sets for goal orientation and willingness to ask for feedback.",
+          "analysis": "Propose a rank association of defensible scale scores and discuss social-desirability bias.",
+          "check": "Keep confidence, access and willingness distinct. Avoid inventing a validated scale label for custom items.",
+          "sourceIds": [
+            "goals"
+          ]
+        },
+        {
+          "id": "schedule-control",
+          "title": "Perceived schedule control and study planning",
+          "kind": "less-common",
+          "pick": false,
+          "question": "Do adult part-time students who report more control over their study schedules also report more consistent planning?",
+          "access": "Survey / questionnaire proposal",
+          "data": "Items about perceived control, schedule changes, planned study blocks and follow-through over a defined period.",
+          "analysis": "Examine the association and propose recording employment hours as a competing explanation.",
+          "check": "Perceived control and actual available time are different constructs. Avoid asking for employer names or exact shifts.",
+          "sourceIds": [
+            "planning"
+          ]
+        },
+        {
+          "id": "media-confidence",
+          "title": "Confidence and verification of online learning information",
+          "kind": "less-common",
+          "pick": false,
+          "question": "How are confidence in recognising a trustworthy explanation and source-checking habits related among adult online learners?",
+          "access": "Survey / questionnaire proposal",
+          "data": "Confidence items, concrete verification behaviours and a defined set of recent learning situations.",
+          "analysis": "Compare reported verification frequency with confidence ratings and discuss reporting bias.",
+          "check": "Self-reported habits cannot establish actual verification accuracy. Keep survey items neutral and avoid value judgments.",
+          "sourceIds": []
+        },
+        {
+          "id": "peer-comparison",
+          "title": "Performance comparison cues and motivation",
+          "kind": "common",
+          "pick": false,
+          "question": "How does frequency of comparing progress with peers relate to self-reported study motivation in an adult evening class?",
+          "access": "Survey / questionnaire proposal",
+          "data": "Separate items for upward and downward comparison, plus willingness to persist on challenging work.",
+          "analysis": "Compare associations by comparison direction with a clear descriptive plan and a plausible baseline motivation measure.",
+          "check": "Avoid collecting identifying grade data. Comparison direction and frequency can interact, so avoid a single vague comparison score.",
+          "sourceIds": [
+            "goals"
+          ]
+        },
+        {
+          "id": "orientation-clarity",
+          "title": "Knowing whom to ask and feeling part of a course",
+          "kind": "less-common",
+          "pick": false,
+          "question": "Among newly enrolled adult learners, how is clarity about whom to contact related to course belonging?",
+          "access": "Survey / questionnaire proposal",
+          "data": "Items on who-to-ask knowledge and personal belonging, written separately and kept anonymous.",
+          "analysis": "Plan to compare scale scores and discuss what arrival time or previous experience could explain.",
+          "check": "Sense of belonging involves more than knowing a staff contact. Keep questions about administrative clarity separate from inclusion.",
+          "sourceIds": [
+            "belonging"
+          ]
+        },
+        {
+          "id": "turn-taking",
+          "title": "Taking turns during a cooperative puzzle",
+          "kind": "less-common",
+          "pick": false,
+          "question": "What patterns of turn-taking and linked responses are observable within pairs of adult learners completing the same puzzle?",
+          "access": "Controlled observation proposal",
+          "data": "A structured coding sheet for clearly distinguishable starts, responses, overlap, pauses and repair attempts, using consented scenarios.",
+          "analysis": "Compare rates or sequences across pairs and plan a double-coding check for ambiguous events.",
+          "check": "Define the dyad as the unit. Distinguish genuine interruption from brief supportive overlap.",
+          "sourceIds": []
+        },
+        {
+          "id": "help-seeking",
+          "title": "Help-seeking during a first attempt at an unfamiliar task",
+          "kind": "less-common",
+          "pick": true,
+          "question": "What observable help-seeking strategies do new adult club members use during the first few minutes of a standardised puzzle task?",
+          "access": "Controlled observation proposal",
+          "data": "A coding schedule separating independent attempts, targeted requests, broad requests, references to instructions and assistance offered by others.",
+          "analysis": "Compare the sequence and time of observable requests across pairs while discussing prior experience.",
+          "check": "A quiet participant may have understood the task. Observable behaviour does not establish private motivation.",
+          "sourceIds": [
+            "goals"
+          ]
+        },
+        {
+          "id": "diagram-use",
+          "title": "How learners consult diagrams while solving a problem",
+          "kind": "less-common",
+          "pick": false,
+          "question": "Which diagram-checking behaviours are observed as adult learners use the same illustrated explanation to solve a novel problem?",
+          "access": "Controlled observation proposal",
+          "data": "An observation sheet for looking back, tracing, annotating, describing a relation and moving between diagram and text.",
+          "analysis": "Compare frequency and order of observable strategies, with an explicit rule for agreeing on what counts as a glance.",
+          "check": "Control the materials and view. Do not infer eye movements or comprehension from a vague head-turn code.",
+          "sourceIds": [
+            "multimedia"
+          ]
+        },
+        {
+          "id": "off-task-transitions",
+          "title": "Switching away from a simulated study task",
+          "kind": "common",
+          "pick": false,
+          "question": "How often do adult learners shift away from a short reading task when the same nonessential digital tools are available?",
+          "access": "Controlled observation proposal",
+          "data": "A schedule defining relevant actions, switching events, pause length, return-to-task and task completion without recording private screens.",
+          "analysis": "Propose describing transition frequency and recovery time within observation windows.",
+          "check": "A switch can be task-relevant. Use a mock environment and observational categories that do not require monitoring private accounts.",
+          "sourceIds": [
+            "multitasking"
+          ]
+        },
+        {
+          "id": "queue-behaviour",
+          "title": "Waiting behaviour in a mock service queue",
+          "kind": "less-common",
+          "pick": false,
+          "question": "What patterns of checking, enquiry and leaving appear in a simulated queue among adult participants?",
+          "access": "Controlled observation proposal",
+          "data": "A structured coding plan for looking at an information sign, time-checking, moving position, enquiries and leaving the mock task.",
+          "analysis": "Compare behaviour across consistent observation windows and distinguish descriptive patterns from causal claims.",
+          "check": "Use a low-stakes, opt-in simulation. Leaving can reflect outside time pressure, so avoid treating it as proof of frustration.",
+          "sourceIds": []
+        },
+        {
+          "id": "feedback-interpretation",
+          "title": "How learners interpret revision feedback",
+          "kind": "less-common",
+          "pick": true,
+          "question": "How do first-year adult learners interpret the next action implied by written comments on a draft?",
+          "access": "Interview proposal",
+          "data": "A structured interview guide using fictional comments and prompts about clarity, intended action, tone and trust.",
+          "analysis": "Propose a transparent coding process for interpretation patterns and opposing cases.",
+          "check": "Use identical prompts and remove evaluative pressure. Avoid asking participants to disclose private instructor comments.",
+          "sourceIds": [
+            "feedback"
+          ]
+        },
+        {
+          "id": "joining-clubs",
+          "title": "How newcomers decide whether to return to a club",
+          "kind": "less-common",
+          "pick": false,
+          "question": "How do adults attending a club for the first time describe moments that make returning feel more or less likely?",
+          "access": "Interview proposal",
+          "data": "A non-leading structured guide on initial expectations, role clarity, conversations, barriers and signs of welcome.",
+          "analysis": "Compare recurring accounts and distinguish a welcoming moment from logistical reasons for not returning.",
+          "check": "Select a defined newcomer population and protect privacy in small clubs. Treat intention and attendance as distinct.",
+          "sourceIds": [
+            "belonging"
+          ]
+        },
+        {
+          "id": "revision-disagreement",
+          "title": "Negotiating a disagreement over shared work",
+          "kind": "less-common",
+          "pick": false,
+          "question": "How do adult learners describe deciding whose suggestion to adopt when revising a shared paragraph?",
+          "access": "Interview proposal",
+          "data": "Standard prompts about the competing ideas, evidence used, perceived roles, how the group resolved disagreement and what remained unresolved.",
+          "analysis": "Compare explanations based on evidence, role expectations and social convenience, including cases that challenge the initial categories.",
+          "check": "Use fictional or anonymised examples and avoid judging individuals. A post-task account may differ from what happened during the discussion.",
+          "sourceIds": []
+        },
+        {
+          "id": "bilingual-study-strategy",
+          "title": "Choosing which language to use when learning",
+          "kind": "less-common",
+          "pick": false,
+          "question": "How do adult bilingual learners decide which language to use when first learning an unfamiliar technical concept?",
+          "access": "Interview proposal",
+          "data": "A structured guide about reading, explaining, translating, checking an unfamiliar term and switching languages, tied to a shared non-sensitive scenario.",
+          "analysis": "Compare reported strategies for building understanding and for remembering the final terminology.",
+          "check": "Distinguish language preference from proficiency or availability of materials. Avoid asking about identity or immigration status.",
+          "sourceIds": [
+            "word-freq"
+          ]
+        },
+        {
+          "id": "study-partner-choice",
+          "title": "Why adult students choose to study alone or with others",
+          "kind": "common",
+          "pick": false,
+          "question": "How do adult learners who alternate between solo and group study describe their reasons for choosing one format?",
+          "access": "Interview proposal",
+          "data": "A structured guide on typical tasks, perceived accountability, distractions, group roles and situations favouring each format.",
+          "analysis": "Compare decision themes and keep preference separate from claims about achievement.",
+          "check": "Recruit people with experience of both formats to reduce one-sided hindsight. Avoid naming classmates.",
+          "sourceIds": []
+        }
+      ],
+      "id": "psychology",
+      "assessment": "Psychology (2027)",
+      "relatedPlannerPages": [
+        {
+          "label": "Psychology",
+          "url": "https://eduninja.net/ib/psychology/ia-planner"
+        }
+      ]
+    }
+  ]
+}

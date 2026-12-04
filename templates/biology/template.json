@@ -1,0 +1,390 @@
+{
+  "schemaVersion": 1,
+  "title": "EduNinja IA Writing Templates",
+  "publisher": "EduNinja",
+  "website": "https://eduninja.net/",
+  "onlinePlanner": "https://eduninja.net/ib/ia-planner",
+  "license": {
+    "id": "CC-BY-NC-4.0",
+    "url": "https://creativecommons.org/licenses/by-nc/4.0/",
+    "notice": "© 2026 EduNinja. CC BY-NC 4.0. Commercial use requires separate permission."
+  },
+  "templates": [
+    {
+      "subject": "Biology",
+      "edition": "first-2025",
+      "revision": 3,
+      "guide": {
+        "task": "Scientific investigation",
+        "frame": "How does [factor] affect [measurable biological response] in [defined organism or system] across [range or interval]? For observational data, ask how the two variables are related.",
+        "session": "First assessment 2025 · SL and HL",
+        "totalMarks": 24,
+        "scoringNote": "One scientific investigation of your own research question, submitted as a written report, is worth 20% at both SL and HL. The report limit is 3,000 words. Collect or select and analyse quantitative data. Depending on the question, practical work, fieldwork, modelling, databases or simulations may be suitable. If adapting a familiar or prescribed practical, extend the investigation meaningfully. IB marks each criterion by best fit. A criterion earns 0 when the work falls below its first band. The outline below is an EduNinja planning aid.",
+        "source": "https://ibpublishing.ibo.org/exinst/apps/exinst/index.html?chapter=1&doc=EX_instructions_2026_e&part=11",
+        "topics": [
+          {
+            "title": "Salinity and seed germination",
+            "question": "How does salt concentration affect the proportion of radish seeds that germinate within seven days?",
+            "evidence": "Germinated and total seed counts by treatment and replicate, with a consistent definition of germination.",
+            "firstCheck": "Run a small pilot to find a range that produces more than all-or-nothing germination."
+          },
+          {
+            "title": "Light and floating plant growth",
+            "question": "How does daily light duration relate to the change in duckweed frond count over one week?",
+            "evidence": "Frond counts under different light durations, with consistent starting density, nutrient solution and temperature.",
+            "firstCheck": "Check that your lamps do not warm the treatment groups by different amounts."
+          }
+        ],
+        "criteria": [
+          {
+            "name": "Research design",
+            "marks": 6,
+            "evidence": "1–2: The question lacks context, key data-collection choices are only listed, and a reader cannot repeat the work from the method.\n3–4: There is broad context, the choices for obtaining sufficient relevant data are described, and the method can be repeated with minor gaps.\n5–6: The question identifies variables and the system in a specific scientific context. Explain why the chosen measurement or dataset, range, repeats and controls yield enough relevant data, and give a reproducible method. Address relevant safety, ethical and environmental issues."
+          },
+          {
+            "name": "Data analysis",
+            "marks": 6,
+            "evidence": "1–2: Data recording and processing are hard to follow or use, uncertainty receives little attention, and substantial processing flaws prevent a valid answer.\n3–4: Recording and processing are clear or precise, but important problems in processing or uncertainty still limit the conclusion.\n5–6: Show raw and processed data clearly with conventions appropriate to the subject, address relevant uncertainty, and process the relevant data accurately enough to answer the question."
+          },
+          {
+            "name": "Conclusion",
+            "marks": 6,
+            "evidence": "1–2: The answer addresses the question but lacks support from the analysis, and the scientific comparison is superficial.\n3–4: The answer is only partly consistent with the analysis and makes a relevant comparison to existing scientific knowledge.\n5–6: Justify a direct answer using processed findings and their uncertainties. Explain what a comparison with a traceable scientific source or accepted value means for the conclusion."
+          },
+          {
+            "name": "Evaluation",
+            "marks": 6,
+            "evidence": "1–2: The report lists broadly applicable weaknesses or limitations and states practicable improvements.\n3–4: It describes weaknesses specific to the investigation and describes relevant improvements.\n5–6: Explain which specific weaknesses or limitations matter most and how they affect the result or its scope. Explain why each feasible change addresses the corresponding issue."
+          }
+        ],
+        "sections": [
+          {
+            "id": "design",
+            "title": "Research design",
+            "prompt": "Define the biological system and relevant mechanism. Plan quantitative measurements or a defensible dataset, enough independent sampling or repetitions, and how to account for biological variation and confounders.",
+            "criteria": [
+              "Research design"
+            ]
+          },
+          {
+            "id": "analysis",
+            "title": "Data analysis",
+            "prompt": "Plan how to turn observations into quantitative evidence. Choose a comparison or statistical summary suited to the design and sample size, and say how you will show variation and uncertainty.",
+            "criteria": [
+              "Data analysis"
+            ]
+          },
+          {
+            "id": "conclusion",
+            "title": "Conclusion",
+            "prompt": "Plan to compare the strength and direction of the observed pattern, once measured, with a relevant biological mechanism or published finding. Separate a causal claim from a correlation where the design requires it.",
+            "criteria": [
+              "Conclusion"
+            ]
+          },
+          {
+            "id": "evaluation",
+            "title": "Evaluation",
+            "prompt": "Identify the likely limits arising from biological variability, sampling or confounders. Explain what each would do to the interpretation and pair it with a feasible improvement.",
+            "criteria": [
+              "Evaluation"
+            ]
+          }
+        ],
+        "template": {
+          "schemaVersion": 1,
+          "blocks": [
+            {
+              "type": "heading",
+              "id": "heading-1",
+              "level": 1,
+              "text": "[Investigation title]"
+            },
+            {
+              "type": "paragraph",
+              "text": "Candidate personal code [ ]     Group members’ personal codes, where applicable [ ]     Word count [ ]"
+            },
+            {
+              "type": "heading",
+              "id": "heading-2",
+              "level": 1,
+              "text": "1. Introduction"
+            },
+            {
+              "type": "heading",
+              "id": "heading-3",
+              "level": 2,
+              "text": "Background and rationale"
+            },
+            {
+              "type": "paragraph",
+              "text": "[Biological process] occurs in [organism or system] when [relevant conditions]. This matters in [specific context] because [biological consequence supported by a citation]. In this investigation, [measured response] is used to indicate [biological outcome] because [link between the measurement and the process]."
+            },
+            {
+              "type": "paragraph",
+              "text": "A change in [factor] could alter [response] through [mechanism]. [Author, year] found [relevant result] under [conditions]. The present investigation examines [different range, population or setting]. I chose [species, developmental stage or defined population] because [reason tied to the mechanism and measurement]."
+            },
+            {
+              "type": "heading",
+              "id": "heading-4",
+              "level": 2,
+              "text": "Aim, research question and prediction"
+            },
+            {
+              "type": "paragraph",
+              "text": "The aim is to determine [specific comparison or relationship]. Research question: How does [factor and range or categories] affect [measured response with unit] in [organism or system] over [time period]?"
+            },
+            {
+              "type": "paragraph",
+              "text": "For observational data: Research question: What is the relationship between [exposure] and [outcome] in [defined population, setting and period]?"
+            },
+            {
+              "type": "paragraph",
+              "text": "I expect [direction or pattern, where a prediction is useful] because [mechanism and citation]."
+            },
+            {
+              "type": "heading",
+              "id": "heading-5",
+              "level": 1,
+              "text": "2. Method"
+            },
+            {
+              "type": "heading",
+              "id": "heading-6",
+              "level": 2,
+              "text": "Study design and variables"
+            },
+            {
+              "type": "paragraph",
+              "text": "I used [experimental, observational or secondary-data design]. The independent sampling unit was [unit]. Each group contained [number] independent units. [Reading schedule] generated [number] readings per unit, which were handled by [approach for repeated measurements]. The chosen range, spacing and sample size were suitable because [justification tied to the question]."
+            },
+            {
+              "type": "table",
+              "caption": "Table 1. Variables and conditions for [organism/system]",
+              "columns": [
+                "Factor or variable",
+                "Biological effect or purpose",
+                "How set, measured or monitored",
+                "Unit or target value"
+              ],
+              "rows": [
+                [
+                  "[ ]",
+                  "[ ]",
+                  "[ ]",
+                  "[ ]"
+                ],
+                [
+                  "[ ]",
+                  "[ ]",
+                  "[ ]",
+                  "[ ]"
+                ]
+              ]
+            },
+            {
+              "type": "heading",
+              "id": "heading-7",
+              "level": 2,
+              "text": "Materials and procedure"
+            },
+            {
+              "type": "paragraph",
+              "text": "The response was measured using [instrument or scoring method, resolution and units]. [Steps in the order actually carried out: select or allocate units, apply conditions or retrieve records, record measurements, check controls]. Deviations and missing observations were recorded as [how]. The method follows [citation and adaptation, if applicable]. [Explain the relevant safeguards and disposal, habitat protection or data permissions]."
+            },
+            {
+              "type": "figure",
+              "caption": "Figure 1. [Insert a labelled set-up diagram or sampling map where it clarifies the procedure.]",
+              "placeholder": "[Insert your own figure here]"
+            },
+            {
+              "type": "heading",
+              "id": "heading-8",
+              "level": 1,
+              "text": "3. Results"
+            },
+            {
+              "type": "heading",
+              "id": "heading-9",
+              "level": 2,
+              "text": "Observations and raw data"
+            },
+            {
+              "type": "paragraph",
+              "text": "Observations were taken at [times]. [Observation] was recorded for [sample or group], and [note whether it affected a reading]. Table 2 presents the original readings. [Describe measurement precision, any symbol for missing data, and the source of uncertainty.]"
+            },
+            {
+              "type": "table",
+              "caption": "Table 2. Raw [response] in [organism], over [time window]",
+              "columns": [
+                "Group or exposure",
+                "Independent sample ID",
+                "Time or trial",
+                "Raw response [unit]",
+                "Observation or flag"
+              ],
+              "rows": [
+                [
+                  "[ ]",
+                  "[ ]",
+                  "[ ]",
+                  "[ ]",
+                  "[ ]"
+                ],
+                [
+                  "[ ]",
+                  "[ ]",
+                  "[ ]",
+                  "[ ]",
+                  "[ ]"
+                ]
+              ]
+            },
+            {
+              "type": "heading",
+              "id": "heading-10",
+              "level": 2,
+              "text": "Processing and presentation"
+            },
+            {
+              "type": "paragraph",
+              "text": "I converted [raw reading] to [derived response] using [formula or rule]. For sample [ID], [insert one worked calculation, including units where relevant]. Table 3 shows [appropriate summary, sample size and variability or interval]. [Explain exclusions, repeat handling and whether they changed the result.]"
+            },
+            {
+              "type": "table",
+              "caption": "Table 3. Processed response by group",
+              "columns": [
+                "Condition",
+                "Independent n",
+                "Summary [unit]",
+                "Variation or uncertainty"
+              ],
+              "rows": [
+                [
+                  "[ ]",
+                  "[ ]",
+                  "[ ]",
+                  "[ ]"
+                ],
+                [
+                  "[ ]",
+                  "[ ]",
+                  "[ ]",
+                  "[ ]"
+                ]
+              ]
+            },
+            {
+              "type": "figure",
+              "caption": "Figure 2. [Insert the main graph. Caption the organism, group, response, period and what any uncertainty indicators show.]",
+              "placeholder": "[Insert your own figure here]"
+            },
+            {
+              "type": "heading",
+              "id": "heading-11",
+              "level": 1,
+              "text": "4. Discussion"
+            },
+            {
+              "type": "heading",
+              "id": "heading-12",
+              "level": 2,
+              "text": "What the evidence shows"
+            },
+            {
+              "type": "paragraph",
+              "text": "[Figure/Table] shows [specific contrast, direction or pattern], from [value and units] to [value and units]. [Discuss spread, anomalies or an uncertainty that affects the comparison.] The [descriptive or inferential method] suits this design because [reason]. [If used, report the test output and explain it in the context of the size and uncertainty of the effect.]"
+            },
+            {
+              "type": "heading",
+              "id": "heading-13",
+              "level": 2,
+              "text": "Biological interpretation"
+            },
+            {
+              "type": "paragraph",
+              "text": "This pattern is consistent with [mechanism] because [reason]. Compared with [published result and citation], the direction or magnitude [agrees/differs]. A relevant difference is [organism, stage, conditions or measurement], which could explain [specific discrepancy]."
+            },
+            {
+              "type": "heading",
+              "id": "heading-14",
+              "level": 1,
+              "text": "5. Conclusion"
+            },
+            {
+              "type": "paragraph",
+              "text": "Within [population, range and period], [direct answer to the research question]. The strongest evidence is [processed result with variability or uncertainty]. [State how far the conclusion applies and whether the design supports causation or association.]"
+            },
+            {
+              "type": "heading",
+              "id": "heading-15",
+              "level": 1,
+              "text": "6. Evaluation"
+            },
+            {
+              "type": "paragraph",
+              "text": "The most important limitation was [specific issue]. This is evident in [observation or feature of the design]. It could [change direction or magnitude, increase variability, or limit the scope] because [explain the effect]. Changing [specific step or instrument] to [feasible alternative] could [explain how it addresses the issue]."
+            },
+            {
+              "type": "table",
+              "caption": "Table 4. Evidence for limitations and targeted improvements",
+              "columns": [
+                "Specific issue and evidence",
+                "Effect on result",
+                "Relative importance",
+                "Feasible improvement and why"
+              ],
+              "rows": [
+                [
+                  "[ ]",
+                  "[ ]",
+                  "[ ]",
+                  "[ ]"
+                ],
+                [
+                  "[ ]",
+                  "[ ]",
+                  "[ ]",
+                  "[ ]"
+                ]
+              ]
+            },
+            {
+              "type": "heading",
+              "id": "heading-16",
+              "level": 1,
+              "text": "References"
+            },
+            {
+              "type": "paragraph",
+              "text": "[Add full references for the biological mechanism, comparison studies, data, adapted methods and borrowed figures.]"
+            }
+          ],
+          "sources": [
+            {
+              "title": "IB Biology guide, scientific investigation criteria",
+              "url": "https://xmltwo.ibo.org/publications/EAD/2026_EN/GR4/GR4-Biology_EN.pdf#page=126"
+            },
+            {
+              "title": "KeelClassroom, Bio IA First Draft",
+              "url": "https://www.keelclassroom.com/ia-resources"
+            },
+            {
+              "title": "AISM, IB Lab Report Checklist",
+              "url": "https://docs.google.com/document/d/1GdqMGWoeEd46pGXnQLfD4u9mN7pwpxF4oXuMiove284/edit"
+            }
+          ]
+        }
+      },
+      "citation": {
+        "title": "EduNinja Biology IA Writing Template",
+        "publisher": "EduNinja",
+        "canonicalUrl": "https://eduninja.net/ib/biology/ia-planner",
+        "packageVersion": "1.1.0",
+        "reviewedOn": "2026-12-04"
+      }
+    }
+  ],
+  "releaseVersion": "1.1.0",
+  "reviewedOn": "2026-12-04"
+}

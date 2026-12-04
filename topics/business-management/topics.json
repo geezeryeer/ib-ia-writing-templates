@@ -1,0 +1,411 @@
+{
+  "schemaVersion": 1,
+  "version": "1.0.0",
+  "reviewedOn": "2026-12-04",
+  "publisher": "EduNinja",
+  "license": {
+    "id": "CC-BY-NC-4.0",
+    "url": "https://creativecommons.org/licenses/by-nc/4.0/"
+  },
+  "onlinePlanner": "https://eduninja.net/ib/ia-planner",
+  "boards": [
+    {
+      "subject": "Business Management",
+      "edition": "first-2024",
+      "scope": "Twenty-four researchable decisions across marketing, operations, people and finance. Each direction includes a possible conceptual lens and a practical evidence test.",
+      "caveats": [
+        "Choose one named business organisation, one issue and one key concept (change, creativity, ethics or sustainability). A peer can provide a benchmark for that organisation.",
+        "Identify three to five supporting documents published within the permitted three years before formal IB submission in April or October. The documents should supply most of the evidence and present a range of perspectives.",
+        "The project has a 1,800-word limit. Choose tools that directly help answer the question. Limit conclusions to the measures and time window your documents actually support.",
+        "The accessibility label assumes the suggested evidence is available. For a local organisation, confirm explicit permission and a way to report results without disclosing confidential business or customer data."
+      ],
+      "sources": [
+        {
+          "id": "ib-guide",
+          "kind": "official",
+          "title": "IB Business Management guide, supporting documents",
+          "url": "https://www.ibo.org/globalassets/new-structure/university-admission/pdfs/subject-guides/business-management-guide.pdf#page=60",
+          "note": "Sets the three-year window and explains balance and primary or secondary evidence options."
+        },
+        {
+          "id": "ib-exam",
+          "kind": "official",
+          "title": "IB 2026 Business Management examiner instructions",
+          "url": "https://ibpublishing.ibo.org/exinst/apps/exinst/index.html?chapter=1&doc=EX_instructions_2026_e&part=10",
+          "note": "Confirms one organisation, one concept, three to five supporting documents, and the 1,800-word cap."
+        },
+        {
+          "id": "student",
+          "kind": "example",
+          "title": "Mingdao school-hosted student projects and supporting documents",
+          "url": "https://sites.google.com/ms.mingdao.edu.tw/ibbusinessmanagement/ia/ia-samples",
+          "note": "Shows project and evidence bundles for warehouse investment, sustainability and stakeholder issues."
+        },
+        {
+          "id": "reddit-source",
+          "kind": "community",
+          "title": "r/IBO student changing topic after finding too few sources",
+          "url": "https://www.reddit.com/r/IBO/comments/1jtl3n8/bm_ia_topic/",
+          "note": "The poster lacked supporting documents. Replies suggest a reported public-company decision."
+        },
+        {
+          "id": "reddit-discuss",
+          "kind": "community",
+          "title": "r/IBO discussion of selecting business IA topics",
+          "url": "https://www.reddit.com/r/IBO/comments/1rtvpxr/ib_hl_business_management_ia_ideas/",
+          "note": "A student seeks selection advice. A respondent recommends starting with public filings and credible outside perspectives."
+        },
+        {
+          "id": "reddit-ratio",
+          "kind": "community",
+          "title": "r/IBO discussion of conflicting ratio evidence",
+          "url": "https://www.reddit.com/r/IBO/comments/1g7sf7p",
+          "note": "Shows why figures and ratio definitions should be traced back to comparable reporting data."
+        },
+        {
+          "id": "sec",
+          "kind": "data",
+          "title": "SEC EDGAR filings search",
+          "url": "https://www.sec.gov/edgar/search/",
+          "note": "Access US public-company annual reports, quarterly results, material event notices and proxy filings."
+        },
+        {
+          "id": "ch",
+          "kind": "data",
+          "title": "Companies House records via GOV.UK",
+          "url": "https://www.gov.uk/get-information-about-a-company",
+          "note": "Check company status, filing dates and published document availability. Small-company filings may omit operating detail."
+        },
+        {
+          "id": "fda",
+          "kind": "data",
+          "title": "US FDA recall notices",
+          "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts",
+          "note": "Verify scope and timing of applicable US food, drug or other FDA-regulated product recalls."
+        }
+      ],
+      "topics": [
+        {
+          "id": "subscription-tiers",
+          "title": "An ad-supported subscription tier",
+          "kind": "common",
+          "pick": true,
+          "question": "To what extent has [streaming company]’s ad-supported tier helped it attract incremental paid users in [market]?",
+          "access": "Public filings and reporting",
+          "data": "Seek a tier launch announcement, segment or subscriber update, price comparison and independent coverage.",
+          "analysis": "Use segmentation and compare subscriber additions and average revenue, interpreting the trade-off through change.",
+          "check": "Reject the case if tier-specific or defensible market metrics are unavailable.",
+          "sourceIds": [
+            "sec"
+          ],
+          "variants": [
+            "Compare the response to bundling the tier with a partner."
+          ]
+        },
+        {
+          "id": "reusable-packaging",
+          "title": "Reusable packaging in a defined store network",
+          "kind": "less-common",
+          "pick": true,
+          "question": "Should [retailer] extend a reusable packaging pilot to [store format or region]?",
+          "access": "Published pilot with operations detail",
+          "data": "Find the pilot results, container cost or loss rate, return rules and an external assessment or stakeholder source.",
+          "analysis": "Compare cost per use across return-rate scenarios and evaluate convenience and waste through sustainability.",
+          "check": "Reject a pilot with publicity but no usage or return data.",
+          "sourceIds": []
+        },
+        {
+          "id": "recall-response",
+          "title": "A product recall and the business response",
+          "kind": "less-common",
+          "pick": true,
+          "question": "To what extent did [company]’s response to [one recall] protect sales or distribution of the affected product line?",
+          "access": "Public recall and company results",
+          "data": "Find the regulator notice, recall statement, product-line evidence, and independent retailer or analyst coverage.",
+          "analysis": "Analyse stakeholder responses and direct costs using ethics as the lens, then test how much sales or distribution data can show.",
+          "check": "Do not equate an unmeasured change in trust with a company-wide revenue movement.",
+          "sourceIds": [
+            "fda",
+            "sec"
+          ]
+        },
+        {
+          "id": "capacity-expansion",
+          "title": "Shifting fulfilment from outsourced to in-house",
+          "kind": "common",
+          "pick": true,
+          "question": "Should [business] bring fulfilment of [one product group or region] in-house?",
+          "access": "Company or cooperative local business access",
+          "data": "Find third-party quotes, current shipment volumes and service metrics, plus a lease or equipment estimate.",
+          "analysis": "Compare cost per order across capacity scenarios and evaluate control and service through change.",
+          "check": "Secure the relevant costs and volume before committing.",
+          "sourceIds": [
+            "student"
+          ]
+        },
+        {
+          "id": "inventory-markdown",
+          "title": "Demand forecasting and retail markdowns",
+          "kind": "less-common",
+          "pick": false,
+          "question": "How far did [retailer]’s new replenishment approach reduce markdown exposure in one product category?",
+          "access": "Company access or published segment metrics",
+          "data": "Find pilot dates, inventory and markdown data, product calendar, and a manager or external point of view.",
+          "analysis": "Compare inventory turnover or markdown share over comparable seasons and evaluate implementation through change.",
+          "check": "Stockouts, selling prices and product mix can move alongside markdowns.",
+          "sourceIds": []
+        },
+        {
+          "id": "membership-fee",
+          "title": "A membership fee increase",
+          "kind": "common",
+          "pick": true,
+          "question": "To what extent did [retailer]’s membership fee increase strengthen membership economics without material churn?",
+          "access": "Public company filings",
+          "data": "Seek the fee notice, renewal rates, membership revenue and a market comparison.",
+          "analysis": "Compare renewal and revenue before and after, and use segmentation to explain the impact through change.",
+          "check": "Account for lags as different renewals become due at different dates.",
+          "sourceIds": [
+            "sec"
+          ]
+        },
+        {
+          "id": "own-label",
+          "title": "A private-label launch",
+          "kind": "common",
+          "pick": false,
+          "question": "How far did [retailer]’s new store-brand range improve its competitive position in [category]?",
+          "access": "Public reports or retailer access",
+          "data": "Find price and shelf data, category share or sales mix, launch details and an independent competitor comparison.",
+          "analysis": "Use positioning and contribution where available to analyse differentiation through creativity.",
+          "check": "Check that evidence isolates the category rather than just total store growth.",
+          "sourceIds": []
+        },
+        {
+          "id": "store-location",
+          "title": "Opening a second branch",
+          "kind": "common",
+          "pick": false,
+          "question": "Should [local business] choose [site A] or [site B] for its next branch?",
+          "access": "Permission plus public site information",
+          "data": "Get both rents, opening cost estimates, footfall at matched periods and a realistic daily sales range.",
+          "analysis": "Use break-even and location factors to weigh trade-offs through change.",
+          "check": "Do not substitute passing footfall for demand without a conversion assumption you can explain.",
+          "sourceIds": [
+            "ch"
+          ]
+        },
+        {
+          "id": "refurbishment-trade-in",
+          "title": "Scaling a trade-in and refurbishment offer",
+          "kind": "less-common",
+          "pick": true,
+          "question": "Should [electronics retailer] expand trade-in for [product line] in [market]?",
+          "access": "Published offer and independent price data",
+          "data": "Collect trade-in quotes, resale prices or quality tiers, returns or refurbishment costs if available, and independent market evidence.",
+          "analysis": "Estimate gross contribution at different recovery rates and discuss e-waste and cannibalisation through sustainability.",
+          "check": "Find a defensible range for refurbishment cost and unusable units before drawing a profit conclusion.",
+          "sourceIds": []
+        },
+        {
+          "id": "shorter-workweek",
+          "title": "A four-day-workweek pilot",
+          "kind": "less-common",
+          "pick": false,
+          "question": "To what extent did [organisation]’s four-day pilot improve retention without reducing service?",
+          "access": "Reported pilot or permission to use aggregate data",
+          "data": "Find hours, pre/post turnover and service measures, policy dates and staff feedback.",
+          "analysis": "Compare turnover and output per hour while using change to explore adoption and scheduling.",
+          "check": "Confirm whether reported changes are in working days, total hours or both.",
+          "sourceIds": []
+        },
+        {
+          "id": "employee-progression",
+          "title": "Training for front-line progression",
+          "kind": "common",
+          "pick": false,
+          "question": "How far has [organisation]’s internal training improved retention in one employee group?",
+          "access": "Permission or public HR metrics",
+          "data": "Seek completion rates, promotions or vacancies, turnover by cohort and an employee view.",
+          "analysis": "Compare trained and comparison cohorts cautiously and evaluate implementation through change.",
+          "check": "Training selection can make the two groups systematically different.",
+          "sourceIds": []
+        },
+        {
+          "id": "brand-partnership",
+          "title": "Co-brand campaign reach and conversion",
+          "kind": "less-common",
+          "pick": false,
+          "question": "Was [company]’s co-brand campaign an effective way to win customers in [segment]?",
+          "access": "Published campaign case and market reporting",
+          "data": "Find campaign timelines, tracked conversions if available, target segment and an independent comparison.",
+          "analysis": "Compare reach and observable conversion against the stated marketing goal through creativity.",
+          "check": "Select an outcome with measured evidence and reject vanity metrics as proof of acquisition.",
+          "sourceIds": []
+        },
+        {
+          "id": "direct-channel",
+          "title": "Moving part of sales direct to consumers",
+          "kind": "common",
+          "pick": false,
+          "question": "How far has [brand]’s direct sales expansion improved the economics of [one product region]?",
+          "access": "Public filings and channel detail",
+          "data": "Find channel revenue, margins or selling costs, retail-partner responses and launch dates.",
+          "analysis": "Use channel strategy and a contribution comparison through change, accounting for fulfilment and acquisition costs.",
+          "check": "Direct-channel gross margin may conceal additional operating expenses.",
+          "sourceIds": [
+            "sec"
+          ]
+        },
+        {
+          "id": "price-architecture",
+          "title": "Value menu versus promotions",
+          "kind": "common",
+          "pick": false,
+          "question": "Should [food business] maintain an everyday value bundle or favour intermittent discounts?",
+          "access": "Public prices and store-level permission",
+          "data": "Obtain menu prices, unit costs, sales volumes under the two offers and evidence of substitution.",
+          "analysis": "Compare contribution per transaction and sensitivity to volumes through creativity.",
+          "check": "Use comparable periods and avoid treating discounted transactions as entirely new sales.",
+          "sourceIds": []
+        },
+        {
+          "id": "single-supplier",
+          "title": "Replacing a sole supplier with dual sourcing",
+          "kind": "less-common",
+          "pick": false,
+          "question": "Should [manufacturer] dual-source a key packaging or component input?",
+          "access": "Published disruption case or company permission",
+          "data": "Gather lead times, defect rates, quotes, minimum order sizes and the business impact of stockouts.",
+          "analysis": "Compare continuity and total costs across delay scenarios using change.",
+          "check": "Seek a realistic probability or bounded range for disruption rather than presenting a single estimate as fact.",
+          "sourceIds": []
+        },
+        {
+          "id": "facility-retrofit",
+          "title": "Energy-efficiency retrofit",
+          "kind": "less-common",
+          "pick": true,
+          "question": "Should [organisation] retrofit lighting or heating in one operating facility?",
+          "access": "Published investment case or permission",
+          "data": "Collect an upgrade quotation, recent utility usage, tariffs, equipment life and an independent performance estimate.",
+          "analysis": "Use simple payback and sensitivity, then evaluate resilience and environmental impact through sustainability.",
+          "check": "Normalise for opening hours and weather where appropriate and use a baseline bill.",
+          "sourceIds": []
+        },
+        {
+          "id": "franchise-mix",
+          "title": "Franchising new locations",
+          "kind": "common",
+          "pick": false,
+          "question": "Should [chain] use franchising for its next expansion in [one market]?",
+          "access": "Franchise filings and independent market research",
+          "data": "Find franchise disclosure, royalty and fee terms, expansion plan, margins and franchisee perspective.",
+          "analysis": "Compare capital exposure and control using change, with scenarios for fees and volume.",
+          "check": "Separate franchisor revenue from franchisee turnover and check whether territory rules are comparable.",
+          "sourceIds": [
+            "sec"
+          ]
+        },
+        {
+          "id": "merger-integration",
+          "title": "Integrating a narrowly scoped acquisition",
+          "kind": "common",
+          "pick": false,
+          "question": "To what extent has [company]’s acquisition of [unit] delivered the announced operating efficiencies?",
+          "access": "Public acquisition filings and independent reporting",
+          "data": "Collect the acquisition notice, stated efficiencies, post-deal segment disclosure and independent industry comparison.",
+          "analysis": "Compare named cost or volume targets and time frames through change, accounting for integration charges.",
+          "check": "Choose one stated outcome with before-and-after metrics and isolate unrelated portfolio changes.",
+          "sourceIds": [
+            "sec"
+          ]
+        },
+        {
+          "id": "accessibility-redesign",
+          "title": "An accessibility redesign for online checkout",
+          "kind": "less-common",
+          "pick": false,
+          "question": "Should [retailer] prioritise a redesigned checkout for customers using assistive technology?",
+          "access": "Public audit or permission with aggregate data",
+          "data": "Find published accessibility findings, checkout usability data, fix cost and an independent user perspective.",
+          "analysis": "Use stakeholder analysis and prioritise changes by user impact and delivery effort through ethics.",
+          "check": "Use consented anonymous usability evidence and avoid implying legal compliance from a limited test.",
+          "sourceIds": []
+        },
+        {
+          "id": "executive-incentives",
+          "title": "Changing management performance incentives",
+          "kind": "less-common",
+          "pick": false,
+          "question": "To what extent should [public company] change a specific bonus metric to support its stated business priorities?",
+          "access": "Public proxy or remuneration reports",
+          "data": "Find payout weights, actual outcomes, board rationale and an investor or regulator view.",
+          "analysis": "Evaluate alignment, incentives to game metrics and opportunity cost using ethics.",
+          "check": "Identify one metric and a plausible alternative whose outcomes can be compared.",
+          "sourceIds": [
+            "sec"
+          ]
+        },
+        {
+          "id": "business-model-lease",
+          "title": "Leasing rather than selling one product",
+          "kind": "less-common",
+          "pick": false,
+          "question": "Should [equipment business] offer leasing for [one model] to target [one segment]?",
+          "access": "Public prices and finance terms or local access",
+          "data": "Gather upfront and monthly prices, maintenance costs, asset life and buyer feedback.",
+          "analysis": "Compare cash flows and customer total cost at multiple utilisation levels through creativity.",
+          "check": "Consider end-of-term residual value and financing costs rather than monthly price alone.",
+          "sourceIds": []
+        },
+        {
+          "id": "share-buyback-alternative",
+          "title": "Share buyback versus operational investment",
+          "kind": "less-common",
+          "pick": false,
+          "question": "Was [company]’s buyback the stronger use of funds than [one disclosed project] in its stated circumstances?",
+          "access": "Public filings and investor materials",
+          "data": "Find the buyback notice, capital expenditure plan, liquidity position and independent market analysis.",
+          "analysis": "Compare cash allocation, debt risk and the value drivers of the alternative investment through change.",
+          "check": "Avoid treating an EPS increase from fewer shares as evidence that underlying operating profit improved.",
+          "sourceIds": [
+            "sec"
+          ]
+        },
+        {
+          "id": "water-sourcing",
+          "title": "Reducing manufacturing water dependence",
+          "kind": "less-common",
+          "pick": false,
+          "question": "Should [producer] install closed-loop water reuse at [one facility] to reduce disruption risk?",
+          "access": "Published site data and utility/regulatory evidence",
+          "data": "Find site water use, local tariffs/restrictions, project cost and a third-party assessment.",
+          "analysis": "Compare operating costs, disruption scenarios and stakeholder impacts through sustainability.",
+          "check": "Confirm the production site has its own water-use baseline or a justified estimate.",
+          "sourceIds": []
+        },
+        {
+          "id": "digital-queue",
+          "title": "Pre-orders versus walk-in service",
+          "kind": "less-common",
+          "pick": false,
+          "question": "Should [local food business] reserve capacity for pre-orders during its busiest service period?",
+          "access": "Permission and time observations",
+          "data": "Collect queue delays, throughput, order mix and staff input in matched periods.",
+          "analysis": "Compare capacity and average waits under plausible allocations, then evaluate adoption through creativity.",
+          "check": "Only use anonymous counts and distinguish pre-order pickup waits from walk-in queue waits.",
+          "sourceIds": []
+        }
+      ],
+      "id": "business-management",
+      "assessment": "Business Management (2024)",
+      "relatedPlannerPages": [
+        {
+          "label": "Business Management",
+          "url": "https://eduninja.net/ib/business-management/ia-planner"
+        }
+      ]
+    }
+  ]
+}

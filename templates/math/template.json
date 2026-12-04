@@ -1,0 +1,558 @@
+{
+  "schemaVersion": 1,
+  "title": "EduNinja IA Writing Templates",
+  "publisher": "EduNinja",
+  "website": "https://eduninja.net/",
+  "onlinePlanner": "https://eduninja.net/ib/ia-planner",
+  "license": {
+    "id": "CC-BY-NC-4.0",
+    "url": "https://creativecommons.org/licenses/by-nc/4.0/",
+    "notice": "© 2026 EduNinja. CC BY-NC 4.0. Commercial use requires separate permission."
+  },
+  "templates": [
+    {
+      "subject": "Maths AA",
+      "edition": "first-2021",
+      "revision": 3,
+      "guide": {
+        "task": "Mathematical exploration",
+        "frame": "How can [mathematical technique] explain or optimise [defined quantity] under [explicit assumptions]?",
+        "session": "2021 syllabus through November 2028 · SL and HL",
+        "totalMarks": 20,
+        "scoringNote": "Individual exploration on a chosen mathematical topic, worth 20% at SL and HL. The IB guide recommends about 12–20 double-spaced pages, including figures and excluding the bibliography. A–D use the same descriptors at SL and HL. E uses separate descriptors with the same six-mark maximum. The section sequence below is an EduNinja planning aid. IB applies the criteria across the work.",
+        "source": "https://xmltwo.ibo.org/publications/EAD/2026_EN/GR5/GR5-Maths_AA_EN.pdf#page=90",
+        "topics": [
+          {
+            "title": "Optimizing packaging",
+            "question": "Which dimensions minimize the surface area of a closed cylindrical container with fixed volume, and how does an allowance for seams change the result?",
+            "evidence": "Derivation of the area function, a justified minimum and a comparison after changing the assumptions.",
+            "firstCheck": "Specify the seam model and which dimensions are free to vary."
+          },
+          {
+            "title": "Approximating a track bend",
+            "question": "How closely can a circular arc and a quadratic curve approximate the same measured bend?",
+            "evidence": "A calibrated set of coordinates, fitted equations and residuals over a stated domain.",
+            "firstCheck": "Check that you can obtain a reliable scale and enough points along the bend."
+          }
+        ],
+        "criteria": [
+          {
+            "name": "Presentation",
+            "marks": 4,
+            "evidence": "1: some organization or coherence.\n2: both are partly evident.\n3: a clear, organized argument runs from aim to conclusion.\n4: that argument is also concise. Place each essential graph, table or diagram where it supports the reasoning. Reserve appendices for material such as large datasets or supplementary figures."
+          },
+          {
+            "name": "Mathematical communication",
+            "marks": 4,
+            "evidence": "1: some relevant communication is only partly suitable.\n2: some relevant communication is suitable.\n3: suitable notation and representations are mostly consistent.\n4: they remain consistent throughout. Define variables and terms where needed, label graphs and justify proof steps. A single well-chosen type of representation can suffice."
+          },
+          {
+            "name": "Personal engagement",
+            "marks": 3,
+            "evidence": "1: some ownership of the mathematics is visible.\n2: several distinct, authentic decisions advance the exploration and clarify the student’s intentions.\n3: repeated high-quality decisions advance it creatively, showing a strong grasp of the context. Show choices through the work itself, for example with an independently tested prediction or a justified change of approach."
+          },
+          {
+            "name": "Reflection",
+            "marks": 3,
+            "evidence": "1: limited reflection, such as simply reporting results.\n2: meaningful interpretation, such as linking back to the aim or comparing approaches or limits.\n3: substantial critical reflection advances the inquiry and explains why the result or limitations matter. Show this in the course of the investigation, or make a final reflection show how it shaped the development."
+          },
+          {
+            "name": "Use of mathematics",
+            "marks": 6,
+            "evidence": "SL\n1–3: from some relevant mathematics to work at course level, with understanding still limited. SL\n4: some errors and some understanding. SL\n5: mostly correct and good understanding. SL\n6: correct with thorough understanding. HL\n1–3: from limited understanding to correct, relevant course-level mathematics with some understanding. HL\n4: correct with good understanding. HL\n5: correct with either sophistication or rigour and thorough understanding. HL\n6: precise, sophisticated and rigorous, with thorough understanding throughout. A correct output alone does not demonstrate understanding."
+          }
+        ],
+        "sections": [
+          {
+            "id": "aim",
+            "title": "Aim and scope",
+            "prompt": "Introduce your chosen problem. Set a focused aim, define the quantities, and explain the choices that make the exploration your own.",
+            "criteria": [
+              "Presentation",
+              "Mathematical communication",
+              "Personal engagement"
+            ]
+          },
+          {
+            "id": "method",
+            "title": "Mathematics and working",
+            "prompt": "Derive the central relationship or justify the analytic method. Trace key reasoning, define symbols and show representative calculations. Use a graph or a tool where it clarifies the argument.",
+            "criteria": [
+              "Mathematical communication",
+              "Personal engagement",
+              "Use of mathematics"
+            ]
+          },
+          {
+            "id": "check",
+            "title": "Interpretation and reflection",
+            "prompt": "Test sensitivity to a chosen assumption, domain or boundary case. Explain where the result holds, compare methods when useful, and answer the stated aim.",
+            "criteria": [
+              "Reflection",
+              "Use of mathematics"
+            ]
+          },
+          {
+            "id": "conclude",
+            "title": "Conclusion and presentation check",
+            "prompt": "Answer your aim directly. Retain only working that develops the argument, place essential representations alongside the analysis, and cite your sources.",
+            "criteria": [
+              "Presentation",
+              "Mathematical communication",
+              "Reflection"
+            ]
+          }
+        ],
+        "template": {
+          "schemaVersion": 1,
+          "blocks": [
+            {
+              "type": "heading",
+              "id": "heading-1",
+              "level": 1,
+              "text": "[Exploration title]"
+            },
+            {
+              "type": "paragraph",
+              "text": "Course and level [AA or AI, SL or HL]     Assessment session [ ]"
+            },
+            {
+              "type": "heading",
+              "id": "heading-2",
+              "level": 1,
+              "text": "1. Introduction"
+            },
+            {
+              "type": "heading",
+              "id": "heading-3",
+              "level": 2,
+              "text": "Context and mathematical aim"
+            },
+            {
+              "type": "paragraph",
+              "text": "The problem I am exploring is [specific pattern, conjecture or applied problem]. It arises in [context] and can be expressed mathematically as [defined relationship or quantity]. My aim is to [prove, model, optimise or compare] [specific outcome] within [domain or constraints]."
+            },
+            {
+              "type": "paragraph",
+              "text": "The exploration starts with [definitions or data], develops [method, proof or model], and then tests [result against a case, data or alternative]. I chose this approach because [mathematical reason linked to the aim]."
+            },
+            {
+              "type": "heading",
+              "id": "heading-4",
+              "level": 1,
+              "text": "2. Mathematical setup"
+            },
+            {
+              "type": "paragraph",
+              "text": "Let [symbol] denote [quantity or object and units], defined on [domain]. I assume [conditions] because [reason and scope]. [If using data, describe the source, selection and units. If using a theorem, state the needed conditions.]"
+            },
+            {
+              "type": "figure",
+              "caption": "Figure 1. [Insert a labelled representation of the mathematical setup if it helps define the problem.]",
+              "placeholder": "[Insert your own figure here]"
+            },
+            {
+              "type": "heading",
+              "id": "heading-5",
+              "level": 1,
+              "text": "3. Mathematical exploration"
+            },
+            {
+              "type": "heading",
+              "id": "heading-6",
+              "level": 2,
+              "text": "First result"
+            },
+            {
+              "type": "paragraph",
+              "text": "I begin with [equation, definitions or first test]. Applying [rule or method] gives [intermediate step]. Therefore [result] under [conditions]. This step matters because [what it establishes for the aim]."
+            },
+            {
+              "type": "paragraph",
+              "text": "Eq. (1) [Insert your own equation, then define symbols and show the next step.]"
+            },
+            {
+              "type": "heading",
+              "id": "heading-7",
+              "level": 2,
+              "text": "Refinement or comparison"
+            },
+            {
+              "type": "paragraph",
+              "text": "[First result] led me to investigate [extension or alternative]. I used [method] to test [case], because [mathematical decision]. The comparison changes [assumption, estimate or interpretation] in this way: [explain]."
+            },
+            {
+              "type": "table",
+              "caption": "Table 1. Comparison of [cases or models], if useful",
+              "columns": [
+                "Case or model",
+                "Input or condition",
+                "Result",
+                "Interpretation"
+              ],
+              "rows": [
+                [
+                  "[ ]",
+                  "[ ]",
+                  "[ ]",
+                  "[ ]"
+                ],
+                [
+                  "[ ]",
+                  "[ ]",
+                  "[ ]",
+                  "[ ]"
+                ]
+              ]
+            },
+            {
+              "type": "figure",
+              "caption": "Figure 2. [Insert a graph or mathematical representation beside the argument it supports.]",
+              "placeholder": "[Insert your own figure here]"
+            },
+            {
+              "type": "heading",
+              "id": "heading-8",
+              "level": 1,
+              "text": "4. Interpretation and reflection"
+            },
+            {
+              "type": "paragraph",
+              "text": "The result means [mathematical interpretation in context]. A check using [limiting case, substitution, independent method or diagnostic] shows [what the check establishes]. Changing [key assumption] to [alternative] changes [result] by [effect]. This places a limit on [scope or accuracy]."
+            },
+            {
+              "type": "heading",
+              "id": "heading-9",
+              "level": 1,
+              "text": "5. Conclusion"
+            },
+            {
+              "type": "paragraph",
+              "text": "The exploration shows that [direct answer to the aim]. It applies to [domain or conditions] because [essential argument]. A natural follow-up is [mathematically meaningful extension]."
+            },
+            {
+              "type": "heading",
+              "id": "heading-10",
+              "level": 1,
+              "text": "References"
+            },
+            {
+              "type": "paragraph",
+              "text": "[Add sources for borrowed mathematical results, data, code, software or figures, as applicable.]"
+            }
+          ],
+          "sources": [
+            {
+              "title": "IB Mathematics AA guide, current exploration and rubric",
+              "url": "https://xmltwo.ibo.org/publications/EAD/2026_EN/GR5/GR5-Maths_AA_EN.pdf#page=90"
+            },
+            {
+              "title": "IB Mathematics AI guide, current exploration and rubric",
+              "url": "https://xmltwo.ibo.org/publications/EAD/2026_EN/GR5/GR5-Maths_AI_EN.pdf#page=91"
+            },
+            {
+              "title": "IB Maths AA 2029 subject brief",
+              "url": "https://www.ibo.org/globalassets/new-structure/programmes/dp/pdfs/sb_maths_analysis_en.pdf#page=4"
+            },
+            {
+              "title": "IB Maths AI 2029 subject brief",
+              "url": "https://www.ibo.org/globalassets/new-structure/programmes/dp/pdfs/sb_maths_application_en.pdf#page=4"
+            },
+            {
+              "title": "Ecolint Campus des Nations mathematics department, exploration process",
+              "url": "https://maths.nat.ecolint.ch/en/exploration/"
+            },
+            {
+              "title": "Revision Village mathematics IA resources, guided examples",
+              "url": "https://blog.revisionvillage.com/teacher-ia-mathematics-resources"
+            },
+            {
+              "title": "Maciej Flisak, AA and AI report outline",
+              "url": "https://maciejflisak.wixsite.com/mrflisaksworldofmath/aa-ai-internal-assessment"
+            }
+          ]
+        }
+      },
+      "citation": {
+        "title": "EduNinja Maths AA IA Writing Template",
+        "publisher": "EduNinja",
+        "canonicalUrl": "https://eduninja.net/ib/maths-aa/ia-planner",
+        "packageVersion": "1.1.0",
+        "reviewedOn": "2026-12-04"
+      }
+    },
+    {
+      "subject": "Maths AI",
+      "edition": "first-2021",
+      "revision": 3,
+      "guide": {
+        "task": "Mathematical exploration",
+        "frame": "How well does [model or statistical method] explain or predict [quantity] for [defined data or situation]?",
+        "session": "2021 syllabus through November 2028 · SL and HL",
+        "totalMarks": 20,
+        "scoringNote": "Individual exploration on a chosen mathematical topic, worth 20% at SL and HL. The IB guide recommends about 12–20 double-spaced pages, including figures and excluding the bibliography. A–D use the same descriptors at SL and HL. E uses separate descriptors with the same six-mark maximum. The section sequence below is an EduNinja planning aid. IB applies the criteria across the work.",
+        "source": "https://xmltwo.ibo.org/publications/EAD/2026_EN/GR5/GR5-Maths_AI_EN.pdf#page=91",
+        "topics": [
+          {
+            "title": "Predicting bike-share demand",
+            "question": "How well does temperature predict weekday bike-share hires in one city during a single season?",
+            "evidence": "Matched weather and hire records, a baseline model and errors on dates kept out of fitting.",
+            "firstCheck": "Confirm that both datasets cover the same dates and have clear treatment of missing days."
+          },
+          {
+            "title": "Modelling race times",
+            "question": "Does a linear or a power model better describe the relationship between race distance and winning time for a defined set of events?",
+            "evidence": "Comparable results, fitted parameters, residuals and sensitivity to the longest race distance.",
+            "firstCheck": "Specify which athletes, event categories and time window are comparable."
+          }
+        ],
+        "criteria": [
+          {
+            "name": "Presentation",
+            "marks": 4,
+            "evidence": "1: some organization or coherence.\n2: both are partly evident.\n3: a clear, organized argument runs from aim to conclusion.\n4: that argument is also concise. Place each essential graph, table or diagram where it supports the reasoning. Reserve appendices for material such as large datasets or supplementary figures."
+          },
+          {
+            "name": "Mathematical communication",
+            "marks": 4,
+            "evidence": "1: some relevant communication is only partly suitable.\n2: some relevant communication is suitable.\n3: suitable notation and representations are mostly consistent.\n4: they remain consistent throughout. Define variables and terms where needed, label graphs and justify proof steps. A single well-chosen type of representation can suffice."
+          },
+          {
+            "name": "Personal engagement",
+            "marks": 3,
+            "evidence": "1: some ownership of the mathematics is visible.\n2: several distinct, authentic decisions advance the exploration and clarify the student’s intentions.\n3: repeated high-quality decisions advance it creatively, showing a strong grasp of the context. Show choices through the work itself, for example with an independently tested prediction or a justified change of approach."
+          },
+          {
+            "name": "Reflection",
+            "marks": 3,
+            "evidence": "1: limited reflection, such as simply reporting results.\n2: meaningful interpretation, such as linking back to the aim or comparing approaches or limits.\n3: substantial critical reflection advances the inquiry and explains why the result or limitations matter. Show this in the course of the investigation, or make a final reflection show how it shaped the development."
+          },
+          {
+            "name": "Use of mathematics",
+            "marks": 6,
+            "evidence": "SL\n1–3: from some relevant mathematics to work at course level, with understanding still limited. SL\n4: some errors and some understanding. SL\n5: mostly correct and good understanding. SL\n6: correct with thorough understanding. HL\n1–3: from limited understanding to correct, relevant course-level mathematics with some understanding. HL\n4: correct with good understanding. HL\n5: correct with either sophistication or rigour and thorough understanding. HL\n6: precise, sophisticated and rigorous, with thorough understanding throughout. A correct output alone does not demonstrate understanding."
+          }
+        ],
+        "sections": [
+          {
+            "id": "aim",
+            "title": "Aim and scope",
+            "prompt": "Introduce your chosen problem. Set a focused aim, define the quantities, and explain the choices that make the exploration your own.",
+            "criteria": [
+              "Presentation",
+              "Mathematical communication",
+              "Personal engagement"
+            ]
+          },
+          {
+            "id": "method",
+            "title": "Mathematics and working",
+            "prompt": "Fit or apply an appropriate model or statistical method. Explain inputs, transformations, calculations and tool outputs with labelled representations. Show how each output informs the question.",
+            "criteria": [
+              "Mathematical communication",
+              "Personal engagement",
+              "Use of mathematics"
+            ]
+          },
+          {
+            "id": "check",
+            "title": "Interpretation and reflection",
+            "prompt": "Check model fit, error or variability with suitable diagnostics or a meaningful comparison. Explain limits of the data and model, then interpret the result in context.",
+            "criteria": [
+              "Reflection",
+              "Use of mathematics"
+            ]
+          },
+          {
+            "id": "conclude",
+            "title": "Conclusion and presentation check",
+            "prompt": "Answer your aim directly. Retain only working that develops the argument, place essential representations alongside the analysis, and cite your sources.",
+            "criteria": [
+              "Presentation",
+              "Mathematical communication",
+              "Reflection"
+            ]
+          }
+        ],
+        "template": {
+          "schemaVersion": 1,
+          "blocks": [
+            {
+              "type": "heading",
+              "id": "heading-1",
+              "level": 1,
+              "text": "[Exploration title]"
+            },
+            {
+              "type": "paragraph",
+              "text": "Course and level [AA or AI, SL or HL]     Assessment session [ ]"
+            },
+            {
+              "type": "heading",
+              "id": "heading-2",
+              "level": 1,
+              "text": "1. Introduction"
+            },
+            {
+              "type": "heading",
+              "id": "heading-3",
+              "level": 2,
+              "text": "Context and mathematical aim"
+            },
+            {
+              "type": "paragraph",
+              "text": "The problem I am exploring is [specific pattern, conjecture or applied problem]. It arises in [context] and can be expressed mathematically as [defined relationship or quantity]. My aim is to [prove, model, optimise or compare] [specific outcome] within [domain or constraints]."
+            },
+            {
+              "type": "paragraph",
+              "text": "The exploration starts with [definitions or data], develops [method, proof or model], and then tests [result against a case, data or alternative]. I chose this approach because [mathematical reason linked to the aim]."
+            },
+            {
+              "type": "heading",
+              "id": "heading-4",
+              "level": 1,
+              "text": "2. Mathematical setup"
+            },
+            {
+              "type": "paragraph",
+              "text": "Let [symbol] denote [quantity or object and units], defined on [domain]. I assume [conditions] because [reason and scope]. [If using data, describe the source, selection and units. If using a theorem, state the needed conditions.]"
+            },
+            {
+              "type": "figure",
+              "caption": "Figure 1. [Insert a labelled representation of the mathematical setup if it helps define the problem.]",
+              "placeholder": "[Insert your own figure here]"
+            },
+            {
+              "type": "heading",
+              "id": "heading-5",
+              "level": 1,
+              "text": "3. Mathematical exploration"
+            },
+            {
+              "type": "heading",
+              "id": "heading-6",
+              "level": 2,
+              "text": "First result"
+            },
+            {
+              "type": "paragraph",
+              "text": "I begin with [equation, definitions or first test]. Applying [rule or method] gives [intermediate step]. Therefore [result] under [conditions]. This step matters because [what it establishes for the aim]."
+            },
+            {
+              "type": "paragraph",
+              "text": "Eq. (1) [Insert your own equation, then define symbols and show the next step.]"
+            },
+            {
+              "type": "heading",
+              "id": "heading-7",
+              "level": 2,
+              "text": "Refinement or comparison"
+            },
+            {
+              "type": "paragraph",
+              "text": "[First result] led me to investigate [extension or alternative]. I used [method] to test [case], because [mathematical decision]. The comparison changes [assumption, estimate or interpretation] in this way: [explain]."
+            },
+            {
+              "type": "table",
+              "caption": "Table 1. Comparison of [cases or models], if useful",
+              "columns": [
+                "Case or model",
+                "Input or condition",
+                "Result",
+                "Interpretation"
+              ],
+              "rows": [
+                [
+                  "[ ]",
+                  "[ ]",
+                  "[ ]",
+                  "[ ]"
+                ],
+                [
+                  "[ ]",
+                  "[ ]",
+                  "[ ]",
+                  "[ ]"
+                ]
+              ]
+            },
+            {
+              "type": "figure",
+              "caption": "Figure 2. [Insert a graph or mathematical representation beside the argument it supports.]",
+              "placeholder": "[Insert your own figure here]"
+            },
+            {
+              "type": "heading",
+              "id": "heading-8",
+              "level": 1,
+              "text": "4. Interpretation and reflection"
+            },
+            {
+              "type": "paragraph",
+              "text": "The result means [mathematical interpretation in context]. A check using [limiting case, substitution, independent method or diagnostic] shows [what the check establishes]. Changing [key assumption] to [alternative] changes [result] by [effect]. This places a limit on [scope or accuracy]."
+            },
+            {
+              "type": "heading",
+              "id": "heading-9",
+              "level": 1,
+              "text": "5. Conclusion"
+            },
+            {
+              "type": "paragraph",
+              "text": "The exploration shows that [direct answer to the aim]. It applies to [domain or conditions] because [essential argument]. A natural follow-up is [mathematically meaningful extension]."
+            },
+            {
+              "type": "heading",
+              "id": "heading-10",
+              "level": 1,
+              "text": "References"
+            },
+            {
+              "type": "paragraph",
+              "text": "[Add sources for borrowed mathematical results, data, code, software or figures, as applicable.]"
+            }
+          ],
+          "sources": [
+            {
+              "title": "IB Mathematics AA guide, current exploration and rubric",
+              "url": "https://xmltwo.ibo.org/publications/EAD/2026_EN/GR5/GR5-Maths_AA_EN.pdf#page=90"
+            },
+            {
+              "title": "IB Mathematics AI guide, current exploration and rubric",
+              "url": "https://xmltwo.ibo.org/publications/EAD/2026_EN/GR5/GR5-Maths_AI_EN.pdf#page=91"
+            },
+            {
+              "title": "IB Maths AA 2029 subject brief",
+              "url": "https://www.ibo.org/globalassets/new-structure/programmes/dp/pdfs/sb_maths_analysis_en.pdf#page=4"
+            },
+            {
+              "title": "IB Maths AI 2029 subject brief",
+              "url": "https://www.ibo.org/globalassets/new-structure/programmes/dp/pdfs/sb_maths_application_en.pdf#page=4"
+            },
+            {
+              "title": "Ecolint Campus des Nations mathematics department, exploration process",
+              "url": "https://maths.nat.ecolint.ch/en/exploration/"
+            },
+            {
+              "title": "Revision Village mathematics IA resources, guided examples",
+              "url": "https://blog.revisionvillage.com/teacher-ia-mathematics-resources"
+            },
+            {
+              "title": "Maciej Flisak, AA and AI report outline",
+              "url": "https://maciejflisak.wixsite.com/mrflisaksworldofmath/aa-ai-internal-assessment"
+            }
+          ]
+        }
+      },
+      "citation": {
+        "title": "EduNinja Maths AI IA Writing Template",
+        "publisher": "EduNinja",
+        "canonicalUrl": "https://eduninja.net/ib/maths-ai/ia-planner",
+        "packageVersion": "1.1.0",
+        "reviewedOn": "2026-12-04"
+      }
+    }
+  ],
+  "releaseVersion": "1.1.0",
+  "reviewedOn": "2026-12-04"
+}

@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "If you use this template collection in your work, please cite it as follows."
+type: dataset
+title: "EduNinja IA Writing Templates for IB Diploma Students"
+authors:
+  - name: EduNinja
+    website: https://eduninja.net/
+version: "1.1.0"
+date-released: 2026-12-04
+url: https://eduninja.net/ib/ia-planner
+license: CC-BY-NC-4.0
+keywords:
+  - IB Diploma Programme
+  - internal assessment
+  - writing templates
+  - marking guidance

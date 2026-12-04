@@ -1,0 +1,2860 @@
+{
+  "schemaVersion": 1,
+  "title": "EduNinja IA Writing Templates",
+  "publisher": "EduNinja",
+  "website": "https://eduninja.net/",
+  "onlinePlanner": "https://eduninja.net/ib/ia-planner",
+  "license": {
+    "id": "CC-BY-NC-4.0",
+    "url": "https://creativecommons.org/licenses/by-nc/4.0/",
+    "notice": "© 2026 EduNinja. CC BY-NC 4.0. Commercial use requires separate permission."
+  },
+  "templates": [
+    {
+      "subject": "Biology",
+      "edition": "first-2025",
+      "revision": 3,
+      "guide": {
+        "task": "Scientific investigation",
+        "frame": "How does [factor] affect [measurable biological response] in [defined organism or system] across [range or interval]? For observational data, ask how the two variables are related.",
+        "session": "First assessment 2025 · SL and HL",
+        "totalMarks": 24,
+        "scoringNote": "One scientific investigation of your own research question, submitted as a written report, is worth 20% at both SL and HL. The report limit is 3,000 words. Collect or select and analyse quantitative data. Depending on the question, practical work, fieldwork, modelling, databases or simulations may be suitable. If adapting a familiar or prescribed practical, extend the investigation meaningfully. IB marks each criterion by best fit. A criterion earns 0 when the work falls below its first band. The outline below is an EduNinja planning aid.",
+        "source": "https://ibpublishing.ibo.org/exinst/apps/exinst/index.html?chapter=1&doc=EX_instructions_2026_e&part=11",
+        "topics": [
+          {
+            "title": "Salinity and seed germination",
+            "question": "How does salt concentration affect the proportion of radish seeds that germinate within seven days?",
+            "evidence": "Germinated and total seed counts by treatment and replicate, with a consistent definition of germination.",
+            "firstCheck": "Run a small pilot to find a range that produces more than all-or-nothing germination."
+          },
+          {
+            "title": "Light and floating plant growth",
+            "question": "How does daily light duration relate to the change in duckweed frond count over one week?",
+            "evidence": "Frond counts under different light durations, with consistent starting density, nutrient solution and temperature.",
+            "firstCheck": "Check that your lamps do not warm the treatment groups by different amounts."
+          }
+        ],
+        "criteria": [
+          {
+            "name": "Research design",
+            "marks": 6,
+            "evidence": "1–2: The question lacks context, key data-collection choices are only listed, and a reader cannot repeat the work from the method.\n3–4: There is broad context, the choices for obtaining sufficient relevant data are described, and the method can be repeated with minor gaps.\n5–6: The question identifies variables and the system in a specific scientific context. Explain why the chosen measurement or dataset, range, repeats and controls yield enough relevant data, and give a reproducible method. Address relevant safety, ethical and environmental issues."
+          },
+          {
+            "name": "Data analysis",
+            "marks": 6,
+            "evidence": "1–2: Data recording and processing are hard to follow or use, uncertainty receives little attention, and substantial processing flaws prevent a valid answer.\n3–4: Recording and processing are clear or precise, but important problems in processing or uncertainty still limit the conclusion.\n5–6: Show raw and processed data clearly with conventions appropriate to the subject, address relevant uncertainty, and process the relevant data accurately enough to answer the question."
+          },
+          {
+            "name": "Conclusion",
+            "marks": 6,
+            "evidence": "1–2: The answer addresses the question but lacks support from the analysis, and the scientific comparison is superficial.\n3–4: The answer is only partly consistent with the analysis and makes a relevant comparison to existing scientific knowledge.\n5–6: Justify a direct answer using processed findings and their uncertainties. Explain what a comparison with a traceable scientific source or accepted value means for the conclusion."
+          },
+          {
+            "name": "Evaluation",
+            "marks": 6,
+            "evidence": "1–2: The report lists broadly applicable weaknesses or limitations and states practicable improvements.\n3–4: It describes weaknesses specific to the investigation and describes relevant improvements.\n5–6: Explain which specific weaknesses or limitations matter most and how they affect the result or its scope. Explain why each feasible change addresses the corresponding issue."
+          }
+        ],
+        "sections": [
+          {
+            "id": "design",
+            "title": "Research design",
+            "prompt": "Define the biological system and relevant mechanism. Plan quantitative measurements or a defensible dataset, enough independent sampling or repetitions, and how to account for biological variation and confounders.",
+            "criteria": [
+              "Research design"
+            ]
+          },
+          {
+            "id": "analysis",
+            "title": "Data analysis",
+            "prompt": "Plan how to turn observations into quantitative evidence. Choose a comparison or statistical summary suited to the design and sample size, and say how you will show variation and uncertainty.",
+            "criteria": [
+              "Data analysis"
+            ]
+          },
+          {
+            "id": "conclusion",
+            "title": "Conclusion",
+            "prompt": "Plan to compare the strength and direction of the observed pattern, once measured, with a relevant biological mechanism or published finding. Separate a causal claim from a correlation where the design requires it.",
+            "criteria": [
+              "Conclusion"
+            ]
+          },
+          {
+            "id": "evaluation",
+            "title": "Evaluation",
+            "prompt": "Identify the likely limits arising from biological variability, sampling or confounders. Explain what each would do to the interpretation and pair it with a feasible improvement.",
+            "criteria": [
+              "Evaluation"
+            ]
+          }
+        ],
+        "template": {
+          "schemaVersion": 1,
+          "blocks": [
+            {
+              "type": "heading",
+              "id": "heading-1",
+              "level": 1,
+              "text": "[Investigation title]"
+            },
+            {
+              "type": "paragraph",
+              "text": "Candidate personal code [ ]     Group members’ personal codes, where applicable [ ]     Word count [ ]"
+            },
+            {
+              "type": "heading",
+              "id": "heading-2",
+              "level": 1,
+              "text": "1. Introduction"
+            },
+            {
+              "type": "heading",
+              "id": "heading-3",
+              "level": 2,
+              "text": "Background and rationale"
+            },
+            {
+              "type": "paragraph",
+              "text": "[Biological process] occurs in [organism or system] when [relevant conditions]. This matters in [specific context] because [biological consequence supported by a citation]. In this investigation, [measured response] is used to indicate [biological outcome] because [link between the measurement and the process]."
+            },
+            {
+              "type": "paragraph",
+              "text": "A change in [factor] could alter [response] through [mechanism]. [Author, year] found [relevant result] under [conditions]. The present investigation examines [different range, population or setting]. I chose [species, developmental stage or defined population] because [reason tied to the mechanism and measurement]."
+            },
+            {
+              "type": "heading",
+              "id": "heading-4",
+              "level": 2,
+              "text": "Aim, research question and prediction"
+            },
+            {
+              "type": "paragraph",
+              "text": "The aim is to determine [specific comparison or relationship]. Research question: How does [factor and range or categories] affect [measured response with unit] in [organism or system] over [time period]?"
+            },
+            {
+              "type": "paragraph",
+              "text": "For observational data: Research question: What is the relationship between [exposure] and [outcome] in [defined population, setting and period]?"
+            },
+            {
+              "type": "paragraph",
+              "text": "I expect [direction or pattern, where a prediction is useful] because [mechanism and citation]."
+            },
+            {
+              "type": "heading",
+              "id": "heading-5",
+              "level": 1,
+              "text": "2. Method"
+            },
+            {
+              "type": "heading",
+              "id": "heading-6",
+              "level": 2,
+              "text": "Study design and variables"
+            },
+            {
+              "type": "paragraph",
+              "text": "I used [experimental, observational or secondary-data design]. The independent sampling unit was [unit]. Each group contained [number] independent units. [Reading schedule] generated [number] readings per unit, which were handled by [approach for repeated measurements]. The chosen range, spacing and sample size were suitable because [justification tied to the question]."
+            },
+            {
+              "type": "table",
+              "caption": "Table 1. Variables and conditions for [organism/system]",
+              "columns": [
+                "Factor or variable",
+                "Biological effect or purpose",
+                "How set, measured or monitored",
+                "Unit or target value"
+              ],
+              "rows": [
+                [
+                  "[ ]",
+                  "[ ]",
+                  "[ ]",
+                  "[ ]"
+                ],
+                [
+                  "[ ]",
+                  "[ ]",
+                  "[ ]",
+                  "[ ]"
+                ]
+              ]
+            },
+            {
+              "type": "heading",
+              "id": "heading-7",
+              "level": 2,
+              "text": "Materials and procedure"
+            },
+            {
+              "type": "paragraph",
+              "text": "The response was measured using [instrument or scoring method, resolution and units]. [Steps in the order actually carried out: select or allocate units, apply conditions or retrieve records, record measurements, check controls]. Deviations and missing observations were recorded as [how]. The method follows [citation and adaptation, if applicable]. [Explain the relevant safeguards and disposal, habitat protection or data permissions]."
+            },
+            {
+              "type": "figure",
+              "caption": "Figure 1. [Insert a labelled set-up diagram or sampling map where it clarifies the procedure.]",
+              "placeholder": "[Insert your own figure here]"
+            },
+            {
+              "type": "heading",
+              "id": "heading-8",
+              "level": 1,
+              "text": "3. Results"
+            },
+            {
+              "type": "heading",
+              "id": "heading-9",
+              "level": 2,
+              "text": "Observations and raw data"
+            },
+            {
+              "type": "paragraph",
+              "text": "Observations were taken at [times]. [Observation] was recorded for [sample or group], and [note whether it affected a reading]. Table 2 presents the original readings. [Describe measurement precision, any symbol for missing data, and the source of uncertainty.]"
+            },
+            {
+              "type": "table",
+              "caption": "Table 2. Raw [response] in [organism], over [time window]",
+              "columns": [
+                "Group or exposure",
+                "Independent sample ID",
+                "Time or trial",
+                "Raw response [unit]",
+                "Observation or flag"
+              ],
+              "rows": [
+                [
+                  "[ ]",
+                  "[ ]",
+                  "[ ]",
+                  "[ ]",
+                  "[ ]"
+                ],
+                [
+                  "[ ]",
+                  "[ ]",
+                  "[ ]",
+                  "[ ]",
+                  "[ ]"
+                ]
+              ]
+            },
+            {
+              "type": "heading",
+              "id": "heading-10",
+              "level": 2,
+              "text": "Processing and presentation"
+            },
+            {
+              "type": "paragraph",
+              "text": "I converted [raw reading] to [derived response] using [formula or rule]. For sample [ID], [insert one worked calculation, including units where relevant]. Table 3 shows [appropriate summary, sample size and variability or interval]. [Explain exclusions, repeat handling and whether they changed the result.]"
+            },
+            {
+              "type": "table",
+              "caption": "Table 3. Processed response by group",
+              "columns": [
+                "Condition",
+                "Independent n",
+                "Summary [unit]",
+                "Variation or uncertainty"
+              ],
+              "rows": [
+                [
+                  "[ ]",
+                  "[ ]",
+                  "[ ]",
+                  "[ ]"
+                ],
+                [
+                  "[ ]",
+                  "[ ]",
+                  "[ ]",
+                  "[ ]"
+                ]
+              ]
+            },
+            {
+              "type": "figure",
+              "caption": "Figure 2. [Insert the main graph. Caption the organism, group, response, period and what any uncertainty indicators show.]",
+              "placeholder": "[Insert your own figure here]"
+            },
+            {
+              "type": "heading",
+              "id": "heading-11",
+              "level": 1,
+              "text": "4. Discussion"
+            },
+            {
+              "type": "heading",
+              "id": "heading-12",
+              "level": 2,
+              "text": "What the evidence shows"
+            },
+            {
+              "type": "paragraph",
+              "text": "[Figure/Table] shows [specific contrast, direction or pattern], from [value and units] to [value and units]. [Discuss spread, anomalies or an uncertainty that affects the comparison.] The [descriptive or inferential method] suits this design because [reason]. [If used, report the test output and explain it in the context of the size and uncertainty of the effect.]"
+            },
+            {
+              "type": "heading",
+              "id": "heading-13",
+              "level": 2,
+              "text": "Biological interpretation"
+            },
+            {
+              "type": "paragraph",
+              "text": "This pattern is consistent with [mechanism] because [reason]. Compared with [published result and citation], the direction or magnitude [agrees/differs]. A relevant difference is [organism, stage, conditions or measurement], which could explain [specific discrepancy]."
+            },
+            {
+              "type": "heading",
+              "id": "heading-14",
+              "level": 1,
+              "text": "5. Conclusion"
+            },
+            {
+              "type": "paragraph",
+              "text": "Within [population, range and period], [direct answer to the research question]. The strongest evidence is [processed result with variability or uncertainty]. [State how far the conclusion applies and whether the design supports causation or association.]"
+            },
+            {
+              "type": "heading",
+              "id": "heading-15",
+              "level": 1,
+              "text": "6. Evaluation"
+            },
+            {
+              "type": "paragraph",
+              "text": "The most important limitation was [specific issue]. This is evident in [observation or feature of the design]. It could [change direction or magnitude, increase variability, or limit the scope] because [explain the effect]. Changing [specific step or instrument] to [feasible alternative] could [explain how it addresses the issue]."
+            },
+            {
+              "type": "table",
+              "caption": "Table 4. Evidence for limitations and targeted improvements",
+              "columns": [
+                "Specific issue and evidence",
+                "Effect on result",
+                "Relative importance",
+                "Feasible improvement and why"
+              ],
+              "rows": [
+                [
+                  "[ ]",
+                  "[ ]",
+                  "[ ]",
+                  "[ ]"
+                ],
+                [
+                  "[ ]",
+                  "[ ]",
+                  "[ ]",
+                  "[ ]"
+                ]
+              ]
+            },
+            {
+              "type": "heading",
+              "id": "heading-16",
+              "level": 1,
+              "text": "References"
+            },
+            {
+              "type": "paragraph",
+              "text": "[Add full references for the biological mechanism, comparison studies, data, adapted methods and borrowed figures.]"
+            }
+          ],
+          "sources": [
+            {
+              "title": "IB Biology guide, scientific investigation criteria",
+              "url": "https://xmltwo.ibo.org/publications/EAD/2026_EN/GR4/GR4-Biology_EN.pdf#page=126"
+            },
+            {
+              "title": "KeelClassroom, Bio IA First Draft",
+              "url": "https://www.keelclassroom.com/ia-resources"
+            },
+            {
+              "title": "AISM, IB Lab Report Checklist",
+              "url": "https://docs.google.com/document/d/1GdqMGWoeEd46pGXnQLfD4u9mN7pwpxF4oXuMiove284/edit"
+            }
+          ]
+        }
+      },
+      "citation": {
+        "title": "EduNinja Biology IA Writing Template",
+        "publisher": "EduNinja",
+        "canonicalUrl": "https://eduninja.net/ib/biology/ia-planner",
+        "packageVersion": "1.1.0",
+        "reviewedOn": "2026-12-04"
+      }
+    },
+    {
+      "subject": "Business Management",
+      "edition": "first-2024",
+      "revision": 3,
+      "guide": {
+        "task": "Business research project",
+        "frame": "To what extent has [past action] helped, or should [proposed action] help, [one named organization] address [real business issue], viewed through [one IB key concept]?",
+        "session": "First assessment 2024 · SL and HL",
+        "totalMarks": 25,
+        "scoringNote": "Investigate a real issue affecting one organization. A forward- or backward-looking research question is allowed. Use exactly one lens: change, creativity, ethics or sustainability. Identify it on the title page. Attach three to five student-selected, relevant supporting documents dated within three years of IB submission. Primary and secondary research are permitted. The project has a 1,800-word limit and 25 raw marks, weighted 30% SL and 20% HL. The guide suggests introduction, main body and conclusion as one way to organize the project. The outline below is a planning aid.",
+        "source": "https://www.ibo.org/globalassets/new-structure/university-admission/pdfs/subject-guides/business-management-guide.pdf#page=59",
+        "topics": [
+          {
+            "title": "Reusable packaging at one retailer",
+            "question": "To what extent should a named retailer expand a refill scheme to reduce packaging while protecting margins?",
+            "evidence": "Recent documents on the pilot, cost drivers and customer uptake. Compare operational and customer evidence using sustainability.",
+            "firstCheck": "Check that you have decision-specific evidence beyond the retailer’s promotional claims."
+          },
+          {
+            "title": "A subscription price change",
+            "question": "To what extent should a named subscription business retain a recently introduced pricing tier to improve retention?",
+            "evidence": "Recent prices, performance disclosures and independent reporting. Use change to interpret the trade-off between uptake and revenue.",
+            "firstCheck": "Check whether retention or a defensible proxy is observable for the relevant period."
+          }
+        ],
+        "criteria": [
+          {
+            "name": "A · Integration of a key concept",
+            "marks": 5,
+            "evidence": "1: shows familiarity with the chosen concept.\n2: describes its link to the organization.\n3: analyses the link.\n4: brings that analysis into parts of the project.\n5: uses the link as an analytical lens throughout. An invalid concept earns 0. Put one of the four permitted concepts on the title page and use it to explain what the evidence means."
+          },
+          {
+            "name": "B · Supporting documents",
+            "marks": 4,
+            "evidence": "1: there are one or two documents, more than five, or documents of marginal relevance.\n2: three to five generally relevant documents lack depth in places.\n3: three to five are relevant and substantive.\n4: those documents also give a range of views. Use traceable, timely sources, attach them and highlight the passages used. Additional sources are cited separately."
+          },
+          {
+            "name": "C · Selection and application of tools and theories",
+            "marks": 4,
+            "evidence": "1: tool choice and use is limited or irrelevant.\n2: some tools or theories are applied with only a surface link to the question.\n3: generally suitable applications, with relevance uneven.\n4: tools or theories are chosen and applied effectively for a clear purpose in the inquiry. Show the inputs, application and what each result helps answer."
+          },
+          {
+            "name": "D · Analysis and evaluation",
+            "marks": 5,
+            "evidence": "1: little use of source data and no analysis or evaluation of the question.\n2: superficial use and limited analysis or evaluation.\n3: adequate data use supports some analysis and evaluation.\n4: sufficient data leads to largely effective analysis and evaluation with some synthesis.\n5: effective selection and use of the documents' data supports thorough analysis and evaluation, sustained synthesis, and consideration of assumptions and implications."
+          },
+          {
+            "name": "E · Conclusions",
+            "marks": 3,
+            "evidence": "1: the conclusion is thin or conflicts with the evidence.\n2: some conclusions follow from the evidence.\n3: conclusions consistently follow from the analysis and expressly answer the research question. State the judgement and the key evidence supporting it, with any qualifications relevant to the answer."
+          },
+          {
+            "name": "F · Structure",
+            "marks": 2,
+            "evidence": "1: the project has only limited organization.\n2: the structure is appropriate to the investigation. One workable sequence is context and method, analysis of the evidence using relevant business tools and the conceptual lens, then a conclusion that answers the question."
+          },
+          {
+            "name": "G · Presentation",
+            "marks": 2,
+            "evidence": "1: one or more required elements are missing.\n2: all are present: a title page, accurate contents, clear headings and subheadings, and numbered pages. The title page also identifies the concept and word count. Reference sources and supply the supporting documents."
+          }
+        ],
+        "sections": [
+          {
+            "id": "context",
+            "title": "Organization, issue and conceptual lens",
+            "prompt": "Name one organization, a real and bounded issue, one of the four concepts and the research question. Explain what the lens helps investigate.",
+            "criteria": [
+              "A · Integration of a key concept",
+              "F · Structure"
+            ]
+          },
+          {
+            "id": "sources",
+            "title": "Supporting documents and approach",
+            "prompt": "Identify three to five candidate source types and diverse views, check their dates and explain what each can contribute. Describe the research approach.",
+            "criteria": [
+              "B · Supporting documents",
+              "F · Structure"
+            ]
+          },
+          {
+            "id": "tools",
+            "title": "Tool selection and application",
+            "prompt": "Choose business tools or theories because they test the question. Link each analysis to evidence from the documents and the selected concept.",
+            "criteria": [
+              "C · Selection and application of tools and theories",
+              "A · Integration of a key concept"
+            ]
+          },
+          {
+            "id": "evaluation",
+            "title": "Synthesis and evaluation",
+            "prompt": "Integrate ideas and evidence across documents, weigh competing interpretations and expose assumptions and practical implications for this organization.",
+            "criteria": [
+              "D · Analysis and evaluation",
+              "A · Integration of a key concept"
+            ]
+          },
+          {
+            "id": "conclusion",
+            "title": "Conclusion",
+            "prompt": "Plan an explicit, evidence-backed answer to the research question, including any qualification warranted by the evidence.",
+            "criteria": [
+              "E · Conclusions"
+            ]
+          },
+          {
+            "id": "submission",
+            "title": "Presentation and submission check",
+            "prompt": "Check the title page, concept and word count, accurate contents, headings and page numbers, citations, bibliography and attached supporting documents.",
+            "criteria": [
+              "G · Presentation",
+              "B · Supporting documents"
+            ]
+          }
+        ],
+        "template": {
+          "schemaVersion": 1,
+          "blocks": [
+            {
+              "type": "heading",
+              "id": "heading-1",
+              "level": 1,
+              "text": "[Business research project title]"
+            },
+            {
+              "type": "paragraph",
+              "text": "Research question [ ]     Key concept [change, creativity, ethics or sustainability]     Word count [ ]"
+            },
+            {
+              "type": "heading",
+              "id": "heading-2",
+              "level": 1,
+              "text": "Contents"
+            },
+            {
+              "type": "paragraph",
+              "text": "Right-click and update this contents field after drafting."
+            },
+            {
+              "type": "heading",
+              "id": "heading-3",
+              "level": 1,
+              "text": "1. Introduction"
+            },
+            {
+              "type": "paragraph",
+              "text": "[Organisation] operates in [market or setting]. During [period], it faced [specific issue or decision], as shown by [relevant evidence]. This issue matters because [stakeholder or business consequence]. I examine it through [chosen concept], which makes [trade-off or aspect of the decision] important to judge."
+            },
+            {
+              "type": "paragraph",
+              "text": "Research question: [Focused question about one organisation and one issue]. I use [types of supporting evidence] and [appropriate tools] to evaluate [what the project will judge]."
+            },
+            {
+              "type": "heading",
+              "id": "heading-4",
+              "level": 1,
+              "text": "2. Method and evidence"
+            },
+            {
+              "type": "paragraph",
+              "text": "The main evidence comes from [3–5 supporting documents]. [Document] gives [specific metric or fact]. [Another document] represents [different view or evidence]. [Discuss date eligibility, relevance and limits.] Where evidence disagrees, I compare [relevant definitions, periods or incentives]."
+            },
+            {
+              "type": "table",
+              "caption": "Table 1. Supporting documents",
+              "columns": [
+                "ID",
+                "Source and publication date",
+                "Evidence to use",
+                "Limitation or viewpoint"
+              ],
+              "rows": [
+                [
+                  "[ ]",
+                  "[ ]",
+                  "[ ]",
+                  "[ ]"
+                ],
+                [
+                  "[ ]",
+                  "[ ]",
+                  "[ ]",
+                  "[ ]"
+                ]
+              ]
+            },
+            {
+              "type": "heading",
+              "id": "heading-5",
+              "level": 1,
+              "text": "3. Findings and analysis"
+            },
+            {
+              "type": "heading",
+              "id": "heading-6",
+              "level": 2,
+              "text": "Application of [tool or theory]"
+            },
+            {
+              "type": "paragraph",
+              "text": "[Tool] helps answer [part of the question]. Its inputs are [figures, findings or evidence], drawn from [document IDs and passage or table]. [Apply the tool and show a calculation or structured comparison.] The result indicates [organisation-specific interpretation]. It depends on [assumption]."
+            },
+            {
+              "type": "figure",
+              "caption": "Figure 1. [Insert your calculation, chart or comparison using traceable evidence.]",
+              "placeholder": "[Insert your own figure here]"
+            },
+            {
+              "type": "heading",
+              "id": "heading-7",
+              "level": 2,
+              "text": "Implications through the chosen concept"
+            },
+            {
+              "type": "paragraph",
+              "text": "For [option or perspective], the evidence suggests [result and reason]. Through the lens of [concept], this means [specific trade-off]. [Another option or interpretation] would change [outcome] because [supported comparison]."
+            },
+            {
+              "type": "heading",
+              "id": "heading-8",
+              "level": 1,
+              "text": "4. Evaluation"
+            },
+            {
+              "type": "paragraph",
+              "text": "[Strength of evidence] supports [claim], while [limitation or competing evidence] qualifies it. The most material uncertainty is [issue], because [how it might change the judgement for the organisation]. [Weigh the alternatives or consequences based on the evidence and concept.]"
+            },
+            {
+              "type": "heading",
+              "id": "heading-9",
+              "level": 1,
+              "text": "5. Conclusion"
+            },
+            {
+              "type": "paragraph",
+              "text": "[Direct answer to the research question.] The strongest evidence is [finding already analysed]. My conclusion applies under [conditions]. [State a material qualification or uncertainty.]"
+            },
+            {
+              "type": "heading",
+              "id": "heading-10",
+              "level": 1,
+              "text": "References and supporting documents"
+            },
+            {
+              "type": "paragraph",
+              "text": "[Add the bibliography. Attach and label the 3–5 designated supporting documents, highlighting the relevant extracts.]"
+            }
+          ],
+          "sources": [
+            {
+              "title": "IB Business Management guide, research project rules and criteria",
+              "url": "https://www.ibo.org/globalassets/new-structure/university-admission/pdfs/subject-guides/business-management-guide.pdf#page=59"
+            },
+            {
+              "title": "IB Business Management examiner instructions 2026",
+              "url": "https://ibpublishing.ibo.org/exinst/apps/exinst/index.html?chapter=1&doc=EX_instructions_2026_e&part=10"
+            },
+            {
+              "title": "IBMastery, Business Management project organization and document checklist",
+              "url": "https://www.ibmastery.com/blog/the-business-management-ia-structure"
+            },
+            {
+              "title": "Augment Education, supporting document selection and worked date check",
+              "url": "https://augment-education.com/subjects/business-management/internal-assessment/supporting-documents-and-research"
+            },
+            {
+              "title": "Teacher IA proposal and writing outline",
+              "url": "https://sites.google.com/view/ibbusinessandmanagement/ia/ia-research-proposal"
+            }
+          ]
+        }
+      },
+      "citation": {
+        "title": "EduNinja Business Management IA Writing Template",
+        "publisher": "EduNinja",
+        "canonicalUrl": "https://eduninja.net/ib/business-management/ia-planner",
+        "packageVersion": "1.1.0",
+        "reviewedOn": "2026-12-04"
+      }
+    },
+    {
+      "subject": "Chemistry",
+      "edition": "first-2025",
+      "revision": 3,
+      "guide": {
+        "task": "Scientific investigation",
+        "frame": "How does [chemical condition or composition] affect [measurable chemical outcome] in [defined system] within [range]?",
+        "session": "First assessment 2025 · SL and HL",
+        "totalMarks": 24,
+        "scoringNote": "One scientific investigation of your own research question, submitted as a written report, is worth 20% at both SL and HL. The report limit is 3,000 words. Collect or select and analyse quantitative data. Depending on the question, practical work, fieldwork, modelling, databases or simulations may be suitable. If adapting a familiar or prescribed practical, extend the investigation meaningfully. IB marks each criterion by best fit. A criterion earns 0 when the work falls below its first band. The outline below is an EduNinja planning aid.",
+        "source": "https://ibo.org/globalassets/new-structure/university-admission/pdfs/subject-guides/chemistry-guide.pdf#page=83",
+        "topics": [
+          {
+            "title": "Concentration and conductivity",
+            "question": "How does sodium chloride concentration affect the conductivity of dilute aqueous solutions at a fixed temperature?",
+            "evidence": "Repeated conductivity readings, concentration calculations, calibration records and solution temperatures.",
+            "firstCheck": "Ask whether a calibrated conductivity probe is available and check its usable range."
+          },
+          {
+            "title": "Acidity of fruit juices",
+            "question": "How does titratable acidity compare across three unsweetened apple juice brands?",
+            "evidence": "Repeat endpoint volumes for matched samples and calculate acid-equivalent concentration. Record product batches.",
+            "firstCheck": "Confirm a teacher-approved titration method and check whether juice colour obscures the endpoint."
+          }
+        ],
+        "criteria": [
+          {
+            "name": "Research design",
+            "marks": 6,
+            "evidence": "1–2: The question lacks context, key data-collection choices are only listed, and a reader cannot repeat the work from the method.\n3–4: There is broad context, the choices for obtaining sufficient relevant data are described, and the method can be repeated with minor gaps.\n5–6: The question identifies variables and the system in a specific scientific context. Explain why the chosen measurement or dataset, range, repeats and controls yield enough relevant data, and give a reproducible method. Address relevant safety, ethical and environmental issues."
+          },
+          {
+            "name": "Data analysis",
+            "marks": 6,
+            "evidence": "1–2: Data recording and processing are hard to follow or use, uncertainty receives little attention, and substantial processing flaws prevent a valid answer.\n3–4: Recording and processing are clear or precise, but important problems in processing or uncertainty still limit the conclusion.\n5–6: Show raw and processed data clearly with conventions appropriate to the subject, address relevant uncertainty, and process the relevant data accurately enough to answer the question."
+          },
+          {
+            "name": "Conclusion",
+            "marks": 6,
+            "evidence": "1–2: The answer addresses the question but lacks support from the analysis, and the scientific comparison is superficial.\n3–4: The answer is only partly consistent with the analysis and makes a relevant comparison to existing scientific knowledge.\n5–6: Justify a direct answer using processed findings and their uncertainties. Explain what a comparison with a traceable scientific source or accepted value means for the conclusion."
+          },
+          {
+            "name": "Evaluation",
+            "marks": 6,
+            "evidence": "1–2: The report lists broadly applicable weaknesses or limitations and states practicable improvements.\n3–4: It describes weaknesses specific to the investigation and describes relevant improvements.\n5–6: Explain which specific weaknesses or limitations matter most and how they affect the result or its scope. Explain why each feasible change addresses the corresponding issue."
+          }
+        ],
+        "sections": [
+          {
+            "id": "design",
+            "title": "Research design",
+            "prompt": "Ground the question in relevant chemistry. Specify the measurable quantity and justify how measurements or existing data, the range, controls and repeats can isolate the chemical relationship.",
+            "criteria": [
+              "Research design"
+            ]
+          },
+          {
+            "id": "analysis",
+            "title": "Data analysis",
+            "prompt": "Identify raw measurements, conversions, units and uncertainty. Choose how to express the chemical trend quantitatively and check that calculations and displays answer the question.",
+            "criteria": [
+              "Data analysis"
+            ]
+          },
+          {
+            "id": "conclusion",
+            "title": "Conclusion",
+            "prompt": "Plan to compare the measured trend or value with a traceable reference or chemical model using the processed evidence and uncertainty.",
+            "criteria": [
+              "Conclusion"
+            ]
+          },
+          {
+            "id": "evaluation",
+            "title": "Evaluation",
+            "prompt": "Identify specific weaknesses in the chemical measurement, controls or assumptions. Explain which would most alter the conclusion and what feasible improvement tests or reduces each weakness.",
+            "criteria": [
+              "Evaluation"
+            ]
+          }
+        ],
+        "template": {
+          "schemaVersion": 1,
+          "blocks": [
+            {
+              "type": "heading",
+              "id": "heading-1",
+              "level": 1,
+              "text": "[Investigation title]"
+            },
+            {
+              "type": "paragraph",
+              "text": "Candidate personal code [ ]     Group members’ personal codes, where applicable [ ]     Word count [ ]"
+            },
+            {
+              "type": "heading",
+              "id": "heading-2",
+              "level": 1,
+              "text": "1. Introduction"
+            },
+            {
+              "type": "heading",
+              "id": "heading-3",
+              "level": 2,
+              "text": "Chemical context and rationale"
+            },
+            {
+              "type": "paragraph",
+              "text": "In [chemical system], [relevant reaction, equilibrium or process] determines [target chemical quantity]. The chemical relationship is [equation, equilibrium expression or model, with citation]. Under [relevant conditions], changing [factor] is expected to change [quantity] because [chemical mechanism or principle]."
+            },
+            {
+              "type": "heading",
+              "id": "heading-4",
+              "level": 2,
+              "text": "Aim and research question"
+            },
+            {
+              "type": "paragraph",
+              "text": "This investigation examines [chemical relationship or comparison]. Research question: How does [factor, tested range and unit] affect [quantitative chemical response and unit] in [system]? I estimate the response from [direct signal] using [stoichiometric relationship, calibration or other measurement model]."
+            },
+            {
+              "type": "heading",
+              "id": "heading-5",
+              "level": 1,
+              "text": "2. Method"
+            },
+            {
+              "type": "heading",
+              "id": "heading-6",
+              "level": 2,
+              "text": "Conditions and measurement approach"
+            },
+            {
+              "type": "paragraph",
+              "text": "I selected [conditions] because [chemical or practical justification]. The composition and preparation of relevant materials were [concentration, purity or specification]. [Explain the instrument, calibration, blank or control where relevant, and how each reading corresponds to the target quantity.]"
+            },
+            {
+              "type": "table",
+              "caption": "Table 1. Conditions and apparatus",
+              "columns": [
+                "Variable or material",
+                "Value, range or concentration",
+                "Measurement or control",
+                "Resolution or uncertainty"
+              ],
+              "rows": [
+                [
+                  "[ ]",
+                  "[ ]",
+                  "[ ]",
+                  "[ ]"
+                ],
+                [
+                  "[ ]",
+                  "[ ]",
+                  "[ ]",
+                  "[ ]"
+                ]
+              ]
+            },
+            {
+              "type": "heading",
+              "id": "heading-7",
+              "level": 2,
+              "text": "Procedure and precautions"
+            },
+            {
+              "type": "paragraph",
+              "text": "[Describe preparation, measurement sequence and repeated trials as performed. Explain how relevant conditions were controlled and how data were recorded. State applicable hazard controls and disposal. For secondary data, give source, conditions and reproducible filtering.]"
+            },
+            {
+              "type": "figure",
+              "caption": "Figure 1. [Insert a labelled apparatus or measurement workflow if useful.]",
+              "placeholder": "[Insert your own figure here]"
+            },
+            {
+              "type": "heading",
+              "id": "heading-8",
+              "level": 1,
+              "text": "3. Results and analysis"
+            },
+            {
+              "type": "paragraph",
+              "text": "Table 2 shows [direct readings and meaningful qualitative observations]. The target quantity was calculated from [signal] using [reaction ratio, calibration or model]. For [trial], [worked conversion with units and relevant uncertainty]. [Explain reference values, anomalies and corrections where used.]"
+            },
+            {
+              "type": "table",
+              "caption": "Table 2. Primary observations",
+              "columns": [
+                "Condition",
+                "Trial",
+                "Primary reading [unit]",
+                "Uncertainty",
+                "Observation"
+              ],
+              "rows": [
+                [
+                  "[ ]",
+                  "[ ]",
+                  "[ ]",
+                  "[ ]",
+                  "[ ]"
+                ],
+                [
+                  "[ ]",
+                  "[ ]",
+                  "[ ]",
+                  "[ ]",
+                  "[ ]"
+                ]
+              ]
+            },
+            {
+              "type": "table",
+              "caption": "Table 3. Derived chemical results",
+              "columns": [
+                "Condition",
+                "Derived quantity [unit]",
+                "Variation or uncertainty",
+                "Method of conversion"
+              ],
+              "rows": [
+                [
+                  "[ ]",
+                  "[ ]",
+                  "[ ]",
+                  "[ ]"
+                ],
+                [
+                  "[ ]",
+                  "[ ]",
+                  "[ ]",
+                  "[ ]"
+                ]
+              ]
+            },
+            {
+              "type": "figure",
+              "caption": "Figure 2. [Insert the main relationship or comparison, with units and any relevant uncertainty.]",
+              "placeholder": "[Insert your own figure here]"
+            },
+            {
+              "type": "paragraph",
+              "text": "The processed results show [quantified trend or difference]. [Explain how the plotted relationship or comparison addresses the question and why any model used suits the data.]"
+            },
+            {
+              "type": "heading",
+              "id": "heading-9",
+              "level": 1,
+              "text": "4. Discussion"
+            },
+            {
+              "type": "paragraph",
+              "text": "The pattern is chemically consistent with [mechanism and citation]. It [agrees/differs] with [traceable comparison] under [conditions]. A relevant difference in [method or chemical conditions] could [explain the effect]."
+            },
+            {
+              "type": "heading",
+              "id": "heading-10",
+              "level": 1,
+              "text": "5. Conclusion"
+            },
+            {
+              "type": "paragraph",
+              "text": "Within [conditions], [direct answer], supported by [specific processed result and uncertainty]."
+            },
+            {
+              "type": "heading",
+              "id": "heading-11",
+              "level": 1,
+              "text": "6. Evaluation"
+            },
+            {
+              "type": "paragraph",
+              "text": "[Specific chemical or measurement limitation] could affect [derived result] by [reason and direction or uncertainty]. [Evidence] suggests [relative importance]. I would change [concrete step] because [explain why that change would improve the measurement]."
+            },
+            {
+              "type": "table",
+              "caption": "Table 4. Evaluation",
+              "columns": [
+                "Evidence of limitation",
+                "Chemical or measurement effect",
+                "Importance",
+                "Targeted improvement"
+              ],
+              "rows": [
+                [
+                  "[ ]",
+                  "[ ]",
+                  "[ ]",
+                  "[ ]"
+                ],
+                [
+                  "[ ]",
+                  "[ ]",
+                  "[ ]",
+                  "[ ]"
+                ]
+              ]
+            },
+            {
+              "type": "heading",
+              "id": "heading-12",
+              "level": 1,
+              "text": "References"
+            },
+            {
+              "type": "paragraph",
+              "text": "[Add references for the background chemistry, adopted method, comparison, data and figures.]"
+            }
+          ],
+          "sources": [
+            {
+              "title": "IB Chemistry guide, scientific investigation criteria",
+              "url": "https://ibo.org/globalassets/new-structure/university-admission/pdfs/subject-guides/chemistry-guide.pdf#page=83"
+            },
+            {
+              "title": "Largo High School, Chemistry IA Rough Draft Template",
+              "url": "https://resources.finalsite.net/images/v1778591220/pcsborg/txhvvgp8cswvjm7ozjzr/IAOutlineTemplate.pdf"
+            },
+            {
+              "title": "Dublin City Schools Emerald Campus, Chemistry IA Sample Layout",
+              "url": "https://sites.google.com/dublinschools.net/ib-chemistry-ebook2025/the-internal-assessment-ia"
+            }
+          ]
+        }
+      },
+      "citation": {
+        "title": "EduNinja Chemistry IA Writing Template",
+        "publisher": "EduNinja",
+        "canonicalUrl": "https://eduninja.net/ib/chemistry/ia-planner",
+        "packageVersion": "1.1.0",
+        "reviewedOn": "2026-12-04"
+      }
+    },
+    {
+      "subject": "Economics",
+      "edition": "first-2022",
+      "revision": 4,
+      "guide": {
+        "task": "Portfolio of three news-based commentaries",
+        "frame": "How can [economic model] and [unused key concept] explain the effects of [event or policy] reported in [qualifying news article], and what judgement follows?",
+        "session": "First assessment 2022 · SL and HL",
+        "totalMarks": 45,
+        "scoringNote": "Write three commentaries of up to 800 words each, for microeconomics, macroeconomics and the global economy. Use a different news source and key concept each time. Include each original article. If the article is in another language, include a full translation. Article age is measured at the time of writing. Record source, dates, unit, concept and word count. A–E give 14 per commentary. F adds up to 3 once for the portfolio, for 45 in total. The IA contributes 30% at SL and 20% at HL. Use the outline below to plan one commentary; the portfolio check applies to all three.",
+        "source": "https://www.ibo.org/globalassets/new-structure/university-admission/pdfs/subject-guides/economics-guide.pdf#page=75",
+        "topics": [
+          {
+            "title": "A city introduces a congestion charge",
+            "question": "How could a new congestion charge affect traffic and welfare in a named city?",
+            "evidence": "An eligible news article about the actual charge, its scope and affected groups. Try a negative externality diagram and the concept of intervention.",
+            "firstCheck": "Find an article about a specific decision with enough context for stakeholder evaluation."
+          },
+          {
+            "title": "A central bank changes interest rates",
+            "question": "What trade-offs follow a named central bank’s latest rate change?",
+            "evidence": "An eligible news report giving the decision and recent inflation or growth context. Connect the transmission mechanism to a suitable key concept.",
+            "firstCheck": "Choose a specific announcement date and test which policy objective the article supports."
+          }
+        ],
+        "criteria": [
+          {
+            "name": "A · Diagrams",
+            "marks": 3,
+            "evidence": "1: a relevant diagram is offered with no usable explanation.\n2: relevant, accurate, correctly labelled diagrams have only a brief explanation.\n3: the explanation walks the reader through what each relevant curve, shift and outcome means for the article. One well-chosen diagram can earn full marks when the analysis needs only one."
+          },
+          {
+            "name": "B · Terminology",
+            "marks": 2,
+            "evidence": "1: the commentary includes economic terms relevant to the article.\n2: it uses those terms accurately and appropriately throughout. Introduce terminology where it explains the event or mechanism rather than spending words defining every term."
+          },
+          {
+            "name": "C · Application and analysis",
+            "marks": 3,
+            "evidence": "1: some relevant theory is applied, with little analytical development.\n2: theory is applied throughout and the analysis is suitable.\n3: theory is applied throughout and the analysis explains the article's particular effects convincingly. Tie each step in the causal chain to facts in the submitted article."
+          },
+          {
+            "name": "D · Key concept",
+            "marks": 3,
+            "evidence": "0 applies if the concept has already been used in another commentary.\n1: an identified concept is tentatively linked to the article.\n2: the connection is partly explained.\n3: the commentary explains clearly how that concept helps interpret the article's specific issue."
+          },
+          {
+            "name": "E · Evaluation",
+            "marks": 3,
+            "evidence": "1: a judgement has little reasoning behind it.\n2: the judgement has sound support.\n3: the argument supporting the judgement is effective and balanced. Weigh the trade-offs that actually follow from the case, such as who bears costs, how effects vary over time or which assumptions could change the result."
+          },
+          {
+            "name": "F · Rubric requirements",
+            "marks": 3,
+            "evidence": "The portfolio earns one mark for each complete condition: three distinct syllabus units other than the introduction, three distinct appropriate news sources, and articles published no more than a year before their respective commentaries were written. Duplicate concepts affect criterion D. The 800-word reading limit is separate from F."
+          }
+        ],
+        "sections": [
+          {
+            "id": "article",
+            "title": "Article and key concept",
+            "prompt": "Identify what qualifying article to look for, its syllabus unit and one unused concept. Use a hypothetical source description until the student finds the actual article.",
+            "criteria": [
+              "D · Key concept"
+            ]
+          },
+          {
+            "id": "diagram",
+            "title": "Economic diagram and terminology",
+            "prompt": "Pick the relevant textbook model, then say how to label and explain it for the chosen event. Identify the terms that do the analytical work.",
+            "criteria": [
+              "A · Diagrams",
+              "B · Terminology"
+            ]
+          },
+          {
+            "id": "analysis",
+            "title": "Application and analysis",
+            "prompt": "Trace how facts from the article lead through the economic mechanism to its predicted effects. Keep the outline to evidence from the submitted article and theory.",
+            "criteria": [
+              "C · Application and analysis"
+            ]
+          },
+          {
+            "id": "evaluation",
+            "title": "Balanced judgement",
+            "prompt": "Plan how to weigh credible trade-offs and assumptions and reach a judgement about the article's specific event or policy.",
+            "criteria": [
+              "E · Evaluation"
+            ]
+          },
+          {
+            "id": "portfolio",
+            "title": "Portfolio compliance check",
+            "prompt": "Check the three units, three news sources, article publication dates relative to writing and one different key concept per commentary.",
+            "criteria": [
+              "F · Rubric requirements",
+              "D · Key concept"
+            ]
+          }
+        ],
+        "template": {
+          "schemaVersion": 1,
+          "blocks": [
+            {
+              "type": "heading",
+              "id": "heading-1",
+              "level": 1,
+              "text": "Commentary 1 · Microeconomics"
+            },
+            {
+              "type": "paragraph",
+              "text": "In this commentary, define the market and explain how a change in incentives, market outcomes or welfare affects identifiable groups."
+            },
+            {
+              "type": "heading",
+              "id": "heading-2",
+              "level": 2,
+              "text": "Article record"
+            },
+            {
+              "type": "paragraph",
+              "text": "Original headline [ ]     Publisher and URL [ ]     Publication date [ ]     Access date, for web sources [ ]"
+            },
+            {
+              "type": "paragraph",
+              "text": "Commentary writing date [ ]     Syllabus unit Microeconomics     Key concept [ ]     Word count [ ]"
+            },
+            {
+              "type": "heading",
+              "id": "heading-3",
+              "level": 2,
+              "text": "Opening paragraph"
+            },
+            {
+              "type": "paragraph",
+              "text": "[Publisher] reports that [specific event or policy, place and date]. This affects [named market, economy or stakeholders]. One detail that matters for the analysis is [fact or figure from the article]. Through the lens of [key concept], the main issue is [precise economic question or tension]."
+            },
+            {
+              "type": "heading",
+              "id": "heading-4",
+              "level": 2,
+              "text": "Diagram and explanation"
+            },
+            {
+              "type": "paragraph",
+              "text": "In Figure 1, [axes, curves and starting position] represent [article-specific situation]. [Event or intervention] changes [incentive or constraint], causing [curve shift or movement] from [label] to [label]. This implies [effect on observed or predicted outcome], given [relevant assumptions]."
+            },
+            {
+              "type": "figure",
+              "caption": "Figure 1. [Insert the relevant diagram with labelled axes, equilibria and changes; renumber if useful.]",
+              "placeholder": "[Insert your own figure here]"
+            },
+            {
+              "type": "heading",
+              "id": "heading-5",
+              "level": 2,
+              "text": "Economic analysis"
+            },
+            {
+              "type": "paragraph",
+              "text": "The article’s report of [evidence] matters because [economic mechanism]. When [first change], [next behaviour] follows, leading to [outcome]. This helps explain [specific consequence for an actor or indicator]. The relationship to [key concept] is [what the concept explains about the result]."
+            },
+            {
+              "type": "heading",
+              "id": "heading-6",
+              "level": 2,
+              "text": "Evaluation and judgement"
+            },
+            {
+              "type": "paragraph",
+              "text": "For [stakeholder], the likely benefit or cost is [reasoned consequence]. However, under [specific condition, time horizon or alternative], the outcome could differ because [economic reasoning]. On balance, [conditional conclusion about the event or policy], mainly because [strongest evidence and reasoning]."
+            },
+            {
+              "type": "heading",
+              "id": "heading-7",
+              "level": 2,
+              "text": "Article attachment"
+            },
+            {
+              "type": "paragraph",
+              "text": "[Attach the original article. Highlight the relevant section if the source is lengthy. Add a translation if required.]"
+            },
+            {
+              "type": "heading",
+              "id": "heading-8",
+              "level": 1,
+              "text": "Commentary 2 · Macroeconomics"
+            },
+            {
+              "type": "paragraph",
+              "text": "In this commentary, name the economy and show the transmission from the event or policy to a relevant aggregate outcome."
+            },
+            {
+              "type": "heading",
+              "id": "heading-9",
+              "level": 2,
+              "text": "Article record"
+            },
+            {
+              "type": "paragraph",
+              "text": "Original headline [ ]     Publisher and URL [ ]     Publication date [ ]     Access date, for web sources [ ]"
+            },
+            {
+              "type": "paragraph",
+              "text": "Commentary writing date [ ]     Syllabus unit Macroeconomics     Key concept [ ]     Word count [ ]"
+            },
+            {
+              "type": "heading",
+              "id": "heading-10",
+              "level": 2,
+              "text": "Opening paragraph"
+            },
+            {
+              "type": "paragraph",
+              "text": "[Publisher] reports that [specific event or policy, place and date]. This affects [named market, economy or stakeholders]. One detail that matters for the analysis is [fact or figure from the article]. Through the lens of [key concept], the main issue is [precise economic question or tension]."
+            },
+            {
+              "type": "heading",
+              "id": "heading-11",
+              "level": 2,
+              "text": "Diagram and explanation"
+            },
+            {
+              "type": "paragraph",
+              "text": "In Figure 1, [axes, curves and starting position] represent [article-specific situation]. [Event or intervention] changes [incentive or constraint], causing [curve shift or movement] from [label] to [label]. This implies [effect on observed or predicted outcome], given [relevant assumptions]."
+            },
+            {
+              "type": "figure",
+              "caption": "Figure 1. [Insert the relevant diagram with labelled axes, equilibria and changes; renumber if useful.]",
+              "placeholder": "[Insert your own figure here]"
+            },
+            {
+              "type": "heading",
+              "id": "heading-12",
+              "level": 2,
+              "text": "Economic analysis"
+            },
+            {
+              "type": "paragraph",
+              "text": "The article’s report of [evidence] matters because [economic mechanism]. When [first change], [next behaviour] follows, leading to [outcome]. This helps explain [specific consequence for an actor or indicator]. The relationship to [key concept] is [what the concept explains about the result]."
+            },
+            {
+              "type": "heading",
+              "id": "heading-13",
+              "level": 2,
+              "text": "Evaluation and judgement"
+            },
+            {
+              "type": "paragraph",
+              "text": "For [stakeholder], the likely benefit or cost is [reasoned consequence]. However, under [specific condition, time horizon or alternative], the outcome could differ because [economic reasoning]. On balance, [conditional conclusion about the event or policy], mainly because [strongest evidence and reasoning]."
+            },
+            {
+              "type": "heading",
+              "id": "heading-14",
+              "level": 2,
+              "text": "Article attachment"
+            },
+            {
+              "type": "paragraph",
+              "text": "[Attach the original article. Highlight the relevant section if the source is lengthy. Add a translation if required.]"
+            },
+            {
+              "type": "heading",
+              "id": "heading-15",
+              "level": 1,
+              "text": "Commentary 3 · The global economy"
+            },
+            {
+              "type": "paragraph",
+              "text": "In this commentary, name the economies or currencies and explain the trade, exchange-rate or development channel and its cross-border effects."
+            },
+            {
+              "type": "heading",
+              "id": "heading-16",
+              "level": 2,
+              "text": "Article record"
+            },
+            {
+              "type": "paragraph",
+              "text": "Original headline [ ]     Publisher and URL [ ]     Publication date [ ]     Access date, for web sources [ ]"
+            },
+            {
+              "type": "paragraph",
+              "text": "Commentary writing date [ ]     Syllabus unit The global economy     Key concept [ ]     Word count [ ]"
+            },
+            {
+              "type": "heading",
+              "id": "heading-17",
+              "level": 2,
+              "text": "Opening paragraph"
+            },
+            {
+              "type": "paragraph",
+              "text": "[Publisher] reports that [specific event or policy, place and date]. This affects [named market, economy or stakeholders]. One detail that matters for the analysis is [fact or figure from the article]. Through the lens of [key concept], the main issue is [precise economic question or tension]."
+            },
+            {
+              "type": "heading",
+              "id": "heading-18",
+              "level": 2,
+              "text": "Diagram and explanation"
+            },
+            {
+              "type": "paragraph",
+              "text": "In Figure 1, [axes, curves and starting position] represent [article-specific situation]. [Event or intervention] changes [incentive or constraint], causing [curve shift or movement] from [label] to [label]. This implies [effect on observed or predicted outcome], given [relevant assumptions]."
+            },
+            {
+              "type": "figure",
+              "caption": "Figure 1. [Insert the relevant diagram with labelled axes, equilibria and changes; renumber if useful.]",
+              "placeholder": "[Insert your own figure here]"
+            },
+            {
+              "type": "heading",
+              "id": "heading-19",
+              "level": 2,
+              "text": "Economic analysis"
+            },
+            {
+              "type": "paragraph",
+              "text": "The article’s report of [evidence] matters because [economic mechanism]. When [first change], [next behaviour] follows, leading to [outcome]. This helps explain [specific consequence for an actor or indicator]. The relationship to [key concept] is [what the concept explains about the result]."
+            },
+            {
+              "type": "heading",
+              "id": "heading-20",
+              "level": 2,
+              "text": "Evaluation and judgement"
+            },
+            {
+              "type": "paragraph",
+              "text": "For [stakeholder], the likely benefit or cost is [reasoned consequence]. However, under [specific condition, time horizon or alternative], the outcome could differ because [economic reasoning]. On balance, [conditional conclusion about the event or policy], mainly because [strongest evidence and reasoning]."
+            },
+            {
+              "type": "heading",
+              "id": "heading-21",
+              "level": 2,
+              "text": "Article attachment"
+            },
+            {
+              "type": "paragraph",
+              "text": "[Attach the original article. Highlight the relevant section if the source is lengthy. Add a translation if required.]"
+            },
+            {
+              "type": "heading",
+              "id": "heading-22",
+              "level": 1,
+              "text": "Portfolio submission record"
+            },
+            {
+              "type": "table",
+              "caption": "Portfolio overview",
+              "columns": [
+                "Unit",
+                "Publisher",
+                "Publication date",
+                "Writing date",
+                "Key concept",
+                "Words"
+              ],
+              "rows": [
+                [
+                  "Microeconomics",
+                  "[ ]",
+                  "[ ]",
+                  "[ ]",
+                  "[ ]",
+                  "[ ]"
+                ],
+                [
+                  "Macroeconomics",
+                  "[ ]",
+                  "[ ]",
+                  "[ ]",
+                  "[ ]",
+                  "[ ]"
+                ],
+                [
+                  "The global economy",
+                  "[ ]",
+                  "[ ]",
+                  "[ ]",
+                  "[ ]",
+                  "[ ]"
+                ]
+              ]
+            },
+            {
+              "type": "paragraph",
+              "text": "[For each commentary, attach or insert the original article in the required submission format. Check that the dates, outlets, units and concepts in the portfolio record match the individual commentary.]"
+            }
+          ],
+          "sources": [
+            {
+              "title": "IB Economics guide, first assessment 2022, internal assessment",
+              "url": "https://www.ibo.org/globalassets/new-structure/university-admission/pdfs/subject-guides/economics-guide.pdf#page=75"
+            },
+            {
+              "title": "Mr. Jump's commentary planning sheet, Lamar Writing Lab",
+              "url": "https://sites.google.com/houstonisd.org/lamarwritinglab/resources/ib-economics-commentary-ia"
+            },
+            {
+              "title": "Markham College Economics IA outline, planner and cover sheet",
+              "url": "https://sites.google.com/markham.edu.pe/ib-economics/course-overview/internal-assessments-ias"
+            }
+          ]
+        }
+      },
+      "citation": {
+        "title": "EduNinja Economics IA Writing Template",
+        "publisher": "EduNinja",
+        "canonicalUrl": "https://eduninja.net/ib/economics/ia-planner",
+        "packageVersion": "1.1.0",
+        "reviewedOn": "2026-12-04"
+      }
+    },
+    {
+      "subject": "ESS",
+      "edition": "first-2026",
+      "revision": 3,
+      "guide": {
+        "task": "Individual environmental investigation",
+        "frame": "How does [environmental factor or comparison] relate to [defined indicator] in [place or population] over [time or study scope]?",
+        "session": "First assessment 2026 · SL and HL",
+        "totalMarks": 30,
+        "scoringNote": "Design an individual investigation that gathers and analyses data to answer a focused environmental research question. Primary or secondary data and qualitative or quantitative approaches are allowed. Write an individual report of up to 3,000 words. Begin with the title, candidate code, group members' codes if applicable and word count. The assessment uses the same six criteria at SL and HL, for 30 raw marks. The IA contributes 25% at SL and 20% at HL. The strategy discussion concerns an existing or developing response connected to the question. The outline below organizes planning around the criteria.",
+        "source": "https://www.ibo.org/globalassets/new-structure/university-admission/pdfs/subject-guides/environmental-systems-societies-guide.pdf#page=122",
+        "topics": [
+          {
+            "title": "Tree cover and surface temperature",
+            "question": "How does street-tree canopy cover relate to midday pavement temperature along a defined route?",
+            "evidence": "Canopy estimates, matched surface-temperature measurements and records of surface material and weather.",
+            "firstCheck": "Find matched safe sites and identify a real greening strategy with competing priorities such as shade and street space."
+          },
+          {
+            "title": "Transport and particulate pollution",
+            "question": "How do weekday and weekend PM₂.₅ patterns differ at a roadside monitor during one season?",
+            "evidence": "Public monitoring data with matched hours and weather. Consider a traffic-management strategy and who benefits or bears costs.",
+            "firstCheck": "Check data completeness and whether the site also has major non-traffic pollution sources."
+          }
+        ],
+        "criteria": [
+          {
+            "name": "A · Research question and inquiry",
+            "marks": 4,
+            "evidence": "1–2: background has gaps or errors, and the stated question is broad or weakly connected to the issue.\n3–4: use sufficient background research to explain a local or global environmental issue and show why the focused question addresses it. Cite traceable sources and define the scope tightly enough to investigate."
+          },
+          {
+            "name": "B · Strategy",
+            "marks": 4,
+            "evidence": "1–2: identify an existing or developing strategy linked to the question and describe a tension arising from differing perspectives.\n3–4: describe how the strategy addresses the issue and explain why conflicting priorities create a tension that can affect environmental or societal outcomes. Make the link to the research question explicit, even when the strategy concerns a related issue."
+          },
+          {
+            "name": "C · Method",
+            "marks": 4,
+            "evidence": "1–2: the method is not repeatable or the evidence it can yield is insufficient.\n3–4: describe a repeatable approach capable of yielding enough relevant data. Specify set-up, student contribution and sampling, surveying or dataset selection and data collection. A descriptive literature review alone does not constitute a repeatable data collection method."
+          },
+          {
+            "name": "D · Treatment of data",
+            "marks": 6,
+            "evidence": "1–2: raw and processed data are hard to follow, processing has major errors or the results fail to address the question.\n3–4: communication is clear, but methods address only part of the question or there are minor errors.\n5–6: raw and processed evidence is clear and detailed, and accurate, suitable processing answers the whole question. Use readable units, labels and precision where relevant."
+          },
+          {
+            "name": "E · Analysis and conclusion",
+            "marks": 6,
+            "evidence": "1–2: identify relevant patterns, with a conclusion that misses the question or lacks support.\n3–4: describe the patterns and some indicators of bias, reliability, validity and uncertainty, supporting the conclusion in part.\n5–6: explain all relevant patterns, assess these evidence-quality measures and use the analysis to justify an answer to the question."
+          },
+          {
+            "name": "F · Evaluation",
+            "marks": 6,
+            "evidence": "1–2: state generic methodological problems, resulting improvements and unresolved questions.\n3–4: describe the problems and matching improvements, and outline remaining questions.\n5–6: evaluate the impact of specific weaknesses and limitations on the conclusion, weigh targeted improvements and explain unresolved questions in terms of their consequences for the conclusion."
+          }
+        ],
+        "sections": [
+          {
+            "id": "inquiry",
+            "title": "Environmental issue and focused question",
+            "prompt": "Use background research to explain the environmental issue and define a bounded, measurable research question that addresses it.",
+            "criteria": [
+              "A · Research question and inquiry"
+            ]
+          },
+          {
+            "id": "strategy",
+            "title": "Strategy and tension between perspectives",
+            "prompt": "Find an existing or developing response to a credibly linked issue. Explain whose goals conflict, why and what that may mean for the outcome.",
+            "criteria": [
+              "B · Strategy"
+            ]
+          },
+          {
+            "id": "method",
+            "title": "Repeatable method",
+            "prompt": "Identify the data source or collection method, sampling rules, ethical or safety constraints and requirements for an adequate sample.",
+            "criteria": [
+              "C · Method"
+            ]
+          },
+          {
+            "id": "data",
+            "title": "Raw evidence and processing",
+            "prompt": "Plan how to record, label, process and present the data so the output addresses the whole question.",
+            "criteria": [
+              "D · Treatment of data"
+            ]
+          },
+          {
+            "id": "analysis",
+            "title": "Analysis and conclusion",
+            "prompt": "Plan how to explain the patterns, assess bias, reliability, validity and uncertainty, and justify a direct answer from the findings.",
+            "criteria": [
+              "E · Analysis and conclusion"
+            ]
+          },
+          {
+            "id": "evaluation",
+            "title": "Evaluation and unresolved questions",
+            "prompt": "Identify how you would evaluate study-specific problems, feasible improvements and questions that could change the conclusion.",
+            "criteria": [
+              "F · Evaluation"
+            ]
+          }
+        ],
+        "template": {
+          "schemaVersion": 1,
+          "blocks": [
+            {
+              "type": "heading",
+              "id": "heading-1",
+              "level": 1,
+              "text": "[Investigation title]"
+            },
+            {
+              "type": "paragraph",
+              "text": "Candidate personal code [ ]     Group members’ personal codes, where applicable [ ]     Word count [ ]"
+            },
+            {
+              "type": "heading",
+              "id": "heading-2",
+              "level": 1,
+              "text": "1. Introduction"
+            },
+            {
+              "type": "heading",
+              "id": "heading-3",
+              "level": 2,
+              "text": "Environmental issue and research question"
+            },
+            {
+              "type": "paragraph",
+              "text": "[Environmental issue] affects [location, system or population] through [environmental process, cite evidence]. At [place or scale], recent evidence shows [relevant measurement or change]. This investigation focuses on [bounded part of the issue] because [link to the wider issue]."
+            },
+            {
+              "type": "paragraph",
+              "text": "Research question: How does [factor or comparison] relate to [measurable environmental response and unit] across [locations, period or conditions]?"
+            },
+            {
+              "type": "heading",
+              "id": "heading-4",
+              "level": 1,
+              "text": "2. Strategy and perspectives"
+            },
+            {
+              "type": "paragraph",
+              "text": "[Existing or developing strategy] addresses [issue] by [mechanism]. It is relevant to the question because [explicit link]. [Stakeholder 1] prioritises [goal] due to [evidence or interest], whereas [stakeholder 2] prioritises [different goal]. This tension can influence [implementation or outcome] because [specific consequence]."
+            },
+            {
+              "type": "table",
+              "caption": "Table 1. Perspectives on [strategy]",
+              "columns": [
+                "Group or perspective",
+                "Priority and supporting source",
+                "Conflict",
+                "Consequence for the strategy"
+              ],
+              "rows": [
+                [
+                  "[ ]",
+                  "[ ]",
+                  "[ ]",
+                  "[ ]"
+                ],
+                [
+                  "[ ]",
+                  "[ ]",
+                  "[ ]",
+                  "[ ]"
+                ]
+              ]
+            },
+            {
+              "type": "heading",
+              "id": "heading-5",
+              "level": 1,
+              "text": "3. Method"
+            },
+            {
+              "type": "paragraph",
+              "text": "To answer the question I collected or selected [type of data] from [sites, respondents or source] over [period]. I used [sampling or selection procedure] because [reason]. [Describe steps, materials, how the response was measured, comparability between groups, and relevant ethical or environmental precautions.] [For secondary data, include versions, filters and comparability rules.]"
+            },
+            {
+              "type": "heading",
+              "id": "heading-6",
+              "level": 1,
+              "text": "4. Results and treatment of data"
+            },
+            {
+              "type": "paragraph",
+              "text": "Table 2 shows [raw records and relevant qualitative observations]. I processed [record or variable] using [formula, coding or aggregation and reason]. [One example or reproducible processing step]. [Explain units, uncertainty and changes to the data.]"
+            },
+            {
+              "type": "table",
+              "caption": "Table 2. Raw observations",
+              "columns": [
+                "Site or source",
+                "Date or condition",
+                "Reading and unit",
+                "Uncertainty or note"
+              ],
+              "rows": [
+                [
+                  "[ ]",
+                  "[ ]",
+                  "[ ]",
+                  "[ ]"
+                ],
+                [
+                  "[ ]",
+                  "[ ]",
+                  "[ ]",
+                  "[ ]"
+                ]
+              ]
+            },
+            {
+              "type": "table",
+              "caption": "Table 3. Processed environmental indicators",
+              "columns": [
+                "Group or location",
+                "Sample count",
+                "Indicator and unit",
+                "Variation or uncertainty"
+              ],
+              "rows": [
+                [
+                  "[ ]",
+                  "[ ]",
+                  "[ ]",
+                  "[ ]"
+                ],
+                [
+                  "[ ]",
+                  "[ ]",
+                  "[ ]",
+                  "[ ]"
+                ]
+              ]
+            },
+            {
+              "type": "figure",
+              "caption": "Figure 1. [Insert a graph, map or other visual showing the key comparison. Caption units, scale and source as appropriate.]",
+              "placeholder": "[Insert your own figure here]"
+            },
+            {
+              "type": "heading",
+              "id": "heading-7",
+              "level": 1,
+              "text": "5. Analysis and conclusion"
+            },
+            {
+              "type": "paragraph",
+              "text": "The largest [pattern or difference] is [specific supported comparison]. [Explain variation, bias, reliability, validity or uncertainty relevant to this result.] [Environmental process or systems relationship] provides a plausible explanation because [reason and source]. The evidence supports [direct answer to the research question] for [scope], with [qualification]."
+            },
+            {
+              "type": "heading",
+              "id": "heading-8",
+              "level": 1,
+              "text": "6. Evaluation"
+            },
+            {
+              "type": "paragraph",
+              "text": "[Specific weakness or limitation] affects [result or conclusion] by [mechanism and relative importance]. I would improve this by [realistic change and why it addresses the problem]. The remaining question is [question arising from the investigation]. Answering it using [additional evidence] would [explain how this could change or strengthen the conclusion]."
+            },
+            {
+              "type": "table",
+              "caption": "Table 4. Evaluation",
+              "columns": [
+                "Weakness or limitation",
+                "Effect on conclusion",
+                "Feasible improvement",
+                "Why it addresses the issue"
+              ],
+              "rows": [
+                [
+                  "[ ]",
+                  "[ ]",
+                  "[ ]",
+                  "[ ]"
+                ],
+                [
+                  "[ ]",
+                  "[ ]",
+                  "[ ]",
+                  "[ ]"
+                ]
+              ]
+            },
+            {
+              "type": "heading",
+              "id": "heading-9",
+              "level": 1,
+              "text": "References"
+            },
+            {
+              "type": "paragraph",
+              "text": "[Add sources for the issue, strategy and perspectives, method, datasets and figures.]"
+            }
+          ],
+          "sources": [
+            {
+              "title": "IB Environmental systems and societies guide, first assessment 2026, internal assessment",
+              "url": "https://www.ibo.org/globalassets/new-structure/university-admission/pdfs/subject-guides/environmental-systems-societies-guide.pdf#page=122"
+            },
+            {
+              "title": "IB examiner instructions for ESS",
+              "url": "https://ibpublishing.ibo.org/exinst/apps/exinst/index.html?chapter=5&doc=EX_instructions_2026_e&part=11"
+            },
+            {
+              "title": "My PYTR Class ESS IA report template",
+              "url": "https://mypytrclass.com/wp-content/uploads/2025/05/ess-ia-report-template.pdf"
+            },
+            {
+              "title": "Mr. Kremer’s criterion-based ESS IA teaching materials",
+              "url": "https://mrkremerscience.com/new-ess/new-ess-internal-assessment/"
+            }
+          ]
+        }
+      },
+      "citation": {
+        "title": "EduNinja ESS IA Writing Template",
+        "publisher": "EduNinja",
+        "canonicalUrl": "https://eduninja.net/ib/ess/ia-planner",
+        "packageVersion": "1.1.0",
+        "reviewedOn": "2026-12-04"
+      }
+    },
+    {
+      "subject": "Maths AA",
+      "edition": "first-2021",
+      "revision": 3,
+      "guide": {
+        "task": "Mathematical exploration",
+        "frame": "How can [mathematical technique] explain or optimise [defined quantity] under [explicit assumptions]?",
+        "session": "2021 syllabus through November 2028 · SL and HL",
+        "totalMarks": 20,
+        "scoringNote": "Individual exploration on a chosen mathematical topic, worth 20% at SL and HL. The IB guide recommends about 12–20 double-spaced pages, including figures and excluding the bibliography. A–D use the same descriptors at SL and HL. E uses separate descriptors with the same six-mark maximum. The section sequence below is an EduNinja planning aid. IB applies the criteria across the work.",
+        "source": "https://xmltwo.ibo.org/publications/EAD/2026_EN/GR5/GR5-Maths_AA_EN.pdf#page=90",
+        "topics": [
+          {
+            "title": "Optimizing packaging",
+            "question": "Which dimensions minimize the surface area of a closed cylindrical container with fixed volume, and how does an allowance for seams change the result?",
+            "evidence": "Derivation of the area function, a justified minimum and a comparison after changing the assumptions.",
+            "firstCheck": "Specify the seam model and which dimensions are free to vary."
+          },
+          {
+            "title": "Approximating a track bend",
+            "question": "How closely can a circular arc and a quadratic curve approximate the same measured bend?",
+            "evidence": "A calibrated set of coordinates, fitted equations and residuals over a stated domain.",
+            "firstCheck": "Check that you can obtain a reliable scale and enough points along the bend."
+          }
+        ],
+        "criteria": [
+          {
+            "name": "Presentation",
+            "marks": 4,
+            "evidence": "1: some organization or coherence.\n2: both are partly evident.\n3: a clear, organized argument runs from aim to conclusion.\n4: that argument is also concise. Place each essential graph, table or diagram where it supports the reasoning. Reserve appendices for material such as large datasets or supplementary figures."
+          },
+          {
+            "name": "Mathematical communication",
+            "marks": 4,
+            "evidence": "1: some relevant communication is only partly suitable.\n2: some relevant communication is suitable.\n3: suitable notation and representations are mostly consistent.\n4: they remain consistent throughout. Define variables and terms where needed, label graphs and justify proof steps. A single well-chosen type of representation can suffice."
+          },
+          {
+            "name": "Personal engagement",
+            "marks": 3,
+            "evidence": "1: some ownership of the mathematics is visible.\n2: several distinct, authentic decisions advance the exploration and clarify the student’s intentions.\n3: repeated high-quality decisions advance it creatively, showing a strong grasp of the context. Show choices through the work itself, for example with an independently tested prediction or a justified change of approach."
+          },
+          {
+            "name": "Reflection",
+            "marks": 3,
+            "evidence": "1: limited reflection, such as simply reporting results.\n2: meaningful interpretation, such as linking back to the aim or comparing approaches or limits.\n3: substantial critical reflection advances the inquiry and explains why the result or limitations matter. Show this in the course of the investigation, or make a final reflection show how it shaped the development."
+          },
+          {
+            "name": "Use of mathematics",
+            "marks": 6,
+            "evidence": "SL\n1–3: from some relevant mathematics to work at course level, with understanding still limited. SL\n4: some errors and some understanding. SL\n5: mostly correct and good understanding. SL\n6: correct with thorough understanding. HL\n1–3: from limited understanding to correct, relevant course-level mathematics with some understanding. HL\n4: correct with good understanding. HL\n5: correct with either sophistication or rigour and thorough understanding. HL\n6: precise, sophisticated and rigorous, with thorough understanding throughout. A correct output alone does not demonstrate understanding."
+          }
+        ],
+        "sections": [
+          {
+            "id": "aim",
+            "title": "Aim and scope",
+            "prompt": "Introduce your chosen problem. Set a focused aim, define the quantities, and explain the choices that make the exploration your own.",
+            "criteria": [
+              "Presentation",
+              "Mathematical communication",
+              "Personal engagement"
+            ]
+          },
+          {
+            "id": "method",
+            "title": "Mathematics and working",
+            "prompt": "Derive the central relationship or justify the analytic method. Trace key reasoning, define symbols and show representative calculations. Use a graph or a tool where it clarifies the argument.",
+            "criteria": [
+              "Mathematical communication",
+              "Personal engagement",
+              "Use of mathematics"
+            ]
+          },
+          {
+            "id": "check",
+            "title": "Interpretation and reflection",
+            "prompt": "Test sensitivity to a chosen assumption, domain or boundary case. Explain where the result holds, compare methods when useful, and answer the stated aim.",
+            "criteria": [
+              "Reflection",
+              "Use of mathematics"
+            ]
+          },
+          {
+            "id": "conclude",
+            "title": "Conclusion and presentation check",
+            "prompt": "Answer your aim directly. Retain only working that develops the argument, place essential representations alongside the analysis, and cite your sources.",
+            "criteria": [
+              "Presentation",
+              "Mathematical communication",
+              "Reflection"
+            ]
+          }
+        ],
+        "template": {
+          "schemaVersion": 1,
+          "blocks": [
+            {
+              "type": "heading",
+              "id": "heading-1",
+              "level": 1,
+              "text": "[Exploration title]"
+            },
+            {
+              "type": "paragraph",
+              "text": "Course and level [AA or AI, SL or HL]     Assessment session [ ]"
+            },
+            {
+              "type": "heading",
+              "id": "heading-2",
+              "level": 1,
+              "text": "1. Introduction"
+            },
+            {
+              "type": "heading",
+              "id": "heading-3",
+              "level": 2,
+              "text": "Context and mathematical aim"
+            },
+            {
+              "type": "paragraph",
+              "text": "The problem I am exploring is [specific pattern, conjecture or applied problem]. It arises in [context] and can be expressed mathematically as [defined relationship or quantity]. My aim is to [prove, model, optimise or compare] [specific outcome] within [domain or constraints]."
+            },
+            {
+              "type": "paragraph",
+              "text": "The exploration starts with [definitions or data], develops [method, proof or model], and then tests [result against a case, data or alternative]. I chose this approach because [mathematical reason linked to the aim]."
+            },
+            {
+              "type": "heading",
+              "id": "heading-4",
+              "level": 1,
+              "text": "2. Mathematical setup"
+            },
+            {
+              "type": "paragraph",
+              "text": "Let [symbol] denote [quantity or object and units], defined on [domain]. I assume [conditions] because [reason and scope]. [If using data, describe the source, selection and units. If using a theorem, state the needed conditions.]"
+            },
+            {
+              "type": "figure",
+              "caption": "Figure 1. [Insert a labelled representation of the mathematical setup if it helps define the problem.]",
+              "placeholder": "[Insert your own figure here]"
+            },
+            {
+              "type": "heading",
+              "id": "heading-5",
+              "level": 1,
+              "text": "3. Mathematical exploration"
+            },
+            {
+              "type": "heading",
+              "id": "heading-6",
+              "level": 2,
+              "text": "First result"
+            },
+            {
+              "type": "paragraph",
+              "text": "I begin with [equation, definitions or first test]. Applying [rule or method] gives [intermediate step]. Therefore [result] under [conditions]. This step matters because [what it establishes for the aim]."
+            },
+            {
+              "type": "paragraph",
+              "text": "Eq. (1) [Insert your own equation, then define symbols and show the next step.]"
+            },
+            {
+              "type": "heading",
+              "id": "heading-7",
+              "level": 2,
+              "text": "Refinement or comparison"
+            },
+            {
+              "type": "paragraph",
+              "text": "[First result] led me to investigate [extension or alternative]. I used [method] to test [case], because [mathematical decision]. The comparison changes [assumption, estimate or interpretation] in this way: [explain]."
+            },
+            {
+              "type": "table",
+              "caption": "Table 1. Comparison of [cases or models], if useful",
+              "columns": [
+                "Case or model",
+                "Input or condition",
+                "Result",
+                "Interpretation"
+              ],
+              "rows": [
+                [
+                  "[ ]",
+                  "[ ]",
+                  "[ ]",
+                  "[ ]"
+                ],
+                [
+                  "[ ]",
+                  "[ ]",
+                  "[ ]",
+                  "[ ]"
+                ]
+              ]
+            },
+            {
+              "type": "figure",
+              "caption": "Figure 2. [Insert a graph or mathematical representation beside the argument it supports.]",
+              "placeholder": "[Insert your own figure here]"
+            },
+            {
+              "type": "heading",
+              "id": "heading-8",
+              "level": 1,
+              "text": "4. Interpretation and reflection"
+            },
+            {
+              "type": "paragraph",
+              "text": "The result means [mathematical interpretation in context]. A check using [limiting case, substitution, independent method or diagnostic] shows [what the check establishes]. Changing [key assumption] to [alternative] changes [result] by [effect]. This places a limit on [scope or accuracy]."
+            },
+            {
+              "type": "heading",
+              "id": "heading-9",
+              "level": 1,
+              "text": "5. Conclusion"
+            },
+            {
+              "type": "paragraph",
+              "text": "The exploration shows that [direct answer to the aim]. It applies to [domain or conditions] because [essential argument]. A natural follow-up is [mathematically meaningful extension]."
+            },
+            {
+              "type": "heading",
+              "id": "heading-10",
+              "level": 1,
+              "text": "References"
+            },
+            {
+              "type": "paragraph",
+              "text": "[Add sources for borrowed mathematical results, data, code, software or figures, as applicable.]"
+            }
+          ],
+          "sources": [
+            {
+              "title": "IB Mathematics AA guide, current exploration and rubric",
+              "url": "https://xmltwo.ibo.org/publications/EAD/2026_EN/GR5/GR5-Maths_AA_EN.pdf#page=90"
+            },
+            {
+              "title": "IB Mathematics AI guide, current exploration and rubric",
+              "url": "https://xmltwo.ibo.org/publications/EAD/2026_EN/GR5/GR5-Maths_AI_EN.pdf#page=91"
+            },
+            {
+              "title": "IB Maths AA 2029 subject brief",
+              "url": "https://www.ibo.org/globalassets/new-structure/programmes/dp/pdfs/sb_maths_analysis_en.pdf#page=4"
+            },
+            {
+              "title": "IB Maths AI 2029 subject brief",
+              "url": "https://www.ibo.org/globalassets/new-structure/programmes/dp/pdfs/sb_maths_application_en.pdf#page=4"
+            },
+            {
+              "title": "Ecolint Campus des Nations mathematics department, exploration process",
+              "url": "https://maths.nat.ecolint.ch/en/exploration/"
+            },
+            {
+              "title": "Revision Village mathematics IA resources, guided examples",
+              "url": "https://blog.revisionvillage.com/teacher-ia-mathematics-resources"
+            },
+            {
+              "title": "Maciej Flisak, AA and AI report outline",
+              "url": "https://maciejflisak.wixsite.com/mrflisaksworldofmath/aa-ai-internal-assessment"
+            }
+          ]
+        }
+      },
+      "citation": {
+        "title": "EduNinja Maths AA IA Writing Template",
+        "publisher": "EduNinja",
+        "canonicalUrl": "https://eduninja.net/ib/maths-aa/ia-planner",
+        "packageVersion": "1.1.0",
+        "reviewedOn": "2026-12-04"
+      }
+    },
+    {
+      "subject": "Maths AI",
+      "edition": "first-2021",
+      "revision": 3,
+      "guide": {
+        "task": "Mathematical exploration",
+        "frame": "How well does [model or statistical method] explain or predict [quantity] for [defined data or situation]?",
+        "session": "2021 syllabus through November 2028 · SL and HL",
+        "totalMarks": 20,
+        "scoringNote": "Individual exploration on a chosen mathematical topic, worth 20% at SL and HL. The IB guide recommends about 12–20 double-spaced pages, including figures and excluding the bibliography. A–D use the same descriptors at SL and HL. E uses separate descriptors with the same six-mark maximum. The section sequence below is an EduNinja planning aid. IB applies the criteria across the work.",
+        "source": "https://xmltwo.ibo.org/publications/EAD/2026_EN/GR5/GR5-Maths_AI_EN.pdf#page=91",
+        "topics": [
+          {
+            "title": "Predicting bike-share demand",
+            "question": "How well does temperature predict weekday bike-share hires in one city during a single season?",
+            "evidence": "Matched weather and hire records, a baseline model and errors on dates kept out of fitting.",
+            "firstCheck": "Confirm that both datasets cover the same dates and have clear treatment of missing days."
+          },
+          {
+            "title": "Modelling race times",
+            "question": "Does a linear or a power model better describe the relationship between race distance and winning time for a defined set of events?",
+            "evidence": "Comparable results, fitted parameters, residuals and sensitivity to the longest race distance.",
+            "firstCheck": "Specify which athletes, event categories and time window are comparable."
+          }
+        ],
+        "criteria": [
+          {
+            "name": "Presentation",
+            "marks": 4,
+            "evidence": "1: some organization or coherence.\n2: both are partly evident.\n3: a clear, organized argument runs from aim to conclusion.\n4: that argument is also concise. Place each essential graph, table or diagram where it supports the reasoning. Reserve appendices for material such as large datasets or supplementary figures."
+          },
+          {
+            "name": "Mathematical communication",
+            "marks": 4,
+            "evidence": "1: some relevant communication is only partly suitable.\n2: some relevant communication is suitable.\n3: suitable notation and representations are mostly consistent.\n4: they remain consistent throughout. Define variables and terms where needed, label graphs and justify proof steps. A single well-chosen type of representation can suffice."
+          },
+          {
+            "name": "Personal engagement",
+            "marks": 3,
+            "evidence": "1: some ownership of the mathematics is visible.\n2: several distinct, authentic decisions advance the exploration and clarify the student’s intentions.\n3: repeated high-quality decisions advance it creatively, showing a strong grasp of the context. Show choices through the work itself, for example with an independently tested prediction or a justified change of approach."
+          },
+          {
+            "name": "Reflection",
+            "marks": 3,
+            "evidence": "1: limited reflection, such as simply reporting results.\n2: meaningful interpretation, such as linking back to the aim or comparing approaches or limits.\n3: substantial critical reflection advances the inquiry and explains why the result or limitations matter. Show this in the course of the investigation, or make a final reflection show how it shaped the development."
+          },
+          {
+            "name": "Use of mathematics",
+            "marks": 6,
+            "evidence": "SL\n1–3: from some relevant mathematics to work at course level, with understanding still limited. SL\n4: some errors and some understanding. SL\n5: mostly correct and good understanding. SL\n6: correct with thorough understanding. HL\n1–3: from limited understanding to correct, relevant course-level mathematics with some understanding. HL\n4: correct with good understanding. HL\n5: correct with either sophistication or rigour and thorough understanding. HL\n6: precise, sophisticated and rigorous, with thorough understanding throughout. A correct output alone does not demonstrate understanding."
+          }
+        ],
+        "sections": [
+          {
+            "id": "aim",
+            "title": "Aim and scope",
+            "prompt": "Introduce your chosen problem. Set a focused aim, define the quantities, and explain the choices that make the exploration your own.",
+            "criteria": [
+              "Presentation",
+              "Mathematical communication",
+              "Personal engagement"
+            ]
+          },
+          {
+            "id": "method",
+            "title": "Mathematics and working",
+            "prompt": "Fit or apply an appropriate model or statistical method. Explain inputs, transformations, calculations and tool outputs with labelled representations. Show how each output informs the question.",
+            "criteria": [
+              "Mathematical communication",
+              "Personal engagement",
+              "Use of mathematics"
+            ]
+          },
+          {
+            "id": "check",
+            "title": "Interpretation and reflection",
+            "prompt": "Check model fit, error or variability with suitable diagnostics or a meaningful comparison. Explain limits of the data and model, then interpret the result in context.",
+            "criteria": [
+              "Reflection",
+              "Use of mathematics"
+            ]
+          },
+          {
+            "id": "conclude",
+            "title": "Conclusion and presentation check",
+            "prompt": "Answer your aim directly. Retain only working that develops the argument, place essential representations alongside the analysis, and cite your sources.",
+            "criteria": [
+              "Presentation",
+              "Mathematical communication",
+              "Reflection"
+            ]
+          }
+        ],
+        "template": {
+          "schemaVersion": 1,
+          "blocks": [
+            {
+              "type": "heading",
+              "id": "heading-1",
+              "level": 1,
+              "text": "[Exploration title]"
+            },
+            {
+              "type": "paragraph",
+              "text": "Course and level [AA or AI, SL or HL]     Assessment session [ ]"
+            },
+            {
+              "type": "heading",
+              "id": "heading-2",
+              "level": 1,
+              "text": "1. Introduction"
+            },
+            {
+              "type": "heading",
+              "id": "heading-3",
+              "level": 2,
+              "text": "Context and mathematical aim"
+            },
+            {
+              "type": "paragraph",
+              "text": "The problem I am exploring is [specific pattern, conjecture or applied problem]. It arises in [context] and can be expressed mathematically as [defined relationship or quantity]. My aim is to [prove, model, optimise or compare] [specific outcome] within [domain or constraints]."
+            },
+            {
+              "type": "paragraph",
+              "text": "The exploration starts with [definitions or data], develops [method, proof or model], and then tests [result against a case, data or alternative]. I chose this approach because [mathematical reason linked to the aim]."
+            },
+            {
+              "type": "heading",
+              "id": "heading-4",
+              "level": 1,
+              "text": "2. Mathematical setup"
+            },
+            {
+              "type": "paragraph",
+              "text": "Let [symbol] denote [quantity or object and units], defined on [domain]. I assume [conditions] because [reason and scope]. [If using data, describe the source, selection and units. If using a theorem, state the needed conditions.]"
+            },
+            {
+              "type": "figure",
+              "caption": "Figure 1. [Insert a labelled representation of the mathematical setup if it helps define the problem.]",
+              "placeholder": "[Insert your own figure here]"
+            },
+            {
+              "type": "heading",
+              "id": "heading-5",
+              "level": 1,
+              "text": "3. Mathematical exploration"
+            },
+            {
+              "type": "heading",
+              "id": "heading-6",
+              "level": 2,
+              "text": "First result"
+            },
+            {
+              "type": "paragraph",
+              "text": "I begin with [equation, definitions or first test]. Applying [rule or method] gives [intermediate step]. Therefore [result] under [conditions]. This step matters because [what it establishes for the aim]."
+            },
+            {
+              "type": "paragraph",
+              "text": "Eq. (1) [Insert your own equation, then define symbols and show the next step.]"
+            },
+            {
+              "type": "heading",
+              "id": "heading-7",
+              "level": 2,
+              "text": "Refinement or comparison"
+            },
+            {
+              "type": "paragraph",
+              "text": "[First result] led me to investigate [extension or alternative]. I used [method] to test [case], because [mathematical decision]. The comparison changes [assumption, estimate or interpretation] in this way: [explain]."
+            },
+            {
+              "type": "table",
+              "caption": "Table 1. Comparison of [cases or models], if useful",
+              "columns": [
+                "Case or model",
+                "Input or condition",
+                "Result",
+                "Interpretation"
+              ],
+              "rows": [
+                [
+                  "[ ]",
+                  "[ ]",
+                  "[ ]",
+                  "[ ]"
+                ],
+                [
+                  "[ ]",
+                  "[ ]",
+                  "[ ]",
+                  "[ ]"
+                ]
+              ]
+            },
+            {
+              "type": "figure",
+              "caption": "Figure 2. [Insert a graph or mathematical representation beside the argument it supports.]",
+              "placeholder": "[Insert your own figure here]"
+            },
+            {
+              "type": "heading",
+              "id": "heading-8",
+              "level": 1,
+              "text": "4. Interpretation and reflection"
+            },
+            {
+              "type": "paragraph",
+              "text": "The result means [mathematical interpretation in context]. A check using [limiting case, substitution, independent method or diagnostic] shows [what the check establishes]. Changing [key assumption] to [alternative] changes [result] by [effect]. This places a limit on [scope or accuracy]."
+            },
+            {
+              "type": "heading",
+              "id": "heading-9",
+              "level": 1,
+              "text": "5. Conclusion"
+            },
+            {
+              "type": "paragraph",
+              "text": "The exploration shows that [direct answer to the aim]. It applies to [domain or conditions] because [essential argument]. A natural follow-up is [mathematically meaningful extension]."
+            },
+            {
+              "type": "heading",
+              "id": "heading-10",
+              "level": 1,
+              "text": "References"
+            },
+            {
+              "type": "paragraph",
+              "text": "[Add sources for borrowed mathematical results, data, code, software or figures, as applicable.]"
+            }
+          ],
+          "sources": [
+            {
+              "title": "IB Mathematics AA guide, current exploration and rubric",
+              "url": "https://xmltwo.ibo.org/publications/EAD/2026_EN/GR5/GR5-Maths_AA_EN.pdf#page=90"
+            },
+            {
+              "title": "IB Mathematics AI guide, current exploration and rubric",
+              "url": "https://xmltwo.ibo.org/publications/EAD/2026_EN/GR5/GR5-Maths_AI_EN.pdf#page=91"
+            },
+            {
+              "title": "IB Maths AA 2029 subject brief",
+              "url": "https://www.ibo.org/globalassets/new-structure/programmes/dp/pdfs/sb_maths_analysis_en.pdf#page=4"
+            },
+            {
+              "title": "IB Maths AI 2029 subject brief",
+              "url": "https://www.ibo.org/globalassets/new-structure/programmes/dp/pdfs/sb_maths_application_en.pdf#page=4"
+            },
+            {
+              "title": "Ecolint Campus des Nations mathematics department, exploration process",
+              "url": "https://maths.nat.ecolint.ch/en/exploration/"
+            },
+            {
+              "title": "Revision Village mathematics IA resources, guided examples",
+              "url": "https://blog.revisionvillage.com/teacher-ia-mathematics-resources"
+            },
+            {
+              "title": "Maciej Flisak, AA and AI report outline",
+              "url": "https://maciejflisak.wixsite.com/mrflisaksworldofmath/aa-ai-internal-assessment"
+            }
+          ]
+        }
+      },
+      "citation": {
+        "title": "EduNinja Maths AI IA Writing Template",
+        "publisher": "EduNinja",
+        "canonicalUrl": "https://eduninja.net/ib/maths-ai/ia-planner",
+        "packageVersion": "1.1.0",
+        "reviewedOn": "2026-12-04"
+      }
+    },
+    {
+      "subject": "Physics",
+      "edition": "first-2025",
+      "revision": 7,
+      "guide": {
+        "task": "Scientific investigation",
+        "frame": "How does [physical variable] relate to [measured quantity] over [range], and how closely does that relationship match a stated physical model?",
+        "session": "First assessment 2025 · SL and HL",
+        "totalMarks": 24,
+        "scoringNote": "One scientific investigation of your own research question, submitted as a written report, is worth 20% at both SL and HL. The report limit is 3,000 words. Collect or select and analyse quantitative data. Depending on the question, practical work, fieldwork, modelling, databases or simulations may be suitable. If adapting a familiar or prescribed practical, extend the investigation meaningfully. IB marks each criterion by best fit. A criterion earns 0 when the work falls below its first band. The outline below is an EduNinja planning aid.",
+        "source": "https://ibpublishing.ibo.org/exinst/apps/exinst/index.html?chapter=6&doc=EX_instructions_2026_e&part=11",
+        "topics": [
+          {
+            "title": "Pendulum length and period",
+            "question": "How does pendulum length influence the squared period at a fixed small release angle?",
+            "evidence": "Repeated timings, lengths and measurement uncertainties. Compare the slope of period squared against length with the model.",
+            "firstCheck": "Check that your timing method resolves differences over your available length range."
+          },
+          {
+            "title": "A bouncing ball loses energy",
+            "question": "How does drop height affect the ratio of first rebound height to drop height for one ball on a fixed surface?",
+            "evidence": "Repeated drop and rebound heights from calibrated video, with uncertainty for locating the peak.",
+            "firstCheck": "Use a fixed camera position and test whether the video resolves the smallest rebounds."
+          }
+        ],
+        "criteria": [
+          {
+            "name": "Research design",
+            "marks": 6,
+            "evidence": "1–2: The question lacks context, key data-collection choices are only listed, and a reader cannot repeat the work from the method.\n3–4: There is broad context, the choices for obtaining sufficient relevant data are described, and the method can be repeated with minor gaps.\n5–6: The question identifies variables and the system in a specific scientific context. Explain why the chosen measurement or dataset, range, repeats and controls yield enough relevant data, and give a reproducible method. Address relevant safety, ethical and environmental issues."
+          },
+          {
+            "name": "Data analysis",
+            "marks": 6,
+            "evidence": "1–2: Data recording and processing are hard to follow or use, uncertainty receives little attention, and substantial processing flaws prevent a valid answer.\n3–4: Recording and processing are clear or precise, but important problems in processing or uncertainty still limit the conclusion.\n5–6: Show raw and processed data clearly with conventions appropriate to the subject, address relevant uncertainty, and process the relevant data accurately enough to answer the question."
+          },
+          {
+            "name": "Conclusion",
+            "marks": 6,
+            "evidence": "1–2: The answer addresses the question but lacks support from the analysis, and the scientific comparison is superficial.\n3–4: The answer is only partly consistent with the analysis and makes a relevant comparison to existing scientific knowledge.\n5–6: Justify a direct answer using processed findings and their uncertainties. Explain what a comparison with a traceable scientific source or accepted value means for the conclusion."
+          },
+          {
+            "name": "Evaluation",
+            "marks": 6,
+            "evidence": "1–2: The report lists broadly applicable weaknesses or limitations and states practicable improvements.\n3–4: It describes weaknesses specific to the investigation and describes relevant improvements.\n5–6: Explain which specific weaknesses or limitations matter most and how they affect the result or its scope. Explain why each feasible change addresses the corresponding issue."
+          }
+        ],
+        "sections": [
+          {
+            "id": "design",
+            "title": "Research design",
+            "prompt": "State the physical model and relevant assumptions. Justify the measurement or data selection, variable range, repeats and controls, and identify what makes the question an extension of any familiar practical.",
+            "criteria": [
+              "Research design"
+            ]
+          },
+          {
+            "id": "analysis",
+            "title": "Data analysis",
+            "prompt": "Plan measurements and associated uncertainties. Choose a graph or fit that tests the physical relationship, and identify what numerical evidence would allow comparison with the model.",
+            "criteria": [
+              "Data analysis"
+            ]
+          },
+          {
+            "id": "conclusion",
+            "title": "Conclusion",
+            "prompt": "Plan to use processed measurements and uncertainty to answer the question and compare the result with a traceable reference value or accepted physical model.",
+            "criteria": [
+              "Conclusion"
+            ]
+          },
+          {
+            "id": "evaluation",
+            "title": "Evaluation",
+            "prompt": "Identify the effects of the main measurement or modelling limitations on the result and its scope. Explain how a feasible change would address each relevant issue.",
+            "criteria": [
+              "Evaluation"
+            ]
+          }
+        ],
+        "template": {
+          "schemaVersion": 1,
+          "blocks": [
+            {
+              "type": "heading",
+              "id": "heading-1",
+              "level": 1,
+              "text": "[Investigation title]"
+            },
+            {
+              "type": "paragraph",
+              "text": "Candidate personal code [ ]     Group members’ personal codes, where applicable [ ]     Word count [ ]"
+            },
+            {
+              "type": "heading",
+              "id": "heading-2",
+              "level": 1,
+              "text": "1. Introduction"
+            },
+            {
+              "type": "heading",
+              "id": "heading-3",
+              "level": 2,
+              "text": "Physical context and model"
+            },
+            {
+              "type": "paragraph",
+              "text": "[Physical phenomenon] occurs when [conditions]. A model for it is [law or equation, citation]. In the equation, [symbol] is [quantity/unit] and [symbol] is [quantity/unit]. The model assumes [assumptions], which are reasonable in [stated test conditions] because [reason]."
+            },
+            {
+              "type": "heading",
+              "id": "heading-4",
+              "level": 2,
+              "text": "Aim and research question"
+            },
+            {
+              "type": "paragraph",
+              "text": "This investigation tests [specific aspect of the model]. Research question: How does [independent quantity and range] affect [measured or derived response] in [system]? The model predicts [functional form or trend]. I will test it using [graph or fit], where [gradient, intercept or other statistic] represents [physical quantity and unit]."
+            },
+            {
+              "type": "heading",
+              "id": "heading-5",
+              "level": 1,
+              "text": "2. Method"
+            },
+            {
+              "type": "heading",
+              "id": "heading-6",
+              "level": 2,
+              "text": "Design and measurement"
+            },
+            {
+              "type": "paragraph",
+              "text": "I varied [quantity] from [start] to [end] in [steps], with [independent runs or repeats] at each setting. This range and spacing were selected because [reason]. I held [control] at [value/tolerance] to prevent [specific effect]. [Describe instrument positions, resolution, calibration or zero checks and measurement sequence.] For a simulation or secondary dataset, give [version and settings], [selection rules] and [known uncertainty]."
+            },
+            {
+              "type": "table",
+              "caption": "Table 1. Measurement design",
+              "columns": [
+                "Quantity and unit",
+                "Instrument or source",
+                "Resolution or uncertainty",
+                "Control or measurement rule"
+              ],
+              "rows": [
+                [
+                  "[ ]",
+                  "[ ]",
+                  "[ ]",
+                  "[ ]"
+                ],
+                [
+                  "[ ]",
+                  "[ ]",
+                  "[ ]",
+                  "[ ]"
+                ]
+              ]
+            },
+            {
+              "type": "figure",
+              "caption": "Figure 1. [Insert the apparatus or model schematic with sensor positions, measurement references and labelled geometry.]",
+              "placeholder": "[Insert your own figure here]"
+            },
+            {
+              "type": "heading",
+              "id": "heading-7",
+              "level": 1,
+              "text": "3. Results and analysis"
+            },
+            {
+              "type": "paragraph",
+              "text": "At each [setting], I recorded [primary readings]. [Describe repeat variation, exclusions and the basis for instrument uncertainties.] In one representative calculation, [raw reading and unit] becomes [derived result and unit] using [equation], with [uncertainty calculation or rationale]."
+            },
+            {
+              "type": "table",
+              "caption": "Table 2. Raw readings by setting",
+              "columns": [
+                "Setting [unit]",
+                "Run",
+                "Reading [unit]",
+                "Instrument uncertainty or note"
+              ],
+              "rows": [
+                [
+                  "[ ]",
+                  "[ ]",
+                  "[ ]",
+                  "[ ]"
+                ],
+                [
+                  "[ ]",
+                  "[ ]",
+                  "[ ]",
+                  "[ ]"
+                ]
+              ]
+            },
+            {
+              "type": "table",
+              "caption": "Table 3. Processed measurements",
+              "columns": [
+                "Setting",
+                "Derived value [unit]",
+                "Uncertainty or spread",
+                "Calculation reference"
+              ],
+              "rows": [
+                [
+                  "[ ]",
+                  "[ ]",
+                  "[ ]",
+                  "[ ]"
+                ],
+                [
+                  "[ ]",
+                  "[ ]",
+                  "[ ]",
+                  "[ ]"
+                ]
+              ]
+            },
+            {
+              "type": "figure",
+              "caption": "Figure 2. [Insert the measured relationship. Label units, model and any uncertainty shown.]",
+              "placeholder": "[Insert your own figure here]"
+            },
+            {
+              "type": "paragraph",
+              "text": "The fitted or compared relationship was [result, relevant parameters and units]. [Describe residual pattern, uncertainty, or other diagnostic appropriate to the model]. This supports or challenges [specific prediction] because [link to evidence]."
+            },
+            {
+              "type": "heading",
+              "id": "heading-8",
+              "level": 1,
+              "text": "4. Discussion"
+            },
+            {
+              "type": "paragraph",
+              "text": "Relative to [model prediction or reference value, citation], the result [agrees/differs] by [meaningful comparison]. [Explain what the assumptions and uncertainties allow you to claim.]"
+            },
+            {
+              "type": "heading",
+              "id": "heading-9",
+              "level": 1,
+              "text": "5. Conclusion"
+            },
+            {
+              "type": "paragraph",
+              "text": "Under [tested conditions], [direct answer]. [Value, gradient or comparison with uncertainty] supports this answer."
+            },
+            {
+              "type": "heading",
+              "id": "heading-10",
+              "level": 1,
+              "text": "6. Evaluation"
+            },
+            {
+              "type": "paragraph",
+              "text": "[Specific limitation] matters most because [evidence and direction, scatter or applicability of effect]. [Feasible adjustment] addresses this by [physical or measurement explanation]. [Compare with another limitation and prioritise.]"
+            },
+            {
+              "type": "table",
+              "caption": "Table 4. Evaluation",
+              "columns": [
+                "Weakness or model limit",
+                "Effect on result",
+                "Importance",
+                "Improvement and reason"
+              ],
+              "rows": [
+                [
+                  "[ ]",
+                  "[ ]",
+                  "[ ]",
+                  "[ ]"
+                ],
+                [
+                  "[ ]",
+                  "[ ]",
+                  "[ ]",
+                  "[ ]"
+                ]
+              ]
+            },
+            {
+              "type": "heading",
+              "id": "heading-11",
+              "level": 1,
+              "text": "References"
+            },
+            {
+              "type": "paragraph",
+              "text": "[Add sources for the physical model, comparison values, methods, datasets and figures.]"
+            }
+          ],
+          "sources": [
+            {
+              "title": "IB Physics guide, 2025 scientific investigation",
+              "url": "https://xmltwo.ibo.org/publications/EAD/2026_EN/GR4/GR4-Physics_EN.pdf#page=78"
+            },
+            {
+              "title": "St. Mary’s International School, IA Template and Checklist",
+              "url": "https://sites.google.com/smis.ac.jp/ibphysics-2025/experiments-and-ias"
+            },
+            {
+              "title": "Hodder Education, Physics for the IB Diploma, Internal Assessment",
+              "url": "https://media.hoddereducation.com/medialibraries/hodder/answers-and-extras/physics/9781398369917/ib-physics-3rd-ia-guide-final.pdf"
+            },
+            {
+              "title": "Sally Weatherly, IB Physics IA structure and subtitles",
+              "url": "https://gradepod.com/blog/ib-physics-ia-subtitles-and-structure/"
+            }
+          ]
+        }
+      },
+      "citation": {
+        "title": "EduNinja Physics IA Writing Template",
+        "publisher": "EduNinja",
+        "canonicalUrl": "https://eduninja.net/ib/physics/ia-planner",
+        "packageVersion": "1.1.0",
+        "reviewedOn": "2026-12-04"
+      }
+    },
+    {
+      "subject": "Psychology",
+      "edition": "first-2027",
+      "revision": 4,
+      "guide": {
+        "task": "Psychology research proposal",
+        "frame": "How could [permitted research method] investigate [specific psychological issue] in [defined population]?",
+        "session": "First assessment May 2027 · SL and HL",
+        "totalMarks": 24,
+        "scoringNote": "A hypothetical proposal of up to 2,200 words. Choose one method used in the practicals: experiment, interview, observation or survey/questionnaire. Students design the proposal and tool without carrying out the study or collecting results. The assessment uses the same four criteria at SL and HL. It contributes 30% at SL and 20% at HL. The IB proposal has four sections. The prompts provide EduNinja planning guidance for those sections.",
+        "source": "https://peda.net/p/Markus%20Lajunen/ib-psychology-first-assessment-2027/the-ib-psychology-guide/ibpsychologyguidefirst2027revised.pdf%3Afile/download/fb3bc04cc7d9f2ae311786530793b324f9dd5905/IBPsychologyGuideFirst2027Revised.pdf#page=64",
+        "topics": [
+          {
+            "title": "Retrieval practice and vocabulary",
+            "question": "How could an experiment test whether retrieval practice improves one-week vocabulary recall for students starting a second language?",
+            "evidence": "Published work on retrieval practice and a proposed recall measure. Describe how the design would handle differences in prior vocabulary.",
+            "firstCheck": "Find a study that supports the manipulation and decide how the proposed method would protect consent and privacy."
+          },
+          {
+            "title": "Managing distractions while studying",
+            "question": "How could interviews explore why first-year diploma students choose to silence or keep phone notifications during independent study?",
+            "evidence": "Published work on attention or self-regulation, a proposed interview guide and an explanation of sampling and confidentiality.",
+            "firstCheck": "Check that your prompts invite explanations without assuming that notifications always disrupt studying."
+          }
+        ],
+        "criteria": [
+          {
+            "name": "Introduction",
+            "marks": 6,
+            "evidence": "1–2: a broad or unclear aim, a stated real-life issue and research that is poorly connected or limited to one study.\n3–4: a partly focused aim and a described problem, with two relevant studies described and linked or one explained and linked.\n5–6: a focused aim, an explanation of the problem’s impact on the defined population, and explanations linking the findings and conclusions of two relevant studies to the proposal."
+          },
+          {
+            "name": "Research methodology",
+            "marks": 6,
+            "evidence": "1–2: errors in the method, an unclear procedure and generic ethics.\n3–4: the method is described, the procedure lacks some detail and only some ethics are connected to the proposal.\n5–6: explain why the method and the procedure suit the aim, including sampling, participant characteristics, setting and design as relevant, and link specific ethical safeguards to the planned study."
+          },
+          {
+            "name": "Data collection",
+            "marks": 6,
+            "evidence": "1–2: the tool contains errors and design decisions or data-collection challenges are weakly connected to the inquiry.\n3–4: a suitable tool with relevant decisions and challenges described.\n5–6: an effective tool with justified design choices and a clear account of relevant collection challenges. Create one tool and include a copy in the appendix. The five-item minimum applies to surveys/questionnaires, structured interviews and controlled observations."
+          },
+          {
+            "name": "Discussion",
+            "marks": 6,
+            "evidence": "1–2: describes possibilities without policy or practice implications, identifies bias and briefly describes an alternative method.\n3–4: partly addresses implications and describes relevant bias, with limited discussion of what an additional method adds.\n5–6: discuss plausible outcomes in detail, explain their implications, show how researcher bias could affect the study and explain how one additional method could deepen understanding of the same topic."
+          }
+        ],
+        "sections": [
+          {
+            "id": "intro",
+            "title": "Introduction",
+            "prompt": "Define the real-life problem, who it affects and a focused aim or question. Identify two relevant studies to connect to the proposal, with no invented citations.",
+            "criteria": [
+              "Introduction"
+            ]
+          },
+          {
+            "id": "method",
+            "title": "Research methodology",
+            "prompt": "Choose one eligible method. Plan sampling, design and procedure and explain the safeguards needed for the proposed population and context. Keep the investigation hypothetical.",
+            "criteria": [
+              "Research methodology"
+            ]
+          },
+          {
+            "id": "tool",
+            "title": "Data collection",
+            "prompt": "Plan one student-designed tool and include it in the appendix. Use at least five items for a survey/questionnaire, structured interview or controlled observation. Explain measurement choices and likely collection problems. Do not plan to collect data.",
+            "criteria": [
+              "Data collection"
+            ]
+          },
+          {
+            "id": "discussion",
+            "title": "Discussion",
+            "prompt": "Set out plausible outcomes and implications, examine how researcher bias could influence the inquiry and explain what one additional method could contribute.",
+            "criteria": [
+              "Discussion"
+            ]
+          }
+        ],
+        "template": {
+          "schemaVersion": 1,
+          "blocks": [
+            {
+              "type": "heading",
+              "id": "heading-1",
+              "level": 1,
+              "text": "[Research proposal title]"
+            },
+            {
+              "type": "paragraph",
+              "text": "Word count [ ]     First assessment May 2027"
+            },
+            {
+              "type": "heading",
+              "id": "heading-2",
+              "level": 1,
+              "text": "1. Introduction"
+            },
+            {
+              "type": "paragraph",
+              "text": "[Real-world psychological problem] affects [defined population] in [context], as shown by [citation]. This issue matters to this population because [specific impact]."
+            },
+            {
+              "type": "paragraph",
+              "text": "[Study 1 citation] found [relevant finding], suggesting [specific link to the proposal]. [Study 2 citation] found [result], which [supports, qualifies or challenges the implication]. Together these studies motivate [research gap or reason to investigate this population]."
+            },
+            {
+              "type": "paragraph",
+              "text": "The aim of this proposed study is to [investigate a defined difference, relationship, experience or pattern] in [population]."
+            },
+            {
+              "type": "heading",
+              "id": "heading-3",
+              "level": 1,
+              "text": "2. Research methodology"
+            },
+            {
+              "type": "paragraph",
+              "text": "I propose [one eligible primary method] because it would provide [type of evidence] appropriate to the aim. I would recruit [sample] from [population] by [sampling and recruitment procedure]. The study would take place in [setting], following [sequence of steps and design conditions]."
+            },
+            {
+              "type": "paragraph",
+              "text": "A relevant ethical concern is [specific issue]. I would address it by [safeguard] because [reason linked to participants or procedure]."
+            },
+            {
+              "type": "heading",
+              "id": "heading-4",
+              "level": 1,
+              "text": "3. Data collection"
+            },
+            {
+              "type": "paragraph",
+              "text": "I would use [student-designed tool] to measure or record [defined construct or behaviour]. Participants or observers would [what they actually do]. I chose [wording, response scale or coding choices] because [link to construct and aim]. A challenge would be [issue affecting data], which could [effect]. I would address it by [specific step]."
+            },
+            {
+              "type": "heading",
+              "id": "heading-5",
+              "level": 1,
+              "text": "4. Discussion"
+            },
+            {
+              "type": "paragraph",
+              "text": "A plausible finding would be [possible pattern]. This could imply [interpretation] for [population]. An alternative would be [different finding] and could imply [different interpretation]. A realistic implication for practice or policy would be [conditional consequence]."
+            },
+            {
+              "type": "paragraph",
+              "text": "My expectations or position could influence [design, recording or interpretation] in [specific way]. Another method for the same topic would be [distinct method], which could reveal [evidence the primary method is less suited to capture]."
+            },
+            {
+              "type": "heading",
+              "id": "heading-6",
+              "level": 1,
+              "text": "References"
+            },
+            {
+              "type": "paragraph",
+              "text": "[Add full references for background, studies and any materials adapted.]"
+            },
+            {
+              "type": "heading",
+              "id": "heading-7",
+              "level": 1,
+              "text": "Appendix A. Proposed data collection tool"
+            },
+            {
+              "type": "paragraph",
+              "text": "[Provide the complete instrument as the participant or observer would see it. Include exact wording, response or coding options and relevant stimuli. The five-item minimum applies to surveys or questionnaires, structured interviews and controlled observations.]"
+            },
+            {
+              "type": "table",
+              "caption": "Tool structure where applicable",
+              "columns": [
+                "Item or field",
+                "Exact prompt or behaviour",
+                "Response or coding"
+              ],
+              "rows": [
+                [
+                  "[ ]",
+                  "[ ]",
+                  "[ ]"
+                ],
+                [
+                  "[ ]",
+                  "[ ]",
+                  "[ ]"
+                ],
+                [
+                  "[ ]",
+                  "[ ]",
+                  "[ ]"
+                ],
+                [
+                  "[ ]",
+                  "[ ]",
+                  "[ ]"
+                ],
+                [
+                  "[ ]",
+                  "[ ]",
+                  "[ ]"
+                ]
+              ]
+            }
+          ],
+          "sources": [
+            {
+              "title": "Pearson, IA research proposal guidance and Writing Frame, pp. 6–7",
+              "url": "https://www.pearson.com/content/dam/one-dot-com/one-dot-com/international-schools/pdfs/international-baccalaureate/ib-diploma/psychology/ib-dp-psychology-free-lesson-pack/Pearson-IBDP-Psychology-IA-Research-Proposal-guidance.pdf#page=6"
+            },
+            {
+              "title": "IB Psychology 2027 examiner instructions",
+              "url": "https://ibpublishing.ibo.org/exinst/apps/exinst/index.html?chapter=9&doc=EX_instructions_2027_e&part=10"
+            },
+            {
+              "title": "IB Psychology 2027 guide, December 2025 revision hosted by a school",
+              "url": "https://peda.net/p/Markus%20Lajunen/ib-psychology-first-assessment-2027/the-ib-psychology-guide/ibpsychologyguidefirst2027revised.pdf"
+            },
+            {
+              "title": "IB Psychology 2027 curriculum update",
+              "url": "https://ibo.org/university-admission/latest-curriculum-updates/psychology-updates/"
+            },
+            {
+              "title": "Thespina Rose, Psychology IA in practice",
+              "url": "https://www.thespinarose.com/pages/ib-psychology-internal-assessment-guide-2027"
+            },
+            {
+              "title": "Augment Education, proposal and population of interest",
+              "url": "https://augment-education.com/subjects/psychology/internal-assessment/the-research-proposal-and-choosing-a-topic"
+            }
+          ]
+        }
+      },
+      "citation": {
+        "title": "EduNinja Psychology IA Writing Template",
+        "publisher": "EduNinja",
+        "canonicalUrl": "https://eduninja.net/ib/psychology/ia-planner",
+        "packageVersion": "1.1.0",
+        "reviewedOn": "2026-12-04"
+      }
+    }
+  ],
+  "releaseVersion": "1.1.0",
+  "reviewedOn": "2026-12-04"
+}

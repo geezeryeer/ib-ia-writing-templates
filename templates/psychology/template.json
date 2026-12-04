@@ -1,0 +1,259 @@
+{
+  "schemaVersion": 1,
+  "title": "EduNinja IA Writing Templates",
+  "publisher": "EduNinja",
+  "website": "https://eduninja.net/",
+  "onlinePlanner": "https://eduninja.net/ib/ia-planner",
+  "license": {
+    "id": "CC-BY-NC-4.0",
+    "url": "https://creativecommons.org/licenses/by-nc/4.0/",
+    "notice": "© 2026 EduNinja. CC BY-NC 4.0. Commercial use requires separate permission."
+  },
+  "templates": [
+    {
+      "subject": "Psychology",
+      "edition": "first-2027",
+      "revision": 4,
+      "guide": {
+        "task": "Psychology research proposal",
+        "frame": "How could [permitted research method] investigate [specific psychological issue] in [defined population]?",
+        "session": "First assessment May 2027 · SL and HL",
+        "totalMarks": 24,
+        "scoringNote": "A hypothetical proposal of up to 2,200 words. Choose one method used in the practicals: experiment, interview, observation or survey/questionnaire. Students design the proposal and tool without carrying out the study or collecting results. The assessment uses the same four criteria at SL and HL. It contributes 30% at SL and 20% at HL. The IB proposal has four sections. The prompts provide EduNinja planning guidance for those sections.",
+        "source": "https://peda.net/p/Markus%20Lajunen/ib-psychology-first-assessment-2027/the-ib-psychology-guide/ibpsychologyguidefirst2027revised.pdf%3Afile/download/fb3bc04cc7d9f2ae311786530793b324f9dd5905/IBPsychologyGuideFirst2027Revised.pdf#page=64",
+        "topics": [
+          {
+            "title": "Retrieval practice and vocabulary",
+            "question": "How could an experiment test whether retrieval practice improves one-week vocabulary recall for students starting a second language?",
+            "evidence": "Published work on retrieval practice and a proposed recall measure. Describe how the design would handle differences in prior vocabulary.",
+            "firstCheck": "Find a study that supports the manipulation and decide how the proposed method would protect consent and privacy."
+          },
+          {
+            "title": "Managing distractions while studying",
+            "question": "How could interviews explore why first-year diploma students choose to silence or keep phone notifications during independent study?",
+            "evidence": "Published work on attention or self-regulation, a proposed interview guide and an explanation of sampling and confidentiality.",
+            "firstCheck": "Check that your prompts invite explanations without assuming that notifications always disrupt studying."
+          }
+        ],
+        "criteria": [
+          {
+            "name": "Introduction",
+            "marks": 6,
+            "evidence": "1–2: a broad or unclear aim, a stated real-life issue and research that is poorly connected or limited to one study.\n3–4: a partly focused aim and a described problem, with two relevant studies described and linked or one explained and linked.\n5–6: a focused aim, an explanation of the problem’s impact on the defined population, and explanations linking the findings and conclusions of two relevant studies to the proposal."
+          },
+          {
+            "name": "Research methodology",
+            "marks": 6,
+            "evidence": "1–2: errors in the method, an unclear procedure and generic ethics.\n3–4: the method is described, the procedure lacks some detail and only some ethics are connected to the proposal.\n5–6: explain why the method and the procedure suit the aim, including sampling, participant characteristics, setting and design as relevant, and link specific ethical safeguards to the planned study."
+          },
+          {
+            "name": "Data collection",
+            "marks": 6,
+            "evidence": "1–2: the tool contains errors and design decisions or data-collection challenges are weakly connected to the inquiry.\n3–4: a suitable tool with relevant decisions and challenges described.\n5–6: an effective tool with justified design choices and a clear account of relevant collection challenges. Create one tool and include a copy in the appendix. The five-item minimum applies to surveys/questionnaires, structured interviews and controlled observations."
+          },
+          {
+            "name": "Discussion",
+            "marks": 6,
+            "evidence": "1–2: describes possibilities without policy or practice implications, identifies bias and briefly describes an alternative method.\n3–4: partly addresses implications and describes relevant bias, with limited discussion of what an additional method adds.\n5–6: discuss plausible outcomes in detail, explain their implications, show how researcher bias could affect the study and explain how one additional method could deepen understanding of the same topic."
+          }
+        ],
+        "sections": [
+          {
+            "id": "intro",
+            "title": "Introduction",
+            "prompt": "Define the real-life problem, who it affects and a focused aim or question. Identify two relevant studies to connect to the proposal, with no invented citations.",
+            "criteria": [
+              "Introduction"
+            ]
+          },
+          {
+            "id": "method",
+            "title": "Research methodology",
+            "prompt": "Choose one eligible method. Plan sampling, design and procedure and explain the safeguards needed for the proposed population and context. Keep the investigation hypothetical.",
+            "criteria": [
+              "Research methodology"
+            ]
+          },
+          {
+            "id": "tool",
+            "title": "Data collection",
+            "prompt": "Plan one student-designed tool and include it in the appendix. Use at least five items for a survey/questionnaire, structured interview or controlled observation. Explain measurement choices and likely collection problems. Do not plan to collect data.",
+            "criteria": [
+              "Data collection"
+            ]
+          },
+          {
+            "id": "discussion",
+            "title": "Discussion",
+            "prompt": "Set out plausible outcomes and implications, examine how researcher bias could influence the inquiry and explain what one additional method could contribute.",
+            "criteria": [
+              "Discussion"
+            ]
+          }
+        ],
+        "template": {
+          "schemaVersion": 1,
+          "blocks": [
+            {
+              "type": "heading",
+              "id": "heading-1",
+              "level": 1,
+              "text": "[Research proposal title]"
+            },
+            {
+              "type": "paragraph",
+              "text": "Word count [ ]     First assessment May 2027"
+            },
+            {
+              "type": "heading",
+              "id": "heading-2",
+              "level": 1,
+              "text": "1. Introduction"
+            },
+            {
+              "type": "paragraph",
+              "text": "[Real-world psychological problem] affects [defined population] in [context], as shown by [citation]. This issue matters to this population because [specific impact]."
+            },
+            {
+              "type": "paragraph",
+              "text": "[Study 1 citation] found [relevant finding], suggesting [specific link to the proposal]. [Study 2 citation] found [result], which [supports, qualifies or challenges the implication]. Together these studies motivate [research gap or reason to investigate this population]."
+            },
+            {
+              "type": "paragraph",
+              "text": "The aim of this proposed study is to [investigate a defined difference, relationship, experience or pattern] in [population]."
+            },
+            {
+              "type": "heading",
+              "id": "heading-3",
+              "level": 1,
+              "text": "2. Research methodology"
+            },
+            {
+              "type": "paragraph",
+              "text": "I propose [one eligible primary method] because it would provide [type of evidence] appropriate to the aim. I would recruit [sample] from [population] by [sampling and recruitment procedure]. The study would take place in [setting], following [sequence of steps and design conditions]."
+            },
+            {
+              "type": "paragraph",
+              "text": "A relevant ethical concern is [specific issue]. I would address it by [safeguard] because [reason linked to participants or procedure]."
+            },
+            {
+              "type": "heading",
+              "id": "heading-4",
+              "level": 1,
+              "text": "3. Data collection"
+            },
+            {
+              "type": "paragraph",
+              "text": "I would use [student-designed tool] to measure or record [defined construct or behaviour]. Participants or observers would [what they actually do]. I chose [wording, response scale or coding choices] because [link to construct and aim]. A challenge would be [issue affecting data], which could [effect]. I would address it by [specific step]."
+            },
+            {
+              "type": "heading",
+              "id": "heading-5",
+              "level": 1,
+              "text": "4. Discussion"
+            },
+            {
+              "type": "paragraph",
+              "text": "A plausible finding would be [possible pattern]. This could imply [interpretation] for [population]. An alternative would be [different finding] and could imply [different interpretation]. A realistic implication for practice or policy would be [conditional consequence]."
+            },
+            {
+              "type": "paragraph",
+              "text": "My expectations or position could influence [design, recording or interpretation] in [specific way]. Another method for the same topic would be [distinct method], which could reveal [evidence the primary method is less suited to capture]."
+            },
+            {
+              "type": "heading",
+              "id": "heading-6",
+              "level": 1,
+              "text": "References"
+            },
+            {
+              "type": "paragraph",
+              "text": "[Add full references for background, studies and any materials adapted.]"
+            },
+            {
+              "type": "heading",
+              "id": "heading-7",
+              "level": 1,
+              "text": "Appendix A. Proposed data collection tool"
+            },
+            {
+              "type": "paragraph",
+              "text": "[Provide the complete instrument as the participant or observer would see it. Include exact wording, response or coding options and relevant stimuli. The five-item minimum applies to surveys or questionnaires, structured interviews and controlled observations.]"
+            },
+            {
+              "type": "table",
+              "caption": "Tool structure where applicable",
+              "columns": [
+                "Item or field",
+                "Exact prompt or behaviour",
+                "Response or coding"
+              ],
+              "rows": [
+                [
+                  "[ ]",
+                  "[ ]",
+                  "[ ]"
+                ],
+                [
+                  "[ ]",
+                  "[ ]",
+                  "[ ]"
+                ],
+                [
+                  "[ ]",
+                  "[ ]",
+                  "[ ]"
+                ],
+                [
+                  "[ ]",
+                  "[ ]",
+                  "[ ]"
+                ],
+                [
+                  "[ ]",
+                  "[ ]",
+                  "[ ]"
+                ]
+              ]
+            }
+          ],
+          "sources": [
+            {
+              "title": "Pearson, IA research proposal guidance and Writing Frame, pp. 6–7",
+              "url": "https://www.pearson.com/content/dam/one-dot-com/one-dot-com/international-schools/pdfs/international-baccalaureate/ib-diploma/psychology/ib-dp-psychology-free-lesson-pack/Pearson-IBDP-Psychology-IA-Research-Proposal-guidance.pdf#page=6"
+            },
+            {
+              "title": "IB Psychology 2027 examiner instructions",
+              "url": "https://ibpublishing.ibo.org/exinst/apps/exinst/index.html?chapter=9&doc=EX_instructions_2027_e&part=10"
+            },
+            {
+              "title": "IB Psychology 2027 guide, December 2025 revision hosted by a school",
+              "url": "https://peda.net/p/Markus%20Lajunen/ib-psychology-first-assessment-2027/the-ib-psychology-guide/ibpsychologyguidefirst2027revised.pdf"
+            },
+            {
+              "title": "IB Psychology 2027 curriculum update",
+              "url": "https://ibo.org/university-admission/latest-curriculum-updates/psychology-updates/"
+            },
+            {
+              "title": "Thespina Rose, Psychology IA in practice",
+              "url": "https://www.thespinarose.com/pages/ib-psychology-internal-assessment-guide-2027"
+            },
+            {
+              "title": "Augment Education, proposal and population of interest",
+              "url": "https://augment-education.com/subjects/psychology/internal-assessment/the-research-proposal-and-choosing-a-topic"
+            }
+          ]
+        }
+      },
+      "citation": {
+        "title": "EduNinja Psychology IA Writing Template",
+        "publisher": "EduNinja",
+        "canonicalUrl": "https://eduninja.net/ib/psychology/ia-planner",
+        "packageVersion": "1.1.0",
+        "reviewedOn": "2026-12-04"
+      }
+    }
+  ],
+  "releaseVersion": "1.1.0",
+  "reviewedOn": "2026-12-04"
+}

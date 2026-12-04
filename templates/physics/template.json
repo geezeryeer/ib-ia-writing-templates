@@ -1,0 +1,341 @@
+{
+  "schemaVersion": 1,
+  "title": "EduNinja IA Writing Templates",
+  "publisher": "EduNinja",
+  "website": "https://eduninja.net/",
+  "onlinePlanner": "https://eduninja.net/ib/ia-planner",
+  "license": {
+    "id": "CC-BY-NC-4.0",
+    "url": "https://creativecommons.org/licenses/by-nc/4.0/",
+    "notice": "© 2026 EduNinja. CC BY-NC 4.0. Commercial use requires separate permission."
+  },
+  "templates": [
+    {
+      "subject": "Physics",
+      "edition": "first-2025",
+      "revision": 7,
+      "guide": {
+        "task": "Scientific investigation",
+        "frame": "How does [physical variable] relate to [measured quantity] over [range], and how closely does that relationship match a stated physical model?",
+        "session": "First assessment 2025 · SL and HL",
+        "totalMarks": 24,
+        "scoringNote": "One scientific investigation of your own research question, submitted as a written report, is worth 20% at both SL and HL. The report limit is 3,000 words. Collect or select and analyse quantitative data. Depending on the question, practical work, fieldwork, modelling, databases or simulations may be suitable. If adapting a familiar or prescribed practical, extend the investigation meaningfully. IB marks each criterion by best fit. A criterion earns 0 when the work falls below its first band. The outline below is an EduNinja planning aid.",
+        "source": "https://ibpublishing.ibo.org/exinst/apps/exinst/index.html?chapter=6&doc=EX_instructions_2026_e&part=11",
+        "topics": [
+          {
+            "title": "Pendulum length and period",
+            "question": "How does pendulum length influence the squared period at a fixed small release angle?",
+            "evidence": "Repeated timings, lengths and measurement uncertainties. Compare the slope of period squared against length with the model.",
+            "firstCheck": "Check that your timing method resolves differences over your available length range."
+          },
+          {
+            "title": "A bouncing ball loses energy",
+            "question": "How does drop height affect the ratio of first rebound height to drop height for one ball on a fixed surface?",
+            "evidence": "Repeated drop and rebound heights from calibrated video, with uncertainty for locating the peak.",
+            "firstCheck": "Use a fixed camera position and test whether the video resolves the smallest rebounds."
+          }
+        ],
+        "criteria": [
+          {
+            "name": "Research design",
+            "marks": 6,
+            "evidence": "1–2: The question lacks context, key data-collection choices are only listed, and a reader cannot repeat the work from the method.\n3–4: There is broad context, the choices for obtaining sufficient relevant data are described, and the method can be repeated with minor gaps.\n5–6: The question identifies variables and the system in a specific scientific context. Explain why the chosen measurement or dataset, range, repeats and controls yield enough relevant data, and give a reproducible method. Address relevant safety, ethical and environmental issues."
+          },
+          {
+            "name": "Data analysis",
+            "marks": 6,
+            "evidence": "1–2: Data recording and processing are hard to follow or use, uncertainty receives little attention, and substantial processing flaws prevent a valid answer.\n3–4: Recording and processing are clear or precise, but important problems in processing or uncertainty still limit the conclusion.\n5–6: Show raw and processed data clearly with conventions appropriate to the subject, address relevant uncertainty, and process the relevant data accurately enough to answer the question."
+          },
+          {
+            "name": "Conclusion",
+            "marks": 6,
+            "evidence": "1–2: The answer addresses the question but lacks support from the analysis, and the scientific comparison is superficial.\n3–4: The answer is only partly consistent with the analysis and makes a relevant comparison to existing scientific knowledge.\n5–6: Justify a direct answer using processed findings and their uncertainties. Explain what a comparison with a traceable scientific source or accepted value means for the conclusion."
+          },
+          {
+            "name": "Evaluation",
+            "marks": 6,
+            "evidence": "1–2: The report lists broadly applicable weaknesses or limitations and states practicable improvements.\n3–4: It describes weaknesses specific to the investigation and describes relevant improvements.\n5–6: Explain which specific weaknesses or limitations matter most and how they affect the result or its scope. Explain why each feasible change addresses the corresponding issue."
+          }
+        ],
+        "sections": [
+          {
+            "id": "design",
+            "title": "Research design",
+            "prompt": "State the physical model and relevant assumptions. Justify the measurement or data selection, variable range, repeats and controls, and identify what makes the question an extension of any familiar practical.",
+            "criteria": [
+              "Research design"
+            ]
+          },
+          {
+            "id": "analysis",
+            "title": "Data analysis",
+            "prompt": "Plan measurements and associated uncertainties. Choose a graph or fit that tests the physical relationship, and identify what numerical evidence would allow comparison with the model.",
+            "criteria": [
+              "Data analysis"
+            ]
+          },
+          {
+            "id": "conclusion",
+            "title": "Conclusion",
+            "prompt": "Plan to use processed measurements and uncertainty to answer the question and compare the result with a traceable reference value or accepted physical model.",
+            "criteria": [
+              "Conclusion"
+            ]
+          },
+          {
+            "id": "evaluation",
+            "title": "Evaluation",
+            "prompt": "Identify the effects of the main measurement or modelling limitations on the result and its scope. Explain how a feasible change would address each relevant issue.",
+            "criteria": [
+              "Evaluation"
+            ]
+          }
+        ],
+        "template": {
+          "schemaVersion": 1,
+          "blocks": [
+            {
+              "type": "heading",
+              "id": "heading-1",
+              "level": 1,
+              "text": "[Investigation title]"
+            },
+            {
+              "type": "paragraph",
+              "text": "Candidate personal code [ ]     Group members’ personal codes, where applicable [ ]     Word count [ ]"
+            },
+            {
+              "type": "heading",
+              "id": "heading-2",
+              "level": 1,
+              "text": "1. Introduction"
+            },
+            {
+              "type": "heading",
+              "id": "heading-3",
+              "level": 2,
+              "text": "Physical context and model"
+            },
+            {
+              "type": "paragraph",
+              "text": "[Physical phenomenon] occurs when [conditions]. A model for it is [law or equation, citation]. In the equation, [symbol] is [quantity/unit] and [symbol] is [quantity/unit]. The model assumes [assumptions], which are reasonable in [stated test conditions] because [reason]."
+            },
+            {
+              "type": "heading",
+              "id": "heading-4",
+              "level": 2,
+              "text": "Aim and research question"
+            },
+            {
+              "type": "paragraph",
+              "text": "This investigation tests [specific aspect of the model]. Research question: How does [independent quantity and range] affect [measured or derived response] in [system]? The model predicts [functional form or trend]. I will test it using [graph or fit], where [gradient, intercept or other statistic] represents [physical quantity and unit]."
+            },
+            {
+              "type": "heading",
+              "id": "heading-5",
+              "level": 1,
+              "text": "2. Method"
+            },
+            {
+              "type": "heading",
+              "id": "heading-6",
+              "level": 2,
+              "text": "Design and measurement"
+            },
+            {
+              "type": "paragraph",
+              "text": "I varied [quantity] from [start] to [end] in [steps], with [independent runs or repeats] at each setting. This range and spacing were selected because [reason]. I held [control] at [value/tolerance] to prevent [specific effect]. [Describe instrument positions, resolution, calibration or zero checks and measurement sequence.] For a simulation or secondary dataset, give [version and settings], [selection rules] and [known uncertainty]."
+            },
+            {
+              "type": "table",
+              "caption": "Table 1. Measurement design",
+              "columns": [
+                "Quantity and unit",
+                "Instrument or source",
+                "Resolution or uncertainty",
+                "Control or measurement rule"
+              ],
+              "rows": [
+                [
+                  "[ ]",
+                  "[ ]",
+                  "[ ]",
+                  "[ ]"
+                ],
+                [
+                  "[ ]",
+                  "[ ]",
+                  "[ ]",
+                  "[ ]"
+                ]
+              ]
+            },
+            {
+              "type": "figure",
+              "caption": "Figure 1. [Insert the apparatus or model schematic with sensor positions, measurement references and labelled geometry.]",
+              "placeholder": "[Insert your own figure here]"
+            },
+            {
+              "type": "heading",
+              "id": "heading-7",
+              "level": 1,
+              "text": "3. Results and analysis"
+            },
+            {
+              "type": "paragraph",
+              "text": "At each [setting], I recorded [primary readings]. [Describe repeat variation, exclusions and the basis for instrument uncertainties.] In one representative calculation, [raw reading and unit] becomes [derived result and unit] using [equation], with [uncertainty calculation or rationale]."
+            },
+            {
+              "type": "table",
+              "caption": "Table 2. Raw readings by setting",
+              "columns": [
+                "Setting [unit]",
+                "Run",
+                "Reading [unit]",
+                "Instrument uncertainty or note"
+              ],
+              "rows": [
+                [
+                  "[ ]",
+                  "[ ]",
+                  "[ ]",
+                  "[ ]"
+                ],
+                [
+                  "[ ]",
+                  "[ ]",
+                  "[ ]",
+                  "[ ]"
+                ]
+              ]
+            },
+            {
+              "type": "table",
+              "caption": "Table 3. Processed measurements",
+              "columns": [
+                "Setting",
+                "Derived value [unit]",
+                "Uncertainty or spread",
+                "Calculation reference"
+              ],
+              "rows": [
+                [
+                  "[ ]",
+                  "[ ]",
+                  "[ ]",
+                  "[ ]"
+                ],
+                [
+                  "[ ]",
+                  "[ ]",
+                  "[ ]",
+                  "[ ]"
+                ]
+              ]
+            },
+            {
+              "type": "figure",
+              "caption": "Figure 2. [Insert the measured relationship. Label units, model and any uncertainty shown.]",
+              "placeholder": "[Insert your own figure here]"
+            },
+            {
+              "type": "paragraph",
+              "text": "The fitted or compared relationship was [result, relevant parameters and units]. [Describe residual pattern, uncertainty, or other diagnostic appropriate to the model]. This supports or challenges [specific prediction] because [link to evidence]."
+            },
+            {
+              "type": "heading",
+              "id": "heading-8",
+              "level": 1,
+              "text": "4. Discussion"
+            },
+            {
+              "type": "paragraph",
+              "text": "Relative to [model prediction or reference value, citation], the result [agrees/differs] by [meaningful comparison]. [Explain what the assumptions and uncertainties allow you to claim.]"
+            },
+            {
+              "type": "heading",
+              "id": "heading-9",
+              "level": 1,
+              "text": "5. Conclusion"
+            },
+            {
+              "type": "paragraph",
+              "text": "Under [tested conditions], [direct answer]. [Value, gradient or comparison with uncertainty] supports this answer."
+            },
+            {
+              "type": "heading",
+              "id": "heading-10",
+              "level": 1,
+              "text": "6. Evaluation"
+            },
+            {
+              "type": "paragraph",
+              "text": "[Specific limitation] matters most because [evidence and direction, scatter or applicability of effect]. [Feasible adjustment] addresses this by [physical or measurement explanation]. [Compare with another limitation and prioritise.]"
+            },
+            {
+              "type": "table",
+              "caption": "Table 4. Evaluation",
+              "columns": [
+                "Weakness or model limit",
+                "Effect on result",
+                "Importance",
+                "Improvement and reason"
+              ],
+              "rows": [
+                [
+                  "[ ]",
+                  "[ ]",
+                  "[ ]",
+                  "[ ]"
+                ],
+                [
+                  "[ ]",
+                  "[ ]",
+                  "[ ]",
+                  "[ ]"
+                ]
+              ]
+            },
+            {
+              "type": "heading",
+              "id": "heading-11",
+              "level": 1,
+              "text": "References"
+            },
+            {
+              "type": "paragraph",
+              "text": "[Add sources for the physical model, comparison values, methods, datasets and figures.]"
+            }
+          ],
+          "sources": [
+            {
+              "title": "IB Physics guide, 2025 scientific investigation",
+              "url": "https://xmltwo.ibo.org/publications/EAD/2026_EN/GR4/GR4-Physics_EN.pdf#page=78"
+            },
+            {
+              "title": "St. Mary’s International School, IA Template and Checklist",
+              "url": "https://sites.google.com/smis.ac.jp/ibphysics-2025/experiments-and-ias"
+            },
+            {
+              "title": "Hodder Education, Physics for the IB Diploma, Internal Assessment",
+              "url": "https://media.hoddereducation.com/medialibraries/hodder/answers-and-extras/physics/9781398369917/ib-physics-3rd-ia-guide-final.pdf"
+            },
+            {
+              "title": "Sally Weatherly, IB Physics IA structure and subtitles",
+              "url": "https://gradepod.com/blog/ib-physics-ia-subtitles-and-structure/"
+            }
+          ]
+        }
+      },
+      "citation": {
+        "title": "EduNinja Physics IA Writing Template",
+        "publisher": "EduNinja",
+        "canonicalUrl": "https://eduninja.net/ib/physics/ia-planner",
+        "packageVersion": "1.1.0",
+        "reviewedOn": "2026-12-04"
+      }
+    }
+  ],
+  "releaseVersion": "1.1.0",
+  "reviewedOn": "2026-12-04"
+}

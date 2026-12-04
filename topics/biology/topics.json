@@ -1,0 +1,420 @@
+{
+  "schemaVersion": 1,
+  "version": "1.0.0",
+  "reviewedOn": "2026-12-04",
+  "publisher": "EduNinja",
+  "license": {
+    "id": "CC-BY-NC-4.0",
+    "url": "https://creativecommons.org/licenses/by-nc/4.0/"
+  },
+  "onlinePlanner": "https://eduninja.net/ib/ia-planner",
+  "boards": [
+    {
+      "subject": "Biology",
+      "edition": "first-2025",
+      "scope": "Quantitative scientific investigations for Biology SL and HL. The shortlist spans school lab work, inexpensive plant studies, local ecology and public datasets.",
+      "caveats": [
+        "Pilot the measurement and identify the independent sampling unit before choosing a question. Pots, shoots, trees and sites can be replicates, while repeated readings on one of them are not new replicates.",
+        "Keep a biological mechanism in view. For observational questions, describe an association and test plausible confounding rather than claiming an intervention effect.",
+        "Work within school safety and fieldwork rules. Choose another idea if you cannot get safe access, sufficient independent observations or usable data."
+      ],
+      "sources": [
+        {
+          "id": "ib",
+          "kind": "official",
+          "title": "IB Biology examiner instructions for the scientific investigation",
+          "url": "https://ibpublishing.ibo.org/exinst/apps/exinst/index.html?chapter=1&doc=EX_instructions_2025_e&part=11",
+          "note": "Supports the quantitative scientific investigation, discussion of secondary-data uncertainty and a workable research design."
+        },
+        {
+          "id": "safety",
+          "kind": "official",
+          "title": "IB sciences experimentation guidelines",
+          "url": "https://ibpublishing.ibo.org/exinst/apps/exinst/index.html?chapter=8&doc=EX_instructions_2027_e&part=11",
+          "note": "Check school risk assessment, permissions and fieldwork constraints before selecting a project."
+        },
+        {
+          "id": "reddit-germination",
+          "kind": "community",
+          "title": "r/IBO discussion about a familiar germination topic",
+          "url": "https://www.reddit.com/r/IBO/comments/1u0eqxi/biology_ia_topic_relevance/",
+          "note": "Students discuss whether a familiar organism makes an investigation too basic. The official criteria govern the assessment."
+        },
+        {
+          "id": "reddit-fieldwork",
+          "kind": "community",
+          "title": "r/IBO discussion about switching to field sampling",
+          "url": "https://www.reddit.com/r/IBO/comments/1pb946z/bio_ia_ideas_please/",
+          "note": "A student describes losing lab time after a setup failed and asks about quadrat-based fieldwork."
+        },
+        {
+          "id": "reddit-secondary",
+          "kind": "community",
+          "title": "r/IBO discussion about feasibility of secondary Biology IA data",
+          "url": "https://www.reddit.com/r/IBO/comments/1pv9gbe/guys_is_my_hl_bio_ia_topic_good_enough_if_i_have/",
+          "note": "A commenter advises finding usable data before settling on a question."
+        },
+        {
+          "id": "samples",
+          "kind": "example",
+          "title": "Trinity High School Biology IA sample index",
+          "url": "https://sites.google.com/trinityhs.org/ib-biology/assessment/internal-assessment/samples",
+          "note": "School-hosted submitted-work catalogue includes a climatological plant-diversity investigation. Use the samples to inspect study scope and presentation."
+        },
+        {
+          "id": "seed-sample",
+          "kind": "example",
+          "title": "Public 2025 student IA investigating seed germination",
+          "url": "https://grader-public.revisiondojo.com/exemplars/1754387407815_How_do_different_pH_levels_%281%2C3%2C5%2C7%2C9%2C12%2C14%29_influence_the_germination_rate_of_Lepidium_sativum_seeds%2C_measured_as_the_number_of_seeds_germinated_per_all_seeds_planted%2C_over_a_four-day_period.applicat",
+          "note": "A public student report illustrates how a familiar system can use a defined observation period and explicit germination outcome. Its treatment range is the original student’s choice."
+        },
+        {
+          "id": "phenology",
+          "kind": "data",
+          "title": "USA National Phenology Network Observation Portal",
+          "url": "https://data.usanpn.org/observations/",
+          "note": "Filter species, phenophase, place and time. Available products include site phenometrics and matched environmental variables."
+        },
+        {
+          "id": "ebird",
+          "kind": "data",
+          "title": "Cornell Lab eBird data downloads",
+          "url": "https://support.ebird.org/en/support/solutions/articles/48000838205-download-ebird-data",
+          "note": "Use the effort and sampling-event files alongside detection records."
+        },
+        {
+          "id": "gbif",
+          "kind": "data",
+          "title": "GBIF guide to biological survey and monitoring data",
+          "url": "https://docs.gbif.org/guide-publishing-survey-data/en/",
+          "note": "Sampling-event datasets preserve a common survey unit and can document reported non-detections."
+        }
+      ],
+      "topics": [
+        {
+          "id": "germination-salinity",
+          "title": "Salinity and germination timing",
+          "kind": "common",
+          "pick": true,
+          "question": "How does salinity change the distribution of germination times in one seed lot?",
+          "access": "Basic plant materials",
+          "data": "Daily counts of newly germinated seeds and final germination proportion in independent dishes.",
+          "analysis": "Plot cumulative germination and compare dish-level times or final proportions where germination is incomplete.",
+          "check": "Check that the pilot range includes partial germination rather than two extremes. Keep starting seed lot and moisture constant.",
+          "sourceIds": [
+            "reddit-germination",
+            "seed-sample"
+          ],
+          "variants": [
+            "Compare short exposure and sustained exposure as a recovery question."
+          ]
+        },
+        {
+          "id": "potato-osmosis",
+          "title": "Estimating the isotonic point of potato tissue",
+          "kind": "common",
+          "pick": false,
+          "question": "How does the estimated isotonic sugar concentration differ between two potato cultivars?",
+          "access": "School biology lab",
+          "data": "Initial and final mass for matched tissue pieces from independent tubers across concentrations.",
+          "analysis": "Plot relative mass change and estimate where the curve crosses zero for each cultivar.",
+          "check": "Include a separate tuber identifier and enough concentrations on both sides of zero. Pieces from one tuber are subsamples.",
+          "sourceIds": []
+        },
+        {
+          "id": "transpiration",
+          "title": "Air movement and water uptake in leafy shoots",
+          "kind": "common",
+          "pick": false,
+          "question": "How does airflow change leaf-area-adjusted water uptake in comparable shoots?",
+          "access": "School biology lab",
+          "data": "Potometer readings, leaf area and independent shoot IDs across airflow conditions.",
+          "analysis": "Estimate uptake slopes and compare shoot-level rates while treating water uptake as a proxy for water loss.",
+          "check": "Check for leaks and let shoots stabilise. Measure temperature and humidity so fan settings are interpretable.",
+          "sourceIds": []
+        },
+        {
+          "id": "photosynthesis",
+          "title": "Light response in a classroom aquatic plant",
+          "kind": "common",
+          "pick": false,
+          "question": "Where does increasing light stop producing large gains in oxygen-related photosynthesis measurements?",
+          "access": "School biology lab",
+          "data": "Light intensity and quantitative oxygen readings from comparable plant material at each light level.",
+          "analysis": "Compare the rise and plateau of the response and discuss the limiting factor expected in each region.",
+          "check": "Verify stable temperature and measurable oxygen change. Bubble counts alone can be affected by bubble size.",
+          "sourceIds": []
+        },
+        {
+          "id": "enzyme-rate",
+          "title": "Temperature and plant catalase activity",
+          "kind": "common",
+          "pick": false,
+          "question": "How does the initial rate of oxygen release from a potato catalase preparation vary with temperature?",
+          "access": "School biology lab",
+          "data": "Time-resolved oxygen measurements from repeated, comparable school-lab trials.",
+          "analysis": "Estimate initial rates and compare the measured low-temperature region with any observed high-temperature decline.",
+          "check": "Use a school-approved assay and choose a response range that the instrument can resolve. Trial order and tissue source can confound temperature.",
+          "sourceIds": []
+        },
+        {
+          "id": "duckweed-recovery",
+          "title": "Duckweed growth after a short shade treatment",
+          "kind": "common",
+          "pick": false,
+          "question": "Does relative growth return to the control rate after a temporary reduction in light?",
+          "access": "School biology lab",
+          "data": "Standardised image estimates of frond area from independent containers during exposure and recovery.",
+          "analysis": "Compare growth slopes across phases and distinguish recovery of rate from recovery of total area.",
+          "check": "Run a short pilot to confirm genuine growth. Keep containers independent and follow school rules for containment and disposal.",
+          "sourceIds": []
+        },
+        {
+          "id": "root-orientation",
+          "title": "Root curvature after reorientation",
+          "kind": "less-common",
+          "pick": true,
+          "question": "How does the starting angle of orientation affect the change in root angle over time in newly germinated seedlings?",
+          "access": "Basic plant materials",
+          "data": "Time-stamped images with a fixed reference direction and individual seedling IDs.",
+          "analysis": "Estimate change in angle per seedling and compare curvature trajectories or early rates across treatments.",
+          "check": "Distinguish increased root length from changed direction. Keep lighting even so light direction does not confound gravity.",
+          "sourceIds": []
+        },
+        {
+          "id": "stomata-surface",
+          "title": "Stomata across upper and lower leaf surfaces",
+          "kind": "common",
+          "pick": false,
+          "question": "How does the upper-to-lower stomatal density ratio differ among a small set of accessible plant species?",
+          "access": "School biology lab",
+          "data": "Paired microscope counts per calibrated area from several independent plants of each species.",
+          "analysis": "Compare paired surface densities and examine the range of plant-level ratios.",
+          "check": "Pilot on both surfaces before committing. Multiple microscope fields from one leaf are subsamples.",
+          "sourceIds": [],
+          "variants": [
+            "Compare stomatal size and density as a separate trade-off question if the microscope can resolve both measurements."
+          ]
+        },
+        {
+          "id": "sun-shade-leaves",
+          "title": "Specific leaf area in sun and shade",
+          "kind": "less-common",
+          "pick": true,
+          "question": "Within one woody species, how does leaf area per unit dry mass differ between paired sun and shade branches?",
+          "access": "School biology lab",
+          "data": "Paired leaf area and dry-mass summaries from independent trees sampled with permission.",
+          "analysis": "Compare the within-tree differences and interpret how thickness or tissue density could affect the ratio.",
+          "check": "Choose comparable leaf ages and confirm the balance can resolve dry mass before collecting.",
+          "sourceIds": []
+        },
+        {
+          "id": "fruit-browning",
+          "title": "Browning and oxygen exposure in cut fruit",
+          "kind": "common",
+          "pick": false,
+          "question": "How does the time exposed to air immediately after cutting affect the early browning trajectory in equal-size slices of one apple cultivar?",
+          "access": "Basic plant materials",
+          "data": "Time-stamped images from matched slices blocked by fruit, including slices covered after different exposure intervals.",
+          "analysis": "Quantify colour change over time and compare fruit-level paired results. Explain how oxygen availability could affect enzyme-mediated browning.",
+          "check": "Control lighting and slicing time and confirm the cover does not change the colour measurement or introduce condensation.",
+          "sourceIds": []
+        },
+        {
+          "id": "herbivory",
+          "title": "Leaf herbivory along a site edge",
+          "kind": "less-common",
+          "pick": true,
+          "question": "Does the proportion of leaf area removed by chewing herbivores change with distance from a woodland or hedge edge?",
+          "access": "Local fieldwork",
+          "data": "Photographs of one abundant host species at predefined positions on several independent transects.",
+          "analysis": "Estimate damaged area fraction and compare edge-to-interior gradients across transects.",
+          "check": "Use the same leaf age and distinguish chewing damage from tears or lesions. Near-edge microclimate can confound the association.",
+          "sourceIds": [
+            "reddit-fieldwork"
+          ]
+        },
+        {
+          "id": "pollinator-visits",
+          "title": "Flower density and pollinator visits per flower",
+          "kind": "less-common",
+          "pick": false,
+          "question": "Does visitation per open flower increase or decrease with flower density within one common plant species?",
+          "access": "Local fieldwork",
+          "data": "Timed visits by broad visitor group and open-flower counts in several naturally occurring patches.",
+          "analysis": "Compare visits per flower per minute versus floral density and consider patch-level versus flower-level attraction.",
+          "check": "Scout patches with enough visits and match observation windows for weather and time. Observe without capture.",
+          "sourceIds": []
+        },
+        {
+          "id": "lichens",
+          "title": "Tree-bark lichens across a light gradient",
+          "kind": "less-common",
+          "pick": false,
+          "question": "How does light availability relate to percentage lichen cover on one common tree species?",
+          "access": "Local fieldwork",
+          "data": "Grid-photo cover estimates at the same height and aspect on independent trees, with light measurements.",
+          "analysis": "Compare tree-level cover against estimated canopy openness and discuss alternative bark and moisture explanations.",
+          "check": "Keep host species and sampling height constant. Avoid treating lichen cover by itself as a pollution measurement.",
+          "sourceIds": [
+            "reddit-fieldwork"
+          ]
+        },
+        {
+          "id": "mowing",
+          "title": "Mowing and lawn plant diversity",
+          "kind": "common",
+          "pick": false,
+          "question": "How does vegetation cover and plant diversity vary between neighbouring areas with contrasting documented mowing regimes?",
+          "access": "Local fieldwork",
+          "data": "Standard quadrats from replicate independently managed areas, recording plant groups and ground cover.",
+          "analysis": "Compare site-level evenness and richness and explain why the two metrics may disagree.",
+          "check": "Find more than one independently managed area per regime and make sure identification is reliable during the sampling season.",
+          "sourceIds": [
+            "reddit-fieldwork",
+            "samples"
+          ]
+        },
+        {
+          "id": "litter-depth",
+          "title": "Leaf litter depth and visible detritivore encounters",
+          "kind": "less-common",
+          "pick": false,
+          "question": "Is litter depth related to timed, non-destructive counts of visible detritivores in one habitat?",
+          "access": "Local fieldwork",
+          "data": "Litter-depth readings and matched timed encounter counts using a consistent observation effort at independent plots.",
+          "analysis": "Plot encounter rate versus depth and compare taxon groups only where identification is reliable.",
+          "check": "Pilot for enough visible organisms. Detection can change with litter depth even when true abundance does not. Avoid handling wildlife.",
+          "sourceIds": [
+            "reddit-fieldwork"
+          ]
+        },
+        {
+          "id": "winged-seeds",
+          "title": "Wing loading and descent in naturally fallen seeds",
+          "kind": "less-common",
+          "pick": true,
+          "question": "Within one tree species, how does wing loading relate to descent rate of intact winged seeds?",
+          "access": "Basic plant materials",
+          "data": "Mass, photographed wing area and repeated indoor drop times for intact seeds from different trees, where collection is permitted.",
+          "analysis": "Compare descent speed with mass per unit wing area and check sensitivity to treating tree as the sampling unit.",
+          "check": "Avoid air currents and verify on video that drops include a comparable flight phase. Do not infer field dispersal distance from indoor drops alone.",
+          "sourceIds": []
+        },
+        {
+          "id": "fruit-allocation",
+          "title": "Fruit size and seed allocation",
+          "kind": "less-common",
+          "pick": false,
+          "question": "Within one crop variety, how does fruit mass relate to seed number or proportional seed mass?",
+          "access": "Basic plant materials",
+          "data": "Fruit mass, seed count and aggregate seed mass from identified independent plants or documented batches.",
+          "analysis": "Compare seed number and seed mass fraction with fruit mass and discuss potential allocation patterns.",
+          "check": "Confirm fruit variety and maturity. Fruit from the same plant or unknown purchase batch complicates replication.",
+          "sourceIds": []
+        },
+        {
+          "id": "regrowth",
+          "title": "Clipping history and grass regrowth",
+          "kind": "less-common",
+          "pick": false,
+          "question": "Do grass pots given different clipping histories differ in leaf-area recovery after a common final clip?",
+          "access": "Basic plant materials",
+          "data": "Image-based green area or blade length over time for independent pots with a comparable starting stand.",
+          "analysis": "Estimate recovery slopes and compare final recovery to the starting condition.",
+          "check": "Hold clipping height and light constant. Avoid changing both clipping frequency and total biomass removal unless the combined treatment is the question.",
+          "sourceIds": []
+        },
+        {
+          "id": "leaf-vein-scaling",
+          "title": "Major vein length and leaf size",
+          "kind": "less-common",
+          "pick": false,
+          "question": "Within one species, does the length of major veins per unit area change as leaves get larger?",
+          "access": "Basic plant materials",
+          "data": "Flat calibrated photographs of comparable mature leaves from independent plants, with outlines and the same major vein orders traced.",
+          "analysis": "Plot total traced length against area on log scales and compare the estimate with simple isometric scaling.",
+          "check": "Trace clearly visible vein orders only and check repeat measurements. Restrict the conclusions to major veins because fine veins may be missed.",
+          "sourceIds": []
+        },
+        {
+          "id": "spring-phenology",
+          "title": "Spring flowering dates and temperature",
+          "kind": "less-common",
+          "pick": true,
+          "question": "In one region and species, how does flowering onset relate to spring temperature across comparable site-years?",
+          "access": "Public dataset",
+          "data": "USA-NPN site onset dates and matched temperature, filtered by species and observation quality.",
+          "analysis": "Compare onset day against mean temperature for a biologically justified window and check within-site sensitivity.",
+          "check": "Pull the usable rows before committing. Use comparable observation effort and avoid mixing flowering with leaf-out records.",
+          "sourceIds": [
+            "phenology",
+            "reddit-secondary"
+          ]
+        },
+        {
+          "id": "bird-checklists",
+          "title": "Habitat and checklist detection for a local bird",
+          "kind": "less-common",
+          "pick": true,
+          "question": "Does detection of one common bird differ between two habitat classes in the same region and season?",
+          "access": "Public dataset",
+          "data": "Complete eBird checklists with comparable effort, habitat labels and species detection status.",
+          "analysis": "Compare detection proportions across matched effort strata and interpret them as detections per checklist.",
+          "check": "Estimate usable checklist counts first and filter time, distance and duration. Do not interpret absence from an incomplete list as non-detection.",
+          "sourceIds": [
+            "ebird"
+          ]
+        },
+        {
+          "id": "survey-assemblages",
+          "title": "Seasonal change in a standardised animal survey",
+          "kind": "less-common",
+          "pick": false,
+          "question": "Do fixed-effort surveys show a change in taxon composition between two seasons at the same sites?",
+          "access": "Public dataset",
+          "data": "Event and occurrence tables from one GBIF provider with matching methods and repeated site IDs.",
+          "analysis": "Calculate within-site richness and a presence-based turnover measure, then compare seasons across sites.",
+          "check": "Confirm that event IDs join correctly and the provider documents complete surveyed taxa. Opportunistic sightings cannot substitute for comparable surveys.",
+          "sourceIds": [
+            "gbif"
+          ]
+        },
+        {
+          "id": "bean-cotyledons",
+          "title": "Seed size and early seedling investment",
+          "kind": "less-common",
+          "pick": false,
+          "question": "Within one variety, is initial dry seed mass associated with early root-to-shoot allocation?",
+          "access": "Basic plant materials",
+          "data": "Individually matched seed mass and early seedling root and shoot dry mass or clearly defined length proxies.",
+          "analysis": "Compare allocation ratios and component measures separately against starting mass.",
+          "check": "Keep genotype and age as consistent as possible. Test whether the balance can resolve component mass before using ratios.",
+          "sourceIds": [
+            "reddit-germination"
+          ]
+        },
+        {
+          "id": "leaf-wetting",
+          "title": "Leaf wettability across growth environments",
+          "kind": "less-common",
+          "pick": false,
+          "question": "Within one species, is standardised droplet spread different between leaves grown in sheltered and exposed sites?",
+          "access": "Basic plant materials",
+          "data": "Side-on or overhead images of equal-volume droplets on matched leaf surfaces from independent plants.",
+          "analysis": "Compare spread area or apparent contact angle between sites and connect differences to surface structure cautiously.",
+          "check": "Use the same side and leaf age and an image calibration. Without a structural measure, droplet spread cannot establish wax thickness.",
+          "sourceIds": []
+        }
+      ],
+      "id": "biology",
+      "assessment": "Biology (2025)",
+      "relatedPlannerPages": [
+        {
+          "label": "Biology",
+          "url": "https://eduninja.net/ib/biology/ia-planner"
+        }
+      ]
+    }
+  ]
+}

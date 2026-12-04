@@ -1,0 +1,432 @@
+{
+  "schemaVersion": 1,
+  "version": "1.0.0",
+  "reviewedOn": "2026-12-04",
+  "publisher": "EduNinja",
+  "license": {
+    "id": "CC-BY-NC-4.0",
+    "url": "https://creativecommons.org/licenses/by-nc/4.0/"
+  },
+  "onlinePlanner": "https://eduninja.net/ib/ia-planner",
+  "boards": [
+    {
+      "subject": "Economics",
+      "edition": "first-2022",
+      "scope": "Eight microeconomics, eight macroeconomics and eight global economy directions for news-based commentaries.",
+      "caveats": [
+        "Build a portfolio with one commentary per unit, three different news sources and three different key concepts. Each commentary has an 800-word limit.",
+        "Each news article must be published no earlier than one year before you write that commentary. Historical exemplars and data links below are for method and verification.",
+        "Start with one clearly reported event, a narrow market or economy, and enough article detail to build and evaluate a diagram. Confirm article eligibility with your teacher."
+      ],
+      "sources": [
+        {
+          "id": "ib",
+          "kind": "official",
+          "title": "IB Economics guide, writing and selecting news extracts",
+          "url": "https://www.ibo.org/globalassets/new-structure/university-admission/pdfs/subject-guides/economics-guide.pdf#page=75",
+          "note": "Defines the units, news-media requirement and one-year publication rule."
+        },
+        {
+          "id": "ib-portfolio",
+          "kind": "official",
+          "title": "IB Economics guide, portfolio requirements",
+          "url": "https://www.ibo.org/globalassets/new-structure/university-admission/pdfs/subject-guides/economics-guide.pdf#page=76",
+          "note": "Explains the word limit, different sources and portfolio requirements."
+        },
+        {
+          "id": "reddit-global",
+          "kind": "community",
+          "title": "r/IBO discussion on finding a global economy article",
+          "url": "https://www.reddit.com/r/IBO/comments/1pt40p3/how_did_you_find_article_for_economics_ia/",
+          "note": "Students report that finding a usable global article can be harder, and share a single-product tariff direction."
+        },
+        {
+          "id": "reddit-age",
+          "kind": "community",
+          "title": "r/IBO discussion on recent articles about old tariffs",
+          "url": "https://www.reddit.com/r/IBO/comments/1b9go1b",
+          "note": "Highlights how a recently published retrospective can still leave you without a clear recent policy event to analyse."
+        },
+        {
+          "id": "reddit-analysis",
+          "kind": "community",
+          "title": "r/IBO discussion on article analysis and unit fit",
+          "url": "https://www.reddit.com/r/IBO/comments/1p5g0hi/economics_ia_article_too_analytical_help/",
+          "note": "Useful evidence of the difficulty of narrowing an event and assigning the right unit."
+        },
+        {
+          "id": "student-fx",
+          "kind": "example",
+          "title": "IB student currency commentary, hosted by a teacher",
+          "url": "https://www.bpsgroverteacher.com/uploads/1/4/8/4/14847764/ib_econ_ia_exemplars.pdf#page=18",
+          "note": "Historical example of using currency weakness to discuss the exchange rate and downstream effects."
+        },
+        {
+          "id": "wto",
+          "kind": "data",
+          "title": "WTO Tariff and Trade Data",
+          "url": "https://ttd.wto.org/en",
+          "note": "Verify product-specific tariff rates and trade values."
+        },
+        {
+          "id": "cpi",
+          "kind": "data",
+          "title": "US Bureau of Labor Statistics Consumer Price Index",
+          "url": "https://www.bls.gov/cpi/",
+          "note": "Check individual CPI components and definitions when studying US inflation."
+        },
+        {
+          "id": "fed",
+          "kind": "data",
+          "title": "Federal Open Market Committee decision releases",
+          "url": "https://www.federalreserve.gov/monetarypolicy/fomc.htm",
+          "note": "Check the decision date, policy rate and reasons."
+        },
+        {
+          "id": "bea",
+          "kind": "data",
+          "title": "US Bureau of Economic Analysis GDP",
+          "url": "https://www.bea.gov/data/gdp/gross-domestic-product",
+          "note": "Find real GDP and check changes by component."
+        },
+        {
+          "id": "imf",
+          "kind": "data",
+          "title": "IMF Data Portal",
+          "url": "https://data.imf.org/en",
+          "note": "Verify international inflation, output, balance-of-payments and other macroeconomic series."
+        }
+      ],
+      "topics": [
+        {
+          "id": "micro-rent-ceiling",
+          "title": "Micro · Rent cap and rental availability",
+          "kind": "common",
+          "pick": true,
+          "question": "How might a new rent cap affect affordability and availability for tenants in one city?",
+          "access": "Local news and municipal rule",
+          "data": "Find the legal cap, which rentals it covers, market rent and exemptions.",
+          "analysis": "Use a binding price-ceiling diagram, then weigh affordability for protected tenants against shortages and service quality.",
+          "check": "If the cap only limits annual increases, model the affected contracts explicitly.",
+          "sourceIds": []
+        },
+        {
+          "id": "micro-minimum-wage",
+          "title": "Micro · A sector minimum wage and labour demand",
+          "kind": "common",
+          "pick": false,
+          "question": "How might a new wage floor in one sector affect pay and staffing?",
+          "access": "News and labour department release",
+          "data": "Collect new and old wage rates, covered workers and one labour-market indicator.",
+          "analysis": "Use a labour-market diagram with a binding floor and test how product demand or employer market power affects predictions.",
+          "check": "Confirm that the wage floor is above the relevant wage for affected workers.",
+          "sourceIds": []
+        },
+        {
+          "id": "micro-sugar-tax",
+          "title": "Micro · Tiered sugar tax and product reformulation",
+          "kind": "common",
+          "pick": true,
+          "question": "How might a higher tiered sugar levy change drink prices and firms' incentives to reformulate?",
+          "access": "News and public tax schedule",
+          "data": "Find the sugar threshold, levy per unit and evidence on at least one affected drink market.",
+          "analysis": "Use a negative consumption externality diagram and evaluate pass-through and reformulation.",
+          "check": "Choose a clearly defined tax tier or comparison and avoid claiming observed health effects from sales alone.",
+          "sourceIds": [],
+          "variants": [
+            "Compare the effect of different sugar thresholds within one jurisdiction."
+          ]
+        },
+        {
+          "id": "micro-transit-subsidy",
+          "title": "Micro · Off-peak transit fare subsidy",
+          "kind": "common",
+          "pick": false,
+          "question": "How might a targeted fare reduction change trips on a single transport network?",
+          "access": "Local news and transport authority",
+          "data": "Look for eligible trips, ordinary and subsidised fares, and capacity details.",
+          "analysis": "Model a fare reduction or a per-trip subsidy and evaluate elasticity, financial cost and possible congestion benefits.",
+          "check": "Use a per-unit subsidy diagram only if the policy actually pays per trip.",
+          "sourceIds": []
+        },
+        {
+          "id": "micro-breakdown-repair",
+          "title": "Micro · Repairability labels and information gaps",
+          "kind": "less-common",
+          "pick": true,
+          "question": "How might a compulsory repairability rating affect buyers' choices in one appliance market?",
+          "access": "News and consumer regulator",
+          "data": "Find product coverage, label metrics and any evidence of buyers misjudging repairability.",
+          "analysis": "Show why improving information may shift willingness to pay for repairable products and evaluate label accuracy and monitoring.",
+          "check": "Avoid treating label scores as proof of a change in sales.",
+          "sourceIds": []
+        },
+        {
+          "id": "micro-congestion",
+          "title": "Micro · Congestion fee at the peak",
+          "kind": "less-common",
+          "pick": false,
+          "question": "How might peak-hour road pricing affect traffic entering a defined city zone?",
+          "access": "City reporting and transport release",
+          "data": "Find the zone, charge, time window and baseline traffic or journey delays.",
+          "analysis": "Use marginal private and social costs of driving at peak times, then consider substitution to other roads or times and effects by income.",
+          "check": "Distinguish local traffic redistribution from fewer trips in the system.",
+          "sourceIds": []
+        },
+        {
+          "id": "micro-broadband-merger",
+          "title": "Micro · Broadband merger and local market power",
+          "kind": "less-common",
+          "pick": false,
+          "question": "How could a proposed merger affect prices or service incentives in one broadband market?",
+          "access": "News and competition authority decision",
+          "data": "Find geographic market definition, firm shares, overlap and remedies.",
+          "analysis": "Analyse market power, entry barriers and potential economies of scale, using a market-power diagram if supported by your course and evidence.",
+          "check": "Choose one geographic market with actual network overlap.",
+          "sourceIds": []
+        },
+        {
+          "id": "micro-public-goods",
+          "title": "Micro · Public funding of a flood warning service",
+          "kind": "less-common",
+          "pick": false,
+          "question": "How might public funding close an underprovision gap for a local flood warning service?",
+          "access": "Local news and budget or policy release",
+          "data": "Find coverage, beneficiary groups, budget and evidence of missing provision.",
+          "analysis": "Explain non-excludability and non-rivalry in the alert service, then evaluate coverage, funding and alternatives.",
+          "check": "Keep the analysis on the public alert signal and distinguish rival flood defence infrastructure.",
+          "sourceIds": []
+        },
+        {
+          "id": "macro-rate-cut",
+          "title": "Macro · Policy-rate cut and slow growth",
+          "kind": "common",
+          "pick": true,
+          "question": "How might a specific central-bank rate cut affect demand and inflation in one economy?",
+          "access": "News and central-bank announcement",
+          "data": "Identify the size, stated reason, pre-decision output and price context.",
+          "analysis": "Use AD–AS and analyse credit, exchange-rate or confidence channels with attention to lags.",
+          "check": "Separate a policy-rate change from any simultaneous fiscal or supply shock.",
+          "sourceIds": [
+            "fed",
+            "bea"
+          ]
+        },
+        {
+          "id": "macro-fiscal-rebate",
+          "title": "Macro · Temporary rebate and aggregate demand",
+          "kind": "common",
+          "pick": false,
+          "question": "How might a one-off household tax rebate affect spending and real output?",
+          "access": "News, finance ministry and statistics office",
+          "data": "Collect the transfer size, eligibility, payment timing and evidence on the recipients' spending constraints.",
+          "analysis": "Use the AD–AS model and evaluate a range of spending responses and import leakage.",
+          "check": "Use an economy-wide policy with a documented fiscal scale.",
+          "sourceIds": []
+        },
+        {
+          "id": "macro-energy-shock",
+          "title": "Macro · Energy costs and cost-push inflation",
+          "kind": "common",
+          "pick": true,
+          "question": "How might a recent energy-price shock affect inflation and output in an energy-importing economy?",
+          "access": "News and official CPI component tables",
+          "data": "Identify the energy shock, timing, CPI components and sectors exposed to higher costs.",
+          "analysis": "Use a negative SRAS shift to evaluate the output and inflation trade-off and where it matters most.",
+          "check": "Do not infer that the entire CPI change comes from energy.",
+          "sourceIds": [
+            "cpi",
+            "imf"
+          ]
+        },
+        {
+          "id": "macro-unemployment-mismatch",
+          "title": "Macro · Training in a changing labour market",
+          "kind": "common",
+          "pick": false,
+          "question": "How might a national retraining programme affect structural unemployment in the target occupation group?",
+          "access": "News and official programme statistics",
+          "data": "Find the targeted skills gap, programme size, placement or vacancy data and training duration.",
+          "analysis": "Explain a matching mechanism and possible effects on productive capacity, then evaluate lags and take-up.",
+          "check": "Confirm signs of simultaneous unemployment and skill shortages rather than a general demand downturn.",
+          "sourceIds": []
+        },
+        {
+          "id": "macro-cash-support-inflation",
+          "title": "Macro · Poverty relief through indexed benefits",
+          "kind": "less-common",
+          "pick": false,
+          "question": "How might an inflation-linked benefit increase support real incomes while affecting the fiscal and demand outlook?",
+          "access": "News and published benefit formula",
+          "data": "Find the reference inflation index, eligibility, increment and expected fiscal cost.",
+          "analysis": "Show how the payment changes disposable income and aggregate demand, then consider distribution, targeting and fiscal space.",
+          "check": "Distinguish an automatic update from a discretionary policy change.",
+          "sourceIds": [
+            "cpi"
+          ]
+        },
+        {
+          "id": "macro-public-investment",
+          "title": "Macro · Logistics infrastructure and productive capacity",
+          "kind": "less-common",
+          "pick": false,
+          "question": "How could a new national freight investment affect demand now and productive capacity later?",
+          "access": "News and a public project appraisal",
+          "data": "Find the funding schedule, cost estimate, stated bottleneck and forecast journey delays.",
+          "analysis": "Use AD and LRAS shifts at different horizons, then evaluate uncertainty, imports and opportunity cost.",
+          "check": "Find a policy with defensible national scale or narrow what you claim about national output.",
+          "sourceIds": [
+            "bea"
+          ]
+        },
+        {
+          "id": "macro-budget-consolidation",
+          "title": "Macro · Spending restraint and the deficit",
+          "kind": "less-common",
+          "pick": false,
+          "question": "What trade-off might a defined spending cut create between fiscal consolidation and near-term growth?",
+          "access": "News and budget document",
+          "data": "Identify the spending cut, forecast deficit and output baseline.",
+          "analysis": "Show the possible short-run decline in AD and evaluate confidence effects, timing and fiscal multiplier uncertainty.",
+          "check": "Distinguish deficits from debt and compare real changes rather than nominal cash totals.",
+          "sourceIds": [
+            "imf"
+          ]
+        },
+        {
+          "id": "macro-productivity",
+          "title": "Macro · Workplace technology and productivity growth",
+          "kind": "less-common",
+          "pick": false,
+          "question": "How might a documented change in technology adoption affect national productivity and potential output?",
+          "access": "News and official productivity figures",
+          "data": "Look for output per hour, hours worked and clearly described adoption evidence.",
+          "analysis": "Use an LRAS shift, then weigh adoption lags, transition costs and evidence of productivity gains.",
+          "check": "Choose adoption at sufficient scale and separate output-per-hour changes from labour-force composition.",
+          "sourceIds": []
+        },
+        {
+          "id": "global-product-tariff",
+          "title": "Global · Tariff on one imported product",
+          "kind": "common",
+          "pick": true,
+          "question": "How might a new tariff on one imported product alter home-market prices, domestic output and imports?",
+          "access": "News and customs or WTO data",
+          "data": "Find the tariff rate, product code or category, trade partners and any exemptions.",
+          "analysis": "Use a world-price and tariff wedge diagram, then compare welfare, adjustment and retaliation where documented.",
+          "check": "Avoid broad tariffs on every product or headline rates with no implementation detail.",
+          "sourceIds": [
+            "reddit-global",
+            "wto"
+          ],
+          "variants": [
+            "Follow a cut in the same tariff and reverse the model's price wedge."
+          ]
+        },
+        {
+          "id": "global-currency-weakness",
+          "title": "Global · Currency depreciation and imported essentials",
+          "kind": "common",
+          "pick": true,
+          "question": "How might a recent exchange-rate depreciation affect import prices in a small open economy?",
+          "access": "News and central-bank exchange-rate tables",
+          "data": "Find dated exchange-rate movements, import reliance and the invoicing currency for a defined category.",
+          "analysis": "Use a currency market diagram and evaluate incomplete pass-through, hedging and adjustment lags.",
+          "check": "Define the currency quote carefully and identify an article-supported cause of the exchange-rate movement.",
+          "sourceIds": [
+            "student-fx",
+            "imf"
+          ]
+        },
+        {
+          "id": "global-trade-agreement",
+          "title": "Global · A regional trade preference",
+          "kind": "common",
+          "pick": false,
+          "question": "Will a regional trade agreement create or divert trade for one product in a member economy?",
+          "access": "News, official agreement schedule and trade data",
+          "data": "Find preferential and external tariff rates and competing import suppliers.",
+          "analysis": "Compare partner and world prices before and after the preference and infer likely sourcing shifts.",
+          "check": "Need evidence of competing suppliers and a product-specific tariff preference.",
+          "sourceIds": [
+            "wto"
+          ]
+        },
+        {
+          "id": "global-current-account",
+          "title": "Global · Tourism receipts and the current account",
+          "kind": "common",
+          "pick": false,
+          "question": "How might a recent change in foreign visitor spending affect one economy's current-account balance?",
+          "access": "News and central-bank balance-of-payments data",
+          "data": "Find travel-services credits and debits and the stated driver of the change.",
+          "analysis": "Map travel spending into service exports and evaluate leakage, seasonality and offsetting changes elsewhere.",
+          "check": "Do not use visitor counts as a substitute for spending or imply the services balance is the whole current account.",
+          "sourceIds": [
+            "imf"
+          ]
+        },
+        {
+          "id": "global-quota",
+          "title": "Global · An import quota with scarce licences",
+          "kind": "less-common",
+          "pick": false,
+          "question": "How might a binding import quota affect prices and who receives the quota rent?",
+          "access": "News and customs quota schedule",
+          "data": "Find quota volume, licence allocation rules, import totals and rates outside the quota if applicable.",
+          "analysis": "Use an import quota diagram and distinguish allocation of quota rents from collecting tariff revenue.",
+          "check": "Confirm the quota binds or document projected demand clearly.",
+          "sourceIds": [
+            "wto"
+          ]
+        },
+        {
+          "id": "global-remittance-cost",
+          "title": "Global · Lower fees on cross-border remittances",
+          "kind": "less-common",
+          "pick": false,
+          "question": "How might a fee-cap or settlement reform on one remittance corridor affect recipient household incomes?",
+          "access": "News and official corridor or payments data",
+          "data": "Find the old and new total fee including any exchange-rate spread, corridor size and receiving side.",
+          "analysis": "Analyse transaction costs and distinguish formal from informal flows, then assess the welfare gains for recipients.",
+          "check": "Need published fees or a clear benchmark and evidence that the change applies to the chosen corridor.",
+          "sourceIds": []
+        },
+        {
+          "id": "global-export-restriction",
+          "title": "Global · Export restrictions and staple prices",
+          "kind": "less-common",
+          "pick": false,
+          "question": "How might a new export restriction affect the domestic and international price of a staple in the exporting country?",
+          "access": "News, trade ministry notice and trade statistics",
+          "data": "Find product coverage, implementation dates, exporter market share and exempt buyers.",
+          "analysis": "Compare a domestic export-restriction model with possible effects on world supply and importing consumers.",
+          "check": "Establish whether the exporter is large enough to influence world prices.",
+          "sourceIds": [
+            "wto"
+          ]
+        },
+        {
+          "id": "global-aid-conditional",
+          "title": "Global · Development finance tied to measurable outcomes",
+          "kind": "less-common",
+          "pick": false,
+          "question": "How could one results-based development grant affect progress on a specified development goal?",
+          "access": "News and published grant or programme agreement",
+          "data": "Find terms, payment milestones, local benchmarks and delivery capacity.",
+          "analysis": "Compare incentives, project targeting and access to services, explaining what evidence would justify a welfare conclusion.",
+          "check": "Select a named country and one measurable outcome with a credible before-programme baseline.",
+          "sourceIds": []
+        }
+      ],
+      "id": "economics",
+      "assessment": "Economics (2022)",
+      "relatedPlannerPages": [
+        {
+          "label": "Economics",
+          "url": "https://eduninja.net/ib/economics/ia-planner"
+        }
+      ]
+    }
+  ]
+}

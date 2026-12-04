@@ -1,0 +1,395 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "EduNinja IA writing templates",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "schemaVersion": {
+      "const": 1
+    },
+    "title": {
+      "type": "string"
+    },
+    "publisher": {
+      "const": "EduNinja"
+    },
+    "website": {
+      "type": "string",
+      "format": "uri",
+      "pattern": "^https://"
+    },
+    "onlinePlanner": {
+      "type": "string",
+      "format": "uri",
+      "pattern": "^https://"
+    },
+    "license": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "id": {
+          "const": "CC-BY-NC-4.0"
+        },
+        "url": {
+          "type": "string",
+          "format": "uri",
+          "pattern": "^https://"
+        },
+        "notice": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "id",
+        "url",
+        "notice"
+      ]
+    },
+    "templates": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "subject": {
+            "type": "string"
+          },
+          "edition": {
+            "type": "string",
+            "pattern": "^first-[0-9]{4}$"
+          },
+          "revision": {
+            "type": "integer",
+            "minimum": 1
+          },
+          "guide": {
+            "type": "object",
+            "additionalProperties": false,
+            "properties": {
+              "task": {
+                "type": "string"
+              },
+              "frame": {
+                "type": "string"
+              },
+              "session": {
+                "type": "string"
+              },
+              "totalMarks": {
+                "type": "integer",
+                "minimum": 1
+              },
+              "scoringNote": {
+                "type": "string"
+              },
+              "source": {
+                "type": "string",
+                "format": "uri",
+                "pattern": "^https://"
+              },
+              "topics": {
+                "type": "array",
+                "items": {
+                  "type": "object",
+                  "additionalProperties": false,
+                  "properties": {
+                    "title": {
+                      "type": "string"
+                    },
+                    "question": {
+                      "type": "string"
+                    },
+                    "evidence": {
+                      "type": "string"
+                    },
+                    "firstCheck": {
+                      "type": "string"
+                    }
+                  },
+                  "required": [
+                    "title",
+                    "question",
+                    "evidence",
+                    "firstCheck"
+                  ]
+                },
+                "minItems": 0
+              },
+              "criteria": {
+                "type": "array",
+                "items": {
+                  "type": "object",
+                  "additionalProperties": false,
+                  "properties": {
+                    "name": {
+                      "type": "string"
+                    },
+                    "marks": {
+                      "type": "integer",
+                      "minimum": 1
+                    },
+                    "evidence": {
+                      "type": "string"
+                    }
+                  },
+                  "required": [
+                    "name",
+                    "marks",
+                    "evidence"
+                  ]
+                },
+                "minItems": 1
+              },
+              "sections": {
+                "type": "array",
+                "items": {
+                  "type": "object",
+                  "additionalProperties": false,
+                  "properties": {
+                    "id": {
+                      "type": "string"
+                    },
+                    "title": {
+                      "type": "string"
+                    },
+                    "prompt": {
+                      "type": "string"
+                    },
+                    "criteria": {
+                      "type": "array",
+                      "items": {
+                        "type": "string"
+                      },
+                      "minItems": 0
+                    }
+                  },
+                  "required": [
+                    "id",
+                    "title",
+                    "prompt",
+                    "criteria"
+                  ]
+                },
+                "minItems": 0
+              },
+              "template": {
+                "type": "object",
+                "additionalProperties": false,
+                "properties": {
+                  "schemaVersion": {
+                    "const": 1
+                  },
+                  "blocks": {
+                    "type": "array",
+                    "items": {
+                      "oneOf": [
+                        {
+                          "type": "object",
+                          "additionalProperties": false,
+                          "properties": {
+                            "type": {
+                              "const": "heading"
+                            },
+                            "id": {
+                              "type": "string"
+                            },
+                            "level": {
+                              "enum": [
+                                1,
+                                2
+                              ]
+                            },
+                            "text": {
+                              "type": "string"
+                            }
+                          },
+                          "required": [
+                            "type",
+                            "id",
+                            "level",
+                            "text"
+                          ]
+                        },
+                        {
+                          "type": "object",
+                          "additionalProperties": false,
+                          "properties": {
+                            "type": {
+                              "const": "paragraph"
+                            },
+                            "text": {
+                              "type": "string"
+                            }
+                          },
+                          "required": [
+                            "type",
+                            "text"
+                          ]
+                        },
+                        {
+                          "type": "object",
+                          "additionalProperties": false,
+                          "properties": {
+                            "type": {
+                              "const": "table"
+                            },
+                            "caption": {
+                              "type": "string"
+                            },
+                            "columns": {
+                              "type": "array",
+                              "items": {
+                                "type": "string"
+                              },
+                              "minItems": 1
+                            },
+                            "rows": {
+                              "type": "array",
+                              "items": {
+                                "type": "array",
+                                "items": {
+                                  "type": "string"
+                                },
+                                "minItems": 1
+                              },
+                              "minItems": 0
+                            }
+                          },
+                          "required": [
+                            "type",
+                            "caption",
+                            "columns",
+                            "rows"
+                          ]
+                        },
+                        {
+                          "type": "object",
+                          "additionalProperties": false,
+                          "properties": {
+                            "type": {
+                              "const": "figure"
+                            },
+                            "caption": {
+                              "type": "string"
+                            },
+                            "placeholder": {
+                              "type": "string"
+                            }
+                          },
+                          "required": [
+                            "type",
+                            "caption",
+                            "placeholder"
+                          ]
+                        }
+                      ]
+                    },
+                    "minItems": 1
+                  },
+                  "sources": {
+                    "type": "array",
+                    "items": {
+                      "type": "object",
+                      "additionalProperties": false,
+                      "properties": {
+                        "title": {
+                          "type": "string"
+                        },
+                        "url": {
+                          "type": "string",
+                          "format": "uri",
+                          "pattern": "^https://"
+                        }
+                      },
+                      "required": [
+                        "title",
+                        "url"
+                      ]
+                    },
+                    "minItems": 1
+                  }
+                },
+                "required": [
+                  "schemaVersion",
+                  "blocks",
+                  "sources"
+                ]
+              }
+            },
+            "required": [
+              "task",
+              "frame",
+              "session",
+              "totalMarks",
+              "scoringNote",
+              "source",
+              "topics",
+              "criteria",
+              "sections",
+              "template"
+            ]
+          },
+          "citation": {
+            "type": "object",
+            "properties": {
+              "title": {
+                "type": "string"
+              },
+              "publisher": {
+                "const": "EduNinja"
+              },
+              "canonicalUrl": {
+                "type": "string",
+                "format": "uri",
+                "pattern": "^https://eduninja\\.net/ib/[a-z0-9-]+/ia-planner$"
+              },
+              "packageVersion": {
+                "type": "string",
+                "pattern": "^\\d+\\.\\d+\\.\\d+$"
+              },
+              "reviewedOn": {
+                "type": "string",
+                "format": "date"
+              }
+            },
+            "required": [
+              "title",
+              "publisher",
+              "canonicalUrl",
+              "packageVersion",
+              "reviewedOn"
+            ],
+            "additionalProperties": false
+          }
+        },
+        "required": [
+          "subject",
+          "edition",
+          "revision",
+          "guide",
+          "citation"
+        ]
+      },
+      "minItems": 1
+    },
+    "releaseVersion": {
+      "type": "string",
+      "pattern": "^\\d+\\.\\d+\\.\\d+$"
+    },
+    "reviewedOn": {
+      "type": "string",
+      "format": "date"
+    }
+  },
+  "required": [
+    "schemaVersion",
+    "title",
+    "publisher",
+    "website",
+    "onlinePlanner",
+    "license",
+    "templates",
+    "releaseVersion",
+    "reviewedOn"
+  ]
+}

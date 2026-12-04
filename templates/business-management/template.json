@@ -1,0 +1,298 @@
+{
+  "schemaVersion": 1,
+  "title": "EduNinja IA Writing Templates",
+  "publisher": "EduNinja",
+  "website": "https://eduninja.net/",
+  "onlinePlanner": "https://eduninja.net/ib/ia-planner",
+  "license": {
+    "id": "CC-BY-NC-4.0",
+    "url": "https://creativecommons.org/licenses/by-nc/4.0/",
+    "notice": "© 2026 EduNinja. CC BY-NC 4.0. Commercial use requires separate permission."
+  },
+  "templates": [
+    {
+      "subject": "Business Management",
+      "edition": "first-2024",
+      "revision": 3,
+      "guide": {
+        "task": "Business research project",
+        "frame": "To what extent has [past action] helped, or should [proposed action] help, [one named organization] address [real business issue], viewed through [one IB key concept]?",
+        "session": "First assessment 2024 · SL and HL",
+        "totalMarks": 25,
+        "scoringNote": "Investigate a real issue affecting one organization. A forward- or backward-looking research question is allowed. Use exactly one lens: change, creativity, ethics or sustainability. Identify it on the title page. Attach three to five student-selected, relevant supporting documents dated within three years of IB submission. Primary and secondary research are permitted. The project has a 1,800-word limit and 25 raw marks, weighted 30% SL and 20% HL. The guide suggests introduction, main body and conclusion as one way to organize the project. The outline below is a planning aid.",
+        "source": "https://www.ibo.org/globalassets/new-structure/university-admission/pdfs/subject-guides/business-management-guide.pdf#page=59",
+        "topics": [
+          {
+            "title": "Reusable packaging at one retailer",
+            "question": "To what extent should a named retailer expand a refill scheme to reduce packaging while protecting margins?",
+            "evidence": "Recent documents on the pilot, cost drivers and customer uptake. Compare operational and customer evidence using sustainability.",
+            "firstCheck": "Check that you have decision-specific evidence beyond the retailer’s promotional claims."
+          },
+          {
+            "title": "A subscription price change",
+            "question": "To what extent should a named subscription business retain a recently introduced pricing tier to improve retention?",
+            "evidence": "Recent prices, performance disclosures and independent reporting. Use change to interpret the trade-off between uptake and revenue.",
+            "firstCheck": "Check whether retention or a defensible proxy is observable for the relevant period."
+          }
+        ],
+        "criteria": [
+          {
+            "name": "A · Integration of a key concept",
+            "marks": 5,
+            "evidence": "1: shows familiarity with the chosen concept.\n2: describes its link to the organization.\n3: analyses the link.\n4: brings that analysis into parts of the project.\n5: uses the link as an analytical lens throughout. An invalid concept earns 0. Put one of the four permitted concepts on the title page and use it to explain what the evidence means."
+          },
+          {
+            "name": "B · Supporting documents",
+            "marks": 4,
+            "evidence": "1: there are one or two documents, more than five, or documents of marginal relevance.\n2: three to five generally relevant documents lack depth in places.\n3: three to five are relevant and substantive.\n4: those documents also give a range of views. Use traceable, timely sources, attach them and highlight the passages used. Additional sources are cited separately."
+          },
+          {
+            "name": "C · Selection and application of tools and theories",
+            "marks": 4,
+            "evidence": "1: tool choice and use is limited or irrelevant.\n2: some tools or theories are applied with only a surface link to the question.\n3: generally suitable applications, with relevance uneven.\n4: tools or theories are chosen and applied effectively for a clear purpose in the inquiry. Show the inputs, application and what each result helps answer."
+          },
+          {
+            "name": "D · Analysis and evaluation",
+            "marks": 5,
+            "evidence": "1: little use of source data and no analysis or evaluation of the question.\n2: superficial use and limited analysis or evaluation.\n3: adequate data use supports some analysis and evaluation.\n4: sufficient data leads to largely effective analysis and evaluation with some synthesis.\n5: effective selection and use of the documents' data supports thorough analysis and evaluation, sustained synthesis, and consideration of assumptions and implications."
+          },
+          {
+            "name": "E · Conclusions",
+            "marks": 3,
+            "evidence": "1: the conclusion is thin or conflicts with the evidence.\n2: some conclusions follow from the evidence.\n3: conclusions consistently follow from the analysis and expressly answer the research question. State the judgement and the key evidence supporting it, with any qualifications relevant to the answer."
+          },
+          {
+            "name": "F · Structure",
+            "marks": 2,
+            "evidence": "1: the project has only limited organization.\n2: the structure is appropriate to the investigation. One workable sequence is context and method, analysis of the evidence using relevant business tools and the conceptual lens, then a conclusion that answers the question."
+          },
+          {
+            "name": "G · Presentation",
+            "marks": 2,
+            "evidence": "1: one or more required elements are missing.\n2: all are present: a title page, accurate contents, clear headings and subheadings, and numbered pages. The title page also identifies the concept and word count. Reference sources and supply the supporting documents."
+          }
+        ],
+        "sections": [
+          {
+            "id": "context",
+            "title": "Organization, issue and conceptual lens",
+            "prompt": "Name one organization, a real and bounded issue, one of the four concepts and the research question. Explain what the lens helps investigate.",
+            "criteria": [
+              "A · Integration of a key concept",
+              "F · Structure"
+            ]
+          },
+          {
+            "id": "sources",
+            "title": "Supporting documents and approach",
+            "prompt": "Identify three to five candidate source types and diverse views, check their dates and explain what each can contribute. Describe the research approach.",
+            "criteria": [
+              "B · Supporting documents",
+              "F · Structure"
+            ]
+          },
+          {
+            "id": "tools",
+            "title": "Tool selection and application",
+            "prompt": "Choose business tools or theories because they test the question. Link each analysis to evidence from the documents and the selected concept.",
+            "criteria": [
+              "C · Selection and application of tools and theories",
+              "A · Integration of a key concept"
+            ]
+          },
+          {
+            "id": "evaluation",
+            "title": "Synthesis and evaluation",
+            "prompt": "Integrate ideas and evidence across documents, weigh competing interpretations and expose assumptions and practical implications for this organization.",
+            "criteria": [
+              "D · Analysis and evaluation",
+              "A · Integration of a key concept"
+            ]
+          },
+          {
+            "id": "conclusion",
+            "title": "Conclusion",
+            "prompt": "Plan an explicit, evidence-backed answer to the research question, including any qualification warranted by the evidence.",
+            "criteria": [
+              "E · Conclusions"
+            ]
+          },
+          {
+            "id": "submission",
+            "title": "Presentation and submission check",
+            "prompt": "Check the title page, concept and word count, accurate contents, headings and page numbers, citations, bibliography and attached supporting documents.",
+            "criteria": [
+              "G · Presentation",
+              "B · Supporting documents"
+            ]
+          }
+        ],
+        "template": {
+          "schemaVersion": 1,
+          "blocks": [
+            {
+              "type": "heading",
+              "id": "heading-1",
+              "level": 1,
+              "text": "[Business research project title]"
+            },
+            {
+              "type": "paragraph",
+              "text": "Research question [ ]     Key concept [change, creativity, ethics or sustainability]     Word count [ ]"
+            },
+            {
+              "type": "heading",
+              "id": "heading-2",
+              "level": 1,
+              "text": "Contents"
+            },
+            {
+              "type": "paragraph",
+              "text": "Right-click and update this contents field after drafting."
+            },
+            {
+              "type": "heading",
+              "id": "heading-3",
+              "level": 1,
+              "text": "1. Introduction"
+            },
+            {
+              "type": "paragraph",
+              "text": "[Organisation] operates in [market or setting]. During [period], it faced [specific issue or decision], as shown by [relevant evidence]. This issue matters because [stakeholder or business consequence]. I examine it through [chosen concept], which makes [trade-off or aspect of the decision] important to judge."
+            },
+            {
+              "type": "paragraph",
+              "text": "Research question: [Focused question about one organisation and one issue]. I use [types of supporting evidence] and [appropriate tools] to evaluate [what the project will judge]."
+            },
+            {
+              "type": "heading",
+              "id": "heading-4",
+              "level": 1,
+              "text": "2. Method and evidence"
+            },
+            {
+              "type": "paragraph",
+              "text": "The main evidence comes from [3–5 supporting documents]. [Document] gives [specific metric or fact]. [Another document] represents [different view or evidence]. [Discuss date eligibility, relevance and limits.] Where evidence disagrees, I compare [relevant definitions, periods or incentives]."
+            },
+            {
+              "type": "table",
+              "caption": "Table 1. Supporting documents",
+              "columns": [
+                "ID",
+                "Source and publication date",
+                "Evidence to use",
+                "Limitation or viewpoint"
+              ],
+              "rows": [
+                [
+                  "[ ]",
+                  "[ ]",
+                  "[ ]",
+                  "[ ]"
+                ],
+                [
+                  "[ ]",
+                  "[ ]",
+                  "[ ]",
+                  "[ ]"
+                ]
+              ]
+            },
+            {
+              "type": "heading",
+              "id": "heading-5",
+              "level": 1,
+              "text": "3. Findings and analysis"
+            },
+            {
+              "type": "heading",
+              "id": "heading-6",
+              "level": 2,
+              "text": "Application of [tool or theory]"
+            },
+            {
+              "type": "paragraph",
+              "text": "[Tool] helps answer [part of the question]. Its inputs are [figures, findings or evidence], drawn from [document IDs and passage or table]. [Apply the tool and show a calculation or structured comparison.] The result indicates [organisation-specific interpretation]. It depends on [assumption]."
+            },
+            {
+              "type": "figure",
+              "caption": "Figure 1. [Insert your calculation, chart or comparison using traceable evidence.]",
+              "placeholder": "[Insert your own figure here]"
+            },
+            {
+              "type": "heading",
+              "id": "heading-7",
+              "level": 2,
+              "text": "Implications through the chosen concept"
+            },
+            {
+              "type": "paragraph",
+              "text": "For [option or perspective], the evidence suggests [result and reason]. Through the lens of [concept], this means [specific trade-off]. [Another option or interpretation] would change [outcome] because [supported comparison]."
+            },
+            {
+              "type": "heading",
+              "id": "heading-8",
+              "level": 1,
+              "text": "4. Evaluation"
+            },
+            {
+              "type": "paragraph",
+              "text": "[Strength of evidence] supports [claim], while [limitation or competing evidence] qualifies it. The most material uncertainty is [issue], because [how it might change the judgement for the organisation]. [Weigh the alternatives or consequences based on the evidence and concept.]"
+            },
+            {
+              "type": "heading",
+              "id": "heading-9",
+              "level": 1,
+              "text": "5. Conclusion"
+            },
+            {
+              "type": "paragraph",
+              "text": "[Direct answer to the research question.] The strongest evidence is [finding already analysed]. My conclusion applies under [conditions]. [State a material qualification or uncertainty.]"
+            },
+            {
+              "type": "heading",
+              "id": "heading-10",
+              "level": 1,
+              "text": "References and supporting documents"
+            },
+            {
+              "type": "paragraph",
+              "text": "[Add the bibliography. Attach and label the 3–5 designated supporting documents, highlighting the relevant extracts.]"
+            }
+          ],
+          "sources": [
+            {
+              "title": "IB Business Management guide, research project rules and criteria",
+              "url": "https://www.ibo.org/globalassets/new-structure/university-admission/pdfs/subject-guides/business-management-guide.pdf#page=59"
+            },
+            {
+              "title": "IB Business Management examiner instructions 2026",
+              "url": "https://ibpublishing.ibo.org/exinst/apps/exinst/index.html?chapter=1&doc=EX_instructions_2026_e&part=10"
+            },
+            {
+              "title": "IBMastery, Business Management project organization and document checklist",
+              "url": "https://www.ibmastery.com/blog/the-business-management-ia-structure"
+            },
+            {
+              "title": "Augment Education, supporting document selection and worked date check",
+              "url": "https://augment-education.com/subjects/business-management/internal-assessment/supporting-documents-and-research"
+            },
+            {
+              "title": "Teacher IA proposal and writing outline",
+              "url": "https://sites.google.com/view/ibbusinessandmanagement/ia/ia-research-proposal"
+            }
+          ]
+        }
+      },
+      "citation": {
+        "title": "EduNinja Business Management IA Writing Template",
+        "publisher": "EduNinja",
+        "canonicalUrl": "https://eduninja.net/ib/business-management/ia-planner",
+        "packageVersion": "1.1.0",
+        "reviewedOn": "2026-12-04"
+      }
+    }
+  ],
+  "releaseVersion": "1.1.0",
+  "reviewedOn": "2026-12-04"
+}

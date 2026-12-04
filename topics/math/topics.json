@@ -1,0 +1,562 @@
+{
+  "schemaVersion": 1,
+  "version": "1.0.0",
+  "reviewedOn": "2026-12-04",
+  "publisher": "EduNinja",
+  "license": {
+    "id": "CC-BY-NC-4.0",
+    "url": "https://creativecommons.org/licenses/by-nc/4.0/"
+  },
+  "onlinePlanner": "https://eduninja.net/ib/ia-planner",
+  "boards": [
+    {
+      "subject": "Math",
+      "edition": "first-2021",
+      "scope": "IB Mathematics AA and AI mathematical exploration for the first-2021 course through the November 2028 assessment. Choose a route you can explain at your own SL or HL level.",
+      "caveats": [
+        "Choose a concrete aim and make at least one meaningful mathematical decision, such as choosing a model, deriving a relationship or comparing competing methods.",
+        "Fit mathematical techniques to your level. Explain assumptions and interpretation, and test with an independent measurement, held-out observations, sensitivity analysis or a contrasting model where useful.",
+        "Where only AA or AI is listed, the label describes the suggested approach. Confirm methods and scope with your teacher. This board does not cover the first-2029 assessment framework."
+      ],
+      "sources": [
+        {
+          "id": "aa-guide",
+          "kind": "official",
+          "title": "IB Mathematics AA guide (2021 course)",
+          "url": "https://www.ibo.org/globalassets/new-structure/university-admission/pdfs/dp-mathematics-analysis-and-approaches-guide-en.pdf#page=89",
+          "note": "Check the exploration expectations and distinguish the course level from the complexity of the topic."
+        },
+        {
+          "id": "ai-guide",
+          "kind": "official",
+          "title": "IB Mathematics AI guide (2021 course)",
+          "url": "https://ibo.org/globalassets/new-structure/university-admission/pdfs/dp-mathematics-applications-and-interpretation-guide-en.pdf#page=88",
+          "note": "The 2021 exploration can use mathematical modelling, investigations or applications."
+        },
+        {
+          "id": "ai-examiner",
+          "kind": "official",
+          "title": "IB 2026 Math AI examiner instructions",
+          "url": "https://ibpublishing.ibo.org/exinst/apps/exinst/index.html?chapter=2&doc=EX_instructions_2026_e&part=12",
+          "note": "Emphasises the mathematics, communication, and thoughtful reflection."
+        },
+        {
+          "id": "math-student-zipf",
+          "kind": "example",
+          "title": "Student exploration of word frequency (classroom-hosted PDF)",
+          "url": "https://mrurbanc.weebly.com/uploads/4/4/2/6/44267585/ia_example_01_2018.pdf",
+          "note": "The student defines a bounded problem and fits a power-law model to frequency data. A legacy classroom exemplar for exploration structure."
+        },
+        {
+          "id": "math-student-sudoku",
+          "kind": "example",
+          "title": "Student exploration of Sudoku algorithms (classroom-hosted PDF)",
+          "url": "https://mrurbanc.weebly.com/uploads/4/4/2/6/44267585/ia_example_05_2018.pdf",
+          "note": "A legacy student exploration that turns an interest into a comparative mathematical investigation of procedures."
+        },
+        {
+          "id": "aa-topics",
+          "kind": "community",
+          "title": "Math AA student discussion of exploration scope",
+          "url": "https://www.reddit.com/r/IBO/comments/1d51lnr/what_are_your_topics_of_exploration_for_maths_aa/",
+          "note": "One participant described modelling shapes and packaging, and stopping another line of inquiry when it became too complex."
+        },
+        {
+          "id": "aa-model",
+          "kind": "community",
+          "title": "Math AA student’s account of modelling two racket shapes",
+          "url": "https://www.reddit.com/r/IBO/comments/1qcnnq8/im_so_lost_in_maths_i_dont_even_know_how_to_start/",
+          "note": "A participant described comparing two physical objects through their functions, areas and volumes."
+        },
+        {
+          "id": "ai-ideas",
+          "kind": "community",
+          "title": "Math AI SL student discussion of topic selection",
+          "url": "https://www.reddit.com/r/IBO/comments/1p7o3g2/struggling_with_math_ia_topic/",
+          "note": "The student described difficulty choosing an interesting applied context with sufficient mathematical depth."
+        },
+        {
+          "id": "noaa-tide",
+          "kind": "data",
+          "title": "NOAA CO-OPS observed water levels",
+          "url": "https://api.tidesandcurrents.noaa.gov/api/prod/",
+          "note": "The provider documents station, product, datum and interval parameters for water-level observations and predictions."
+        },
+        {
+          "id": "eia-grid",
+          "kind": "data",
+          "title": "EIA electricity grid monitor",
+          "url": "https://www.eia.gov/electricity/gridmonitor/",
+          "note": "US balancing-area hourly demand and other grid metrics. Confirm the series and its geographic scope before assigning an emissions factor."
+        }
+      ],
+      "topics": [
+        {
+          "id": "container-volume-from-a-photo",
+          "title": "Container volume from a photo",
+          "kind": "common",
+          "pick": true,
+          "question": "How accurately do cylindrical and piecewise profiles estimate the capacity of one nearly rotationally symmetric bottle?",
+          "access": "Phone, ruler and measuring jug",
+          "data": "Photograph a perpendicular side profile with a scale and compare with independently measured water capacity.",
+          "analysis": "Compute frustum and integration-based estimates, then test sensitivity to small changes in traced radii.",
+          "check": "Choose a clear container with a measurable inside profile and check perspective distortion.",
+          "sourceIds": [
+            "aa-model"
+          ],
+          "variants": [
+            "Compare the same modelling choices for the volume of two differently shaped vases."
+          ],
+          "tracks": [
+            "AA",
+            "AI"
+          ]
+        },
+        {
+          "id": "a-basketball-shot-s-safe-release-window",
+          "title": "A basketball shot’s safe release window",
+          "kind": "common",
+          "pick": false,
+          "question": "How does the range of successful release angles for a fixed shooting spot change with release height?",
+          "access": "Measuring tape and phone video",
+          "data": "Obtain hoop distance, release height and a small set of trajectory observations from a consenting player or yourself.",
+          "analysis": "Use a quadratic model to derive the angle-speed relationship and analyse the geometric clearance at the hoop.",
+          "check": "Treat a shot as an interval of acceptable trajectories. Check whether image scale and camera angle recover plausible flight coordinates.",
+          "sourceIds": [],
+          "tracks": [
+            "AA",
+            "AI"
+          ]
+        },
+        {
+          "id": "a-cooling-model-for-a-travel-mug",
+          "title": "A cooling model for a travel mug",
+          "kind": "common",
+          "pick": false,
+          "question": "Which of two simple cooling models better predicts when a mug first reaches a chosen drinking temperature?",
+          "access": "Thermometer and a supervised hot-water setup",
+          "data": "Time-stamped water temperatures in one mug and ambient room-temperature readings.",
+          "analysis": "Estimate Newton-model parameters, compare residuals with a piecewise alternative, and predict the threshold time on a separate trial.",
+          "check": "Avoid comparing different ambient conditions or reading while the probe has not equilibrated.",
+          "sourceIds": [],
+          "tracks": [
+            "AA",
+            "AI"
+          ]
+        },
+        {
+          "id": "shortest-routes-on-campus",
+          "title": "Shortest routes on campus",
+          "kind": "common",
+          "pick": true,
+          "question": "How much extra walking does a step-free route add between one entrance and several teaching rooms?",
+          "access": "Public maps or a campus map",
+          "data": "Measure route segments, stairs and ramps in a small network with labelled nodes.",
+          "analysis": "Run a shortest-path method on unrestricted and step-free graphs, then vary the access or delay assumptions.",
+          "check": "Ask permission for any internal map and check route closure and ramp status by observation.",
+          "sourceIds": [],
+          "tracks": [
+            "AA",
+            "AI"
+          ]
+        },
+        {
+          "id": "packaging-that-fits-a-fixed-quantity",
+          "title": "Packaging that fits a fixed quantity",
+          "kind": "common",
+          "pick": false,
+          "question": "How much sheet area could a one-piece carton save for a fixed internal volume under a maximum shelf height?",
+          "access": "Cardboard and ruler",
+          "data": "Measure dimensions and glue margins on one selected carton and set a fixed target volume.",
+          "analysis": "Derive the constrained surface-area function and compare its minimum with the best feasible discrete dimensions.",
+          "check": "Include flap and seam allowances or label the calculation as a simplified surface-area model.",
+          "sourceIds": [
+            "aa-topics"
+          ],
+          "tracks": [
+            "AA",
+            "AI"
+          ]
+        },
+        {
+          "id": "day-length-across-latitudes",
+          "title": "Day length across latitudes",
+          "kind": "common",
+          "pick": true,
+          "question": "How do single-sinusoid models of daylight duration differ for two cities with different latitudes?",
+          "access": "Spreadsheet and public day-length data",
+          "data": "Record computed daylight duration at regular dates, with a common sunrise convention and no clock-time conversion.",
+          "analysis": "Fit and interpret amplitude and phase, then compare seasonal residual patterns between latitudes.",
+          "check": "Avoid places with polar day unless the model explicitly accounts for it.",
+          "sourceIds": [],
+          "tracks": [
+            "AA",
+            "AI"
+          ]
+        },
+        {
+          "id": "bike-gearing-on-a-regular-climb",
+          "title": "Bike gearing on a regular climb",
+          "kind": "common",
+          "pick": false,
+          "question": "Which available gear keeps cadence nearest a chosen range at measured speeds on one climb?",
+          "access": "Bicycle data or a safe stationary setup",
+          "data": "Record tooth counts, measured wheel circumference and several representative speeds.",
+          "analysis": "Derive gear-to-speed relationships, find cadence intervals and assess the overlap between adjacent gears.",
+          "check": "Use stationary measurements or an existing recording. Resist estimating effort directly from gear ratio.",
+          "sourceIds": [],
+          "tracks": [
+            "AA",
+            "AI"
+          ]
+        },
+        {
+          "id": "when-an-exponential-forecast-breaks",
+          "title": "When an exponential forecast breaks",
+          "kind": "common",
+          "pick": false,
+          "question": "How much does a price index forecast change when a recent break is modelled separately?",
+          "access": "Public statistical series",
+          "data": "Download one official monthly index with consistent definition and identify one justified candidate break.",
+          "analysis": "Compare a simple exponential with a piecewise model on withheld periods and inspect residual bias.",
+          "check": "Choose the break from contextual evidence or training data, then keep test months separate.",
+          "sourceIds": [
+            "math-student-zipf"
+          ],
+          "tracks": [
+            "AA",
+            "AI"
+          ]
+        },
+        {
+          "id": "optimising-a-photograph-s-crop",
+          "title": "Optimising a photograph’s crop",
+          "kind": "common",
+          "pick": false,
+          "question": "What crop dimensions minimise foreground loss while delivering a fixed aspect ratio and required margin?",
+          "access": "Own photograph and coordinates",
+          "data": "Digitise the boundaries of one subject and two protected areas inside an original photograph.",
+          "analysis": "Write crop constraints as inequalities and compare feasible crops using area or weighted lost area.",
+          "check": "Choose a scene with enough geometry for real trade-offs and state what each weight represents.",
+          "sourceIds": [],
+          "tracks": [
+            "AA",
+            "AI"
+          ]
+        },
+        {
+          "id": "a-faster-school-junction-traffic-release",
+          "title": "A faster school-junction traffic release",
+          "kind": "less-common",
+          "pick": false,
+          "question": "Which of two simple arrival-and-service models best predicts queue length at one school entrance?",
+          "access": "Safe observation point and stopwatch",
+          "data": "Time anonymous arrivals and service completions for several separate observation windows.",
+          "analysis": "Derive a cumulative-arrival model and compare its queue estimates with observed queue lengths under a small service change.",
+          "check": "Record from a safe location, avoid identifiable footage, and show whether arrivals arrive in groups.",
+          "sourceIds": [],
+          "tracks": [
+            "AA",
+            "AI"
+          ]
+        },
+        {
+          "id": "tide-predictions-at-one-harbour",
+          "title": "Tide predictions at one harbour",
+          "kind": "less-common",
+          "pick": false,
+          "question": "How much does a second periodic term improve short-horizon water-level predictions at one station?",
+          "access": "NOAA records and spreadsheet",
+          "data": "Download observed hourly water levels for one window to fit and a separate window to test.",
+          "analysis": "Compare one- and two-term trigonometric models and inspect test errors around high and low water.",
+          "check": "Keep timestamp and datum consistent and flag extreme weather rather than forcing a periodic fit.",
+          "sourceIds": [
+            "noaa-tide"
+          ],
+          "tracks": [
+            "AA",
+            "AI"
+          ]
+        },
+        {
+          "id": "detecting-imbalance-in-a-spinner",
+          "title": "Detecting imbalance in a spinner",
+          "kind": "less-common",
+          "pick": true,
+          "question": "How sensitive is a trial-frequency method to systematic imbalance in a low-cost spinner under a fixed trial budget?",
+          "access": "A physical spinner, tally sheet and spreadsheet",
+          "data": "Collect repeated blocks of spins across nominally equal sectors and retain separate blocks for testing predictions.",
+          "analysis": "Compare empirical and null multinomial proportions, then simulate how different trial totals affect the ability to detect a visible bias.",
+          "check": "Control initial position and analyse blocked counts to check whether operator effects dominate.",
+          "sourceIds": [],
+          "tracks": [
+            "AA",
+            "AI"
+          ]
+        },
+        {
+          "id": "choosing-a-fair-event-point-system",
+          "title": "Choosing a fair event point system",
+          "kind": "less-common",
+          "pick": false,
+          "question": "How sensitive is a school-tournament ranking to the weights attached to wins, draws and other measurable criteria?",
+          "access": "Published or synthetic tournament results",
+          "data": "Use public team-level results or clearly declared simulated outcomes for one fixed set of entrants.",
+          "analysis": "Map ranking changes across weight ranges and identify breakpoints at which two teams tie.",
+          "check": "Define fairness criteria independently of who wins, and choose a data set with genuine ranking reversals.",
+          "sourceIds": [],
+          "tracks": [
+            "AA",
+            "AI"
+          ]
+        },
+        {
+          "id": "comparing-bus-stop-spacing-rules",
+          "title": "Comparing bus-stop spacing rules",
+          "kind": "less-common",
+          "pick": false,
+          "question": "How would two stop-spacing rules change the total combined walking and in-vehicle time for a fixed route?",
+          "access": "GTFS or operator timetables and a map",
+          "data": "Collect stop distances, segment times and defensible walking-demand assumptions for one route.",
+          "analysis": "Build a cost function and compare time assumptions and sensitivity for discrete stop-removal configurations.",
+          "check": "Treat rider locations as an explicit model. If demand is available, check the fit against it.",
+          "sourceIds": [],
+          "tracks": [
+            "AA",
+            "AI"
+          ]
+        },
+        {
+          "id": "finite-radius-viewing-of-a-mural",
+          "title": "Finite-radius viewing of a mural",
+          "kind": "less-common",
+          "pick": false,
+          "question": "Where on a constrained pavement does the angular size of a mural reach its maximum?",
+          "access": "Tape measure and safe public vantage points",
+          "data": "Measure mural dimensions and perpendicular and lateral distances from accessible points.",
+          "analysis": "Derive the angle function and compare its optimum with measured or discretised sight lines.",
+          "check": "Check whether obstructions or a heavily tilted wall invalidate the planar model.",
+          "sourceIds": [],
+          "tracks": [
+            "AA",
+            "AI"
+          ]
+        },
+        {
+          "id": "calibrating-a-low-cost-kitchen-scale",
+          "title": "Calibrating a low-cost kitchen scale",
+          "kind": "less-common",
+          "pick": false,
+          "question": "Which correction model gives the best estimates across loads near the lower end of one scale?",
+          "access": "Kitchen scale and independently known masses",
+          "data": "Measure repeated readings at several known masses, with separate check masses.",
+          "analysis": "Compare additive bias, proportional bias and a fitted linear correction using held-out error.",
+          "check": "Do not infer true mass from the same scale. Confirm the reference masses are accurate enough.",
+          "sourceIds": [],
+          "tracks": [
+            "AA",
+            "AI"
+          ]
+        },
+        {
+          "id": "designing-a-smooth-accessible-turn",
+          "title": "Designing a smooth accessible turn",
+          "kind": "less-common",
+          "pick": true,
+          "question": "How can one alignment be joined to another with matched direction and smaller peak curvature in a model of a turn?",
+          "access": "Graph paper or graphing software",
+          "data": "Set entry/exit coordinates and slopes from a map or scaled test layout.",
+          "analysis": "Compare two polynomial joins satisfying endpoint conditions and investigate their derivative or curvature behaviour.",
+          "check": "Keep the result a geometric model. A real accessible installation requires separate standards and approval.",
+          "sourceIds": [],
+          "tracks": [
+            "AA"
+          ]
+        },
+        {
+          "id": "curved-paper-versus-printed-map-distance",
+          "title": "Curved paper versus printed map distance",
+          "kind": "less-common",
+          "pick": false,
+          "question": "Which sampling rule best estimates the length of a drawn winding route from coordinates?",
+          "access": "Own hand-drawn curve or map extract",
+          "data": "Digitise a reference curve at a fine set of points and at several coarser spacings.",
+          "analysis": "Compare polygonal lengths with a differentiable model’s arc length and analyse convergence as spacing shrinks.",
+          "check": "Choose a curve without jagged digitisation noise or your apparent limiting length can be algorithm-dependent.",
+          "sourceIds": [],
+          "tracks": [
+            "AA"
+          ]
+        },
+        {
+          "id": "a-recurrence-for-repayment-deadlines",
+          "title": "A recurrence for repayment deadlines",
+          "kind": "less-common",
+          "pick": true,
+          "question": "How does the smallest fixed repayment that clears a balance by a chosen date change when interest varies in two periods?",
+          "access": "Spreadsheet and published or synthetic interest terms",
+          "data": "Define a starting balance and two time blocks of interest rates, then simulate a sequence of feasible fixed repayments.",
+          "analysis": "Derive a recurrence and a closed-form expression for constant blocks, and compare the threshold with numerical iteration.",
+          "check": "State compounding frequency and how the final partial repayment is treated. Use fictional examples or public terms.",
+          "sourceIds": [],
+          "tracks": [
+            "AA"
+          ]
+        },
+        {
+          "id": "how-evenly-does-a-hand-drawn-rosette-fill-space",
+          "title": "How evenly does a hand-drawn rosette fill space?",
+          "kind": "less-common",
+          "pick": false,
+          "question": "How does changing one parameter of a polar curve alter its enclosed area and overlaps?",
+          "access": "Graphing software and a chosen design constraint",
+          "data": "Generate curves from a small set of parameter values and retain the design constraints.",
+          "analysis": "Show periodicity and symmetry, integrate one region with justified bounds and compare against numerical areas.",
+          "check": "Distinguish one traced petal from a union of overlapping regions.",
+          "sourceIds": [],
+          "tracks": [
+            "AA"
+          ]
+        },
+        {
+          "id": "a-better-transition-between-musical-notes",
+          "title": "A better transition between musical notes",
+          "kind": "less-common",
+          "pick": false,
+          "question": "Which mathematical interpolation makes pitch change smoothly under fixed starting and ending slopes?",
+          "access": "Audio software or graphing software",
+          "data": "Use starting and ending frequencies and compare synthetic glides over one fixed duration.",
+          "analysis": "Derive polynomial and sinusoidal interpolation, then compare their instantaneous rates of change with a defined objective.",
+          "check": "Distinguish pitch frequency from the sound-wave amplitude and state how frequency values map to perceived pitch.",
+          "sourceIds": [],
+          "tracks": [
+            "AA"
+          ]
+        },
+        {
+          "id": "how-robust-is-a-logo-s-geometric-reconstruction",
+          "title": "How robust is a logo’s geometric reconstruction?",
+          "kind": "less-common",
+          "pick": false,
+          "question": "Which combination of line segments and circle arcs recreates an original icon with the least deviation under a tangent constraint?",
+          "access": "Your own drawing and coordinate grid",
+          "data": "Digitise sampled contour points and reserve several points for checking fit.",
+          "analysis": "Solve constraints for joining curves, then compare perpendicular distance errors at held-out points.",
+          "check": "Use your own geometry or public-domain artwork and avoid treating plotted appearance as accuracy.",
+          "sourceIds": [],
+          "tracks": [
+            "AA"
+          ]
+        },
+        {
+          "id": "where-should-a-refill-point-go",
+          "title": "Where should a refill point go?",
+          "kind": "common",
+          "pick": true,
+          "question": "Which candidate refill-point location reduces weighted walking distances to classrooms the most?",
+          "access": "Site map and anonymous room counts",
+          "data": "Digitise occupied room entrances, existing points and feasible additions.",
+          "analysis": "Compare straight-line Voronoi allocation with route-distance assignment and assess demand-weighted distance.",
+          "check": "Use pedestrian network paths where barriers matter and avoid using identifiable student schedules.",
+          "sourceIds": [
+            "ai-guide"
+          ],
+          "tracks": [
+            "AI"
+          ]
+        },
+        {
+          "id": "a-serve-strategy-under-uncertain-success",
+          "title": "A serve strategy under uncertain success",
+          "kind": "common",
+          "pick": false,
+          "question": "For a fixed rule and observed success rates, when does an aggressive second serve improve expected point wins?",
+          "access": "Anonymised public match or self-collected practice data",
+          "data": "Collect enough comparable serve attempts to estimate success and outcome probabilities.",
+          "analysis": "Use a conditional probability tree and sensitivity plot to find a break-even success rate.",
+          "check": "Match serving conditions and report how uncertain estimates shift the conclusion.",
+          "sourceIds": [],
+          "tracks": [
+            "AI"
+          ]
+        },
+        {
+          "id": "timing-electricity-use-against-grid-demand",
+          "title": "Timing electricity use against grid demand",
+          "kind": "less-common",
+          "pick": false,
+          "question": "How does shifting a fixed flexible load change its contribution to peak demand in one balancing area?",
+          "access": "EIA hourly data and spreadsheet",
+          "data": "Download demand for one balancing area, then define a transparent fixed-energy load schedule.",
+          "analysis": "Estimate peak overlap under several schedules and test robustness across weekdays and weekends.",
+          "check": "Demand is a measured load quantity and cannot be used alone as an emissions factor.",
+          "sourceIds": [
+            "eia-grid"
+          ],
+          "tracks": [
+            "AI"
+          ]
+        },
+        {
+          "id": "how-much-runway-does-an-everyday-emergency-fund-need",
+          "title": "How much runway does an everyday emergency fund need?",
+          "kind": "less-common",
+          "pick": false,
+          "question": "What is the probability a given cash buffer runs out under a transparent set of irregular-expense scenarios?",
+          "access": "Synthetic data or an anonymised personal aggregate",
+          "data": "Construct expense categories and modest frequency and size assumptions without submitting private transactions.",
+          "analysis": "Build a monthly simulation and compare shortfall probabilities with a simple deterministic rule.",
+          "check": "Separate uncertain assumptions from actual risks. Show a sensitivity range for the frequency of larger shocks.",
+          "sourceIds": [],
+          "tracks": [
+            "AI"
+          ]
+        },
+        {
+          "id": "checking-a-transit-reliability-claim",
+          "title": "Checking a transit reliability claim",
+          "kind": "less-common",
+          "pick": false,
+          "question": "How different are median and upper-tail delays along one route at two times of day?",
+          "access": "Public transit performance data or manual observations",
+          "data": "Use actual and scheduled headways for one route and direction across comparable days.",
+          "analysis": "Report quantiles and bootstrap differences using days as the resampling unit where appropriate.",
+          "check": "Timetables alone cannot establish reliability. Confirm actual headway records or collect observations.",
+          "sourceIds": [],
+          "tracks": [
+            "AI"
+          ]
+        },
+        {
+          "id": "when-a-voting-rule-changes-the-result",
+          "title": "When a voting rule changes the result",
+          "kind": "less-common",
+          "pick": false,
+          "question": "At what patterns of voter preferences do two voting methods choose different options in a four-option contest?",
+          "access": "Synthetic ranked ballots and spreadsheet",
+          "data": "Generate interpretable voting profiles with one varied subgroup.",
+          "analysis": "Compare plurality and runoff methods, constructing boundaries or frequencies of disagreements.",
+          "check": "Report how profiles were generated before drawing conclusions about robustness.",
+          "sourceIds": [
+            "math-student-sudoku"
+          ],
+          "tracks": [
+            "AI"
+          ]
+        }
+      ],
+      "id": "math",
+      "assessment": "Math AA and AI (2021 courses)",
+      "relatedPlannerPages": [
+        {
+          "label": "Math AA",
+          "url": "https://eduninja.net/ib/maths-aa/ia-planner"
+        },
+        {
+          "label": "Math AI",
+          "url": "https://eduninja.net/ib/maths-ai/ia-planner"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,430 @@
+{
+  "schemaVersion": 1,
+  "title": "EduNinja IA Writing Templates",
+  "publisher": "EduNinja",
+  "website": "https://eduninja.net/",
+  "onlinePlanner": "https://eduninja.net/ib/ia-planner",
+  "license": {
+    "id": "CC-BY-NC-4.0",
+    "url": "https://creativecommons.org/licenses/by-nc/4.0/",
+    "notice": "© 2026 EduNinja. CC BY-NC 4.0. Commercial use requires separate permission."
+  },
+  "templates": [
+    {
+      "subject": "Economics",
+      "edition": "first-2022",
+      "revision": 4,
+      "guide": {
+        "task": "Portfolio of three news-based commentaries",
+        "frame": "How can [economic model] and [unused key concept] explain the effects of [event or policy] reported in [qualifying news article], and what judgement follows?",
+        "session": "First assessment 2022 · SL and HL",
+        "totalMarks": 45,
+        "scoringNote": "Write three commentaries of up to 800 words each, for microeconomics, macroeconomics and the global economy. Use a different news source and key concept each time. Include each original article. If the article is in another language, include a full translation. Article age is measured at the time of writing. Record source, dates, unit, concept and word count. A–E give 14 per commentary. F adds up to 3 once for the portfolio, for 45 in total. The IA contributes 30% at SL and 20% at HL. Use the outline below to plan one commentary; the portfolio check applies to all three.",
+        "source": "https://www.ibo.org/globalassets/new-structure/university-admission/pdfs/subject-guides/economics-guide.pdf#page=75",
+        "topics": [
+          {
+            "title": "A city introduces a congestion charge",
+            "question": "How could a new congestion charge affect traffic and welfare in a named city?",
+            "evidence": "An eligible news article about the actual charge, its scope and affected groups. Try a negative externality diagram and the concept of intervention.",
+            "firstCheck": "Find an article about a specific decision with enough context for stakeholder evaluation."
+          },
+          {
+            "title": "A central bank changes interest rates",
+            "question": "What trade-offs follow a named central bank’s latest rate change?",
+            "evidence": "An eligible news report giving the decision and recent inflation or growth context. Connect the transmission mechanism to a suitable key concept.",
+            "firstCheck": "Choose a specific announcement date and test which policy objective the article supports."
+          }
+        ],
+        "criteria": [
+          {
+            "name": "A · Diagrams",
+            "marks": 3,
+            "evidence": "1: a relevant diagram is offered with no usable explanation.\n2: relevant, accurate, correctly labelled diagrams have only a brief explanation.\n3: the explanation walks the reader through what each relevant curve, shift and outcome means for the article. One well-chosen diagram can earn full marks when the analysis needs only one."
+          },
+          {
+            "name": "B · Terminology",
+            "marks": 2,
+            "evidence": "1: the commentary includes economic terms relevant to the article.\n2: it uses those terms accurately and appropriately throughout. Introduce terminology where it explains the event or mechanism rather than spending words defining every term."
+          },
+          {
+            "name": "C · Application and analysis",
+            "marks": 3,
+            "evidence": "1: some relevant theory is applied, with little analytical development.\n2: theory is applied throughout and the analysis is suitable.\n3: theory is applied throughout and the analysis explains the article's particular effects convincingly. Tie each step in the causal chain to facts in the submitted article."
+          },
+          {
+            "name": "D · Key concept",
+            "marks": 3,
+            "evidence": "0 applies if the concept has already been used in another commentary.\n1: an identified concept is tentatively linked to the article.\n2: the connection is partly explained.\n3: the commentary explains clearly how that concept helps interpret the article's specific issue."
+          },
+          {
+            "name": "E · Evaluation",
+            "marks": 3,
+            "evidence": "1: a judgement has little reasoning behind it.\n2: the judgement has sound support.\n3: the argument supporting the judgement is effective and balanced. Weigh the trade-offs that actually follow from the case, such as who bears costs, how effects vary over time or which assumptions could change the result."
+          },
+          {
+            "name": "F · Rubric requirements",
+            "marks": 3,
+            "evidence": "The portfolio earns one mark for each complete condition: three distinct syllabus units other than the introduction, three distinct appropriate news sources, and articles published no more than a year before their respective commentaries were written. Duplicate concepts affect criterion D. The 800-word reading limit is separate from F."
+          }
+        ],
+        "sections": [
+          {
+            "id": "article",
+            "title": "Article and key concept",
+            "prompt": "Identify what qualifying article to look for, its syllabus unit and one unused concept. Use a hypothetical source description until the student finds the actual article.",
+            "criteria": [
+              "D · Key concept"
+            ]
+          },
+          {
+            "id": "diagram",
+            "title": "Economic diagram and terminology",
+            "prompt": "Pick the relevant textbook model, then say how to label and explain it for the chosen event. Identify the terms that do the analytical work.",
+            "criteria": [
+              "A · Diagrams",
+              "B · Terminology"
+            ]
+          },
+          {
+            "id": "analysis",
+            "title": "Application and analysis",
+            "prompt": "Trace how facts from the article lead through the economic mechanism to its predicted effects. Keep the outline to evidence from the submitted article and theory.",
+            "criteria": [
+              "C · Application and analysis"
+            ]
+          },
+          {
+            "id": "evaluation",
+            "title": "Balanced judgement",
+            "prompt": "Plan how to weigh credible trade-offs and assumptions and reach a judgement about the article's specific event or policy.",
+            "criteria": [
+              "E · Evaluation"
+            ]
+          },
+          {
+            "id": "portfolio",
+            "title": "Portfolio compliance check",
+            "prompt": "Check the three units, three news sources, article publication dates relative to writing and one different key concept per commentary.",
+            "criteria": [
+              "F · Rubric requirements",
+              "D · Key concept"
+            ]
+          }
+        ],
+        "template": {
+          "schemaVersion": 1,
+          "blocks": [
+            {
+              "type": "heading",
+              "id": "heading-1",
+              "level": 1,
+              "text": "Commentary 1 · Microeconomics"
+            },
+            {
+              "type": "paragraph",
+              "text": "In this commentary, define the market and explain how a change in incentives, market outcomes or welfare affects identifiable groups."
+            },
+            {
+              "type": "heading",
+              "id": "heading-2",
+              "level": 2,
+              "text": "Article record"
+            },
+            {
+              "type": "paragraph",
+              "text": "Original headline [ ]     Publisher and URL [ ]     Publication date [ ]     Access date, for web sources [ ]"
+            },
+            {
+              "type": "paragraph",
+              "text": "Commentary writing date [ ]     Syllabus unit Microeconomics     Key concept [ ]     Word count [ ]"
+            },
+            {
+              "type": "heading",
+              "id": "heading-3",
+              "level": 2,
+              "text": "Opening paragraph"
+            },
+            {
+              "type": "paragraph",
+              "text": "[Publisher] reports that [specific event or policy, place and date]. This affects [named market, economy or stakeholders]. One detail that matters for the analysis is [fact or figure from the article]. Through the lens of [key concept], the main issue is [precise economic question or tension]."
+            },
+            {
+              "type": "heading",
+              "id": "heading-4",
+              "level": 2,
+              "text": "Diagram and explanation"
+            },
+            {
+              "type": "paragraph",
+              "text": "In Figure 1, [axes, curves and starting position] represent [article-specific situation]. [Event or intervention] changes [incentive or constraint], causing [curve shift or movement] from [label] to [label]. This implies [effect on observed or predicted outcome], given [relevant assumptions]."
+            },
+            {
+              "type": "figure",
+              "caption": "Figure 1. [Insert the relevant diagram with labelled axes, equilibria and changes; renumber if useful.]",
+              "placeholder": "[Insert your own figure here]"
+            },
+            {
+              "type": "heading",
+              "id": "heading-5",
+              "level": 2,
+              "text": "Economic analysis"
+            },
+            {
+              "type": "paragraph",
+              "text": "The article’s report of [evidence] matters because [economic mechanism]. When [first change], [next behaviour] follows, leading to [outcome]. This helps explain [specific consequence for an actor or indicator]. The relationship to [key concept] is [what the concept explains about the result]."
+            },
+            {
+              "type": "heading",
+              "id": "heading-6",
+              "level": 2,
+              "text": "Evaluation and judgement"
+            },
+            {
+              "type": "paragraph",
+              "text": "For [stakeholder], the likely benefit or cost is [reasoned consequence]. However, under [specific condition, time horizon or alternative], the outcome could differ because [economic reasoning]. On balance, [conditional conclusion about the event or policy], mainly because [strongest evidence and reasoning]."
+            },
+            {
+              "type": "heading",
+              "id": "heading-7",
+              "level": 2,
+              "text": "Article attachment"
+            },
+            {
+              "type": "paragraph",
+              "text": "[Attach the original article. Highlight the relevant section if the source is lengthy. Add a translation if required.]"
+            },
+            {
+              "type": "heading",
+              "id": "heading-8",
+              "level": 1,
+              "text": "Commentary 2 · Macroeconomics"
+            },
+            {
+              "type": "paragraph",
+              "text": "In this commentary, name the economy and show the transmission from the event or policy to a relevant aggregate outcome."
+            },
+            {
+              "type": "heading",
+              "id": "heading-9",
+              "level": 2,
+              "text": "Article record"
+            },
+            {
+              "type": "paragraph",
+              "text": "Original headline [ ]     Publisher and URL [ ]     Publication date [ ]     Access date, for web sources [ ]"
+            },
+            {
+              "type": "paragraph",
+              "text": "Commentary writing date [ ]     Syllabus unit Macroeconomics     Key concept [ ]     Word count [ ]"
+            },
+            {
+              "type": "heading",
+              "id": "heading-10",
+              "level": 2,
+              "text": "Opening paragraph"
+            },
+            {
+              "type": "paragraph",
+              "text": "[Publisher] reports that [specific event or policy, place and date]. This affects [named market, economy or stakeholders]. One detail that matters for the analysis is [fact or figure from the article]. Through the lens of [key concept], the main issue is [precise economic question or tension]."
+            },
+            {
+              "type": "heading",
+              "id": "heading-11",
+              "level": 2,
+              "text": "Diagram and explanation"
+            },
+            {
+              "type": "paragraph",
+              "text": "In Figure 1, [axes, curves and starting position] represent [article-specific situation]. [Event or intervention] changes [incentive or constraint], causing [curve shift or movement] from [label] to [label]. This implies [effect on observed or predicted outcome], given [relevant assumptions]."
+            },
+            {
+              "type": "figure",
+              "caption": "Figure 1. [Insert the relevant diagram with labelled axes, equilibria and changes; renumber if useful.]",
+              "placeholder": "[Insert your own figure here]"
+            },
+            {
+              "type": "heading",
+              "id": "heading-12",
+              "level": 2,
+              "text": "Economic analysis"
+            },
+            {
+              "type": "paragraph",
+              "text": "The article’s report of [evidence] matters because [economic mechanism]. When [first change], [next behaviour] follows, leading to [outcome]. This helps explain [specific consequence for an actor or indicator]. The relationship to [key concept] is [what the concept explains about the result]."
+            },
+            {
+              "type": "heading",
+              "id": "heading-13",
+              "level": 2,
+              "text": "Evaluation and judgement"
+            },
+            {
+              "type": "paragraph",
+              "text": "For [stakeholder], the likely benefit or cost is [reasoned consequence]. However, under [specific condition, time horizon or alternative], the outcome could differ because [economic reasoning]. On balance, [conditional conclusion about the event or policy], mainly because [strongest evidence and reasoning]."
+            },
+            {
+              "type": "heading",
+              "id": "heading-14",
+              "level": 2,
+              "text": "Article attachment"
+            },
+            {
+              "type": "paragraph",
+              "text": "[Attach the original article. Highlight the relevant section if the source is lengthy. Add a translation if required.]"
+            },
+            {
+              "type": "heading",
+              "id": "heading-15",
+              "level": 1,
+              "text": "Commentary 3 · The global economy"
+            },
+            {
+              "type": "paragraph",
+              "text": "In this commentary, name the economies or currencies and explain the trade, exchange-rate or development channel and its cross-border effects."
+            },
+            {
+              "type": "heading",
+              "id": "heading-16",
+              "level": 2,
+              "text": "Article record"
+            },
+            {
+              "type": "paragraph",
+              "text": "Original headline [ ]     Publisher and URL [ ]     Publication date [ ]     Access date, for web sources [ ]"
+            },
+            {
+              "type": "paragraph",
+              "text": "Commentary writing date [ ]     Syllabus unit The global economy     Key concept [ ]     Word count [ ]"
+            },
+            {
+              "type": "heading",
+              "id": "heading-17",
+              "level": 2,
+              "text": "Opening paragraph"
+            },
+            {
+              "type": "paragraph",
+              "text": "[Publisher] reports that [specific event or policy, place and date]. This affects [named market, economy or stakeholders]. One detail that matters for the analysis is [fact or figure from the article]. Through the lens of [key concept], the main issue is [precise economic question or tension]."
+            },
+            {
+              "type": "heading",
+              "id": "heading-18",
+              "level": 2,
+              "text": "Diagram and explanation"
+            },
+            {
+              "type": "paragraph",
+              "text": "In Figure 1, [axes, curves and starting position] represent [article-specific situation]. [Event or intervention] changes [incentive or constraint], causing [curve shift or movement] from [label] to [label]. This implies [effect on observed or predicted outcome], given [relevant assumptions]."
+            },
+            {
+              "type": "figure",
+              "caption": "Figure 1. [Insert the relevant diagram with labelled axes, equilibria and changes; renumber if useful.]",
+              "placeholder": "[Insert your own figure here]"
+            },
+            {
+              "type": "heading",
+              "id": "heading-19",
+              "level": 2,
+              "text": "Economic analysis"
+            },
+            {
+              "type": "paragraph",
+              "text": "The article’s report of [evidence] matters because [economic mechanism]. When [first change], [next behaviour] follows, leading to [outcome]. This helps explain [specific consequence for an actor or indicator]. The relationship to [key concept] is [what the concept explains about the result]."
+            },
+            {
+              "type": "heading",
+              "id": "heading-20",
+              "level": 2,
+              "text": "Evaluation and judgement"
+            },
+            {
+              "type": "paragraph",
+              "text": "For [stakeholder], the likely benefit or cost is [reasoned consequence]. However, under [specific condition, time horizon or alternative], the outcome could differ because [economic reasoning]. On balance, [conditional conclusion about the event or policy], mainly because [strongest evidence and reasoning]."
+            },
+            {
+              "type": "heading",
+              "id": "heading-21",
+              "level": 2,
+              "text": "Article attachment"
+            },
+            {
+              "type": "paragraph",
+              "text": "[Attach the original article. Highlight the relevant section if the source is lengthy. Add a translation if required.]"
+            },
+            {
+              "type": "heading",
+              "id": "heading-22",
+              "level": 1,
+              "text": "Portfolio submission record"
+            },
+            {
+              "type": "table",
+              "caption": "Portfolio overview",
+              "columns": [
+                "Unit",
+                "Publisher",
+                "Publication date",
+                "Writing date",
+                "Key concept",
+                "Words"
+              ],
+              "rows": [
+                [
+                  "Microeconomics",
+                  "[ ]",
+                  "[ ]",
+                  "[ ]",
+                  "[ ]",
+                  "[ ]"
+                ],
+                [
+                  "Macroeconomics",
+                  "[ ]",
+                  "[ ]",
+                  "[ ]",
+                  "[ ]",
+                  "[ ]"
+                ],
+                [
+                  "The global economy",
+                  "[ ]",
+                  "[ ]",
+                  "[ ]",
+                  "[ ]",
+                  "[ ]"
+                ]
+              ]
+            },
+            {
+              "type": "paragraph",
+              "text": "[For each commentary, attach or insert the original article in the required submission format. Check that the dates, outlets, units and concepts in the portfolio record match the individual commentary.]"
+            }
+          ],
+          "sources": [
+            {
+              "title": "IB Economics guide, first assessment 2022, internal assessment",
+              "url": "https://www.ibo.org/globalassets/new-structure/university-admission/pdfs/subject-guides/economics-guide.pdf#page=75"
+            },
+            {
+              "title": "Mr. Jump's commentary planning sheet, Lamar Writing Lab",
+              "url": "https://sites.google.com/houstonisd.org/lamarwritinglab/resources/ib-economics-commentary-ia"
+            },
+            {
+              "title": "Markham College Economics IA outline, planner and cover sheet",
+              "url": "https://sites.google.com/markham.edu.pe/ib-economics/course-overview/internal-assessments-ias"
+            }
+          ]
+        }
+      },
+      "citation": {
+        "title": "EduNinja Economics IA Writing Template",
+        "publisher": "EduNinja",
+        "canonicalUrl": "https://eduninja.net/ib/economics/ia-planner",
+        "packageVersion": "1.1.0",
+        "reviewedOn": "2026-12-04"
+      }
+    }
+  ],
+  "releaseVersion": "1.1.0",
+  "reviewedOn": "2026-12-04"
+}

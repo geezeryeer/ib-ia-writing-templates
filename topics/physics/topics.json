@@ -1,0 +1,414 @@
+{
+  "schemaVersion": 1,
+  "version": "1.0.0",
+  "reviewedOn": "2026-12-04",
+  "publisher": "EduNinja",
+  "license": {
+    "id": "CC-BY-NC-4.0",
+    "url": "https://creativecommons.org/licenses/by-nc/4.0/"
+  },
+  "onlinePlanner": "https://eduninja.net/ib/ia-planner",
+  "boards": [
+    {
+      "subject": "Physics",
+      "edition": "first-2025",
+      "scope": "SL and HL scientific investigation. The starting questions balance simple measurements, model testing and public data.",
+      "caveats": [
+        "Use a pilot to check that the predicted change exceeds measurement uncertainty. Record independent trials or state clearly how observations are sampled.",
+        "For video, fix the camera, put the scale in the plane of motion and verify frame timing. Use safe loads, low-voltage school equipment and archived solar images.",
+        "For database work, justify the inclusion rules, account for correlated observations and avoid testing an equation against a quantity derived from that equation."
+      ],
+      "sources": [
+        {
+          "id": "physics-guide",
+          "kind": "official",
+          "title": "IB Physics examiner instructions and subject guide",
+          "url": "https://ibpublishing.ibo.org/exinst/apps/exinst/index.html?chapter=6&doc=EX_instructions_2026_e&part=11",
+          "note": "Links the applicable guide and establishes the scientific investigation model."
+        },
+        {
+          "id": "physics-pendulum",
+          "kind": "community",
+          "title": "Reddit discussion of measuring the pendulum amplitude effect",
+          "url": "https://www.reddit.com/r/PhysicsStudents/comments/1pu9frf/advice_for_ib_physics_ia_on_pendulum_period/",
+          "note": "Shows a student trying to distinguish the finite-angle effect from timing noise."
+        },
+        {
+          "id": "physics-ibo",
+          "kind": "community",
+          "title": "Reddit Physics IA brainstorming discussion",
+          "url": "https://www.reddit.com/r/IBO/comments/1dm20nf/physics_ia_is_killing_me/",
+          "note": "Shows practical concerns during initial selection."
+        },
+        {
+          "id": "physics-lgb",
+          "kind": "example",
+          "title": "International School of Geneva Physics IA student collection",
+          "url": "https://lgbphysics.ecolint.ch/home/online-resources/ib-20232024/internal-assessment",
+          "note": "School-hosted examples include impact restitution, LDRs and water pressure. These are examples of approaches."
+        },
+        {
+          "id": "physics-bend",
+          "kind": "example",
+          "title": "Bend High teacher resource with Physics IA examples",
+          "url": "https://sites.google.com/a/gapps.bend.k12.or.us/ib-physics-sl/home/guidance-for-ia",
+          "note": "School material illustrates how to narrow oscillation and rebound questions. Use the current IB guide for assessment rules."
+        },
+        {
+          "id": "tracker",
+          "kind": "data",
+          "title": "AAPT Open Source Physics Tracker",
+          "url": "https://psrc.aapt.org/psrc/items/detail.cfm?ID=1970",
+          "note": "Authoritative project listing for calibrated video position and time measurements."
+        },
+        {
+          "id": "sdo",
+          "kind": "data",
+          "title": "NASA Solar Dynamics Observatory data access",
+          "url": "https://sdo.gsfc.nasa.gov/data/dataaccess.php",
+          "note": "Links HMI continuum images for repeatable sunspot tracking."
+        },
+        {
+          "id": "tess",
+          "kind": "data",
+          "title": "NASA TESS science support and archive instructions",
+          "url": "https://heasarc.gsfc.nasa.gov/docs/tess/TSC2-Intro.html",
+          "note": "Identifies the public MAST light curves and how to retrieve them."
+        }
+      ],
+      "topics": [
+        {
+          "id": "pendulum-limit",
+          "title": "When small-angle pendulum timing breaks down",
+          "kind": "common",
+          "pick": true,
+          "question": "How does starting angle change the period of one pendulum relative to the small-angle prediction?",
+          "access": "String pendulum, phone and angle scale",
+          "data": "Time-stamped swings at successive starting angles plus a low-angle baseline.",
+          "analysis": "Compare period ratios with the leading finite-angle correction and examine residuals.",
+          "check": "Pilot angles far enough apart to resolve a change and time only the first few cycles so amplitude decay does not dominate.",
+          "sourceIds": [
+            "physics-pendulum",
+            "physics-bend",
+            "tracker"
+          ],
+          "variants": [
+            "With a fixed small release angle, fit period squared against effective length to estimate g."
+          ]
+        },
+        {
+          "id": "impact-rebound",
+          "title": "Ball rebound and impact speed",
+          "kind": "common",
+          "pick": true,
+          "question": "How does drop height affect the coefficient of restitution of one ball on the same hard surface?",
+          "access": "Phone slow motion, ruler and one ball",
+          "data": "Drop and first-rebound heights over several independent releases at each height.",
+          "analysis": "Estimate restitution from height ratios and test whether it stays constant within uncertainty.",
+          "check": "Keep bounce trajectory in the ruler's plane and choose heights where the first apex can be resolved.",
+          "sourceIds": [
+            "physics-lgb",
+            "tracker"
+          ],
+          "variants": [
+            "At fixed drop height, vary gauge pressure in the same coach-approved sports ball within its stated range."
+          ]
+        },
+        {
+          "id": "rolling-inertia",
+          "title": "Rolling bodies and rotational inertia",
+          "kind": "common",
+          "pick": false,
+          "question": "How does the mass position in a rigid rolling object affect its acceleration down a fixed incline?",
+          "access": "Balanced rolling spool or disk, identical secured masses and video",
+          "data": "Axle position over time at several symmetric mass radii.",
+          "analysis": "Compare measured acceleration with the rolling prediction using the calculated moment of inertia.",
+          "check": "Mark the outer rim and verify rolling without slipping at every setting.",
+          "sourceIds": [
+            "tracker"
+          ]
+        },
+        {
+          "id": "static-friction",
+          "title": "Onset of sliding on an incline",
+          "kind": "common",
+          "pick": false,
+          "question": "How does apparent contact area affect the threshold static friction of the same material pair?",
+          "access": "Ramped board, matching interchangeable pads and angle gauge",
+          "data": "Slip angles from separate resets on controlled contact surfaces.",
+          "analysis": "Compare tan of the threshold angles and their spread against the simple area-independent model.",
+          "check": "Use pads from the same material lot and randomise locations to avoid a worn patch masquerading as an area effect.",
+          "sourceIds": []
+        },
+        {
+          "id": "drag-coffee-filters",
+          "title": "Air drag on falling coffee filters",
+          "kind": "common",
+          "pick": false,
+          "question": "How does mass affect terminal speed for nested coffee filters of unchanged projected area?",
+          "access": "Coffee filters, balance and phone video",
+          "data": "Position–time data for separate drops of nested stacks.",
+          "analysis": "Compare observed mass–speed scaling with linear and quadratic drag predictions.",
+          "check": "Use only trajectories with an observable constant-speed interval and minimise drafts.",
+          "sourceIds": [
+            "tracker"
+          ]
+        },
+        {
+          "id": "spring-paddle",
+          "title": "Oscillator damping from paddle size",
+          "kind": "less-common",
+          "pick": false,
+          "question": "How does the area of a light cardboard paddle affect amplitude decay in a vertical spring oscillator?",
+          "access": "Spring, safe masses, lightweight paddles and video",
+          "data": "Peak displacements from comparable releases at each paddle area.",
+          "analysis": "Compare the quality of exponential and alternative decay fits over the same amplitude range.",
+          "check": "Keep total moving mass fixed and prevent wall proximity from changing airflow.",
+          "sourceIds": [
+            "physics-bend",
+            "tracker"
+          ]
+        },
+        {
+          "id": "beam-deflection",
+          "title": "Deflection of a ruler as a cantilever",
+          "kind": "less-common",
+          "pick": true,
+          "question": "How does unsupported span affect tip deflection under a fixed small load?",
+          "access": "Rigid clamp, ruler, small mass and side-view scale",
+          "data": "Tip deflections at repeated span settings with and without the load.",
+          "analysis": "Fit deflection against cubed length and check the model through residuals.",
+          "check": "Check that the beam returns to its unloaded position and ensure the clamp does not rotate.",
+          "sourceIds": [
+            "tracker"
+          ]
+        },
+        {
+          "id": "granular-slope",
+          "title": "Repose angle in mixed grains",
+          "kind": "less-common",
+          "pick": false,
+          "question": "How does the blend fraction of two calibrated grain sizes affect the final repose angle of a poured pile?",
+          "access": "Clean dry grains, funnel, protractor or camera",
+          "data": "Left and right slope estimates from independently made piles.",
+          "analysis": "Compare concentration trends with endpoint grain-size controls and display within-setting spread.",
+          "check": "Keep pour geometry fixed and reject visibly segregated pours unless segregation is part of the question.",
+          "sourceIds": []
+        },
+        {
+          "id": "siphon-pipe",
+          "title": "Flow losses in a gravity-fed tube",
+          "kind": "less-common",
+          "pick": false,
+          "question": "How does tube length change the steady discharge at constant head for one diameter?",
+          "access": "Flexible tubing, water, bucket and scale",
+          "data": "Collected mass per unit time at each length with reservoir and outlet levels recorded.",
+          "analysis": "Examine whether the flow is compatible with an inverse-length relation and discuss entrance losses.",
+          "check": "Use a steady supply and reject measurements with trapped bubbles or changing water head.",
+          "sourceIds": []
+        },
+        {
+          "id": "hydrostatic-pressure",
+          "title": "Pressure gradient in two safe liquids",
+          "kind": "common",
+          "pick": false,
+          "question": "How does liquid density affect the hydrostatic pressure gradient with depth?",
+          "access": "Calibrated low-pressure probe, water and salt solutions",
+          "data": "Pressure at multiple depths and separate density estimates for each solution.",
+          "analysis": "Fit pressure–depth gradients and compare with rho times g.",
+          "check": "Zero the pressure sensor and ensure the smallest depth step exceeds its resolution.",
+          "sourceIds": [
+            "physics-lgb"
+          ]
+        },
+        {
+          "id": "string-harmonics",
+          "title": "String tension and standing-wave frequency",
+          "kind": "common",
+          "pick": false,
+          "question": "How does tension affect the frequency of the same vibration mode on one string?",
+          "access": "Thin cord, fixed span, safe hanging masses and microphone",
+          "data": "Fundamental peak from several plucks at each measured tension.",
+          "analysis": "Fit frequency squared against tension and compare the slope with the line density estimate.",
+          "check": "Check actual span and stay below the cord's elastic or safe working limit.",
+          "sourceIds": []
+        },
+        {
+          "id": "bottle-resonance",
+          "title": "A bottle as a Helmholtz resonator",
+          "kind": "less-common",
+          "pick": true,
+          "question": "How does internal air volume affect the resonant frequency of one bottle with fixed neck geometry?",
+          "access": "Bottle, water measure and phone spectrum app",
+          "data": "Resonance peaks at different air volumes with replicate measurements.",
+          "analysis": "Compare frequency with inverse square root of volume and discuss neck end correction.",
+          "check": "Keep the water surface well below the neck and confirm the same resonance peak across fills.",
+          "sourceIds": []
+        },
+        {
+          "id": "acoustic-attenuation",
+          "title": "Room-independent sound attenuation",
+          "kind": "less-common",
+          "pick": false,
+          "question": "How does the thickness of one porous lining change relative received sound level at one frequency?",
+          "access": "Small low-volume speaker, cardboard test duct and microphone",
+          "data": "Repeated decibel changes relative to an empty duct at each lining thickness.",
+          "analysis": "Compare insertion loss across thickness and consider whether the trend saturates.",
+          "check": "Hold microphone geometry and gain fixed and check that sound leaking around the sample is small.",
+          "sourceIds": []
+        },
+        {
+          "id": "snell-slope",
+          "title": "Refraction and the fit to Snell's law",
+          "kind": "common",
+          "pick": false,
+          "question": "How consistently does the same acrylic block follow Snell's law across incident angles?",
+          "access": "Ray box with a school-approved low-intensity beam and acrylic block",
+          "data": "Paired incidence/refraction angles measured from the normal.",
+          "analysis": "Regress sine of incidence on sine of refraction and inspect residuals near angular extremes.",
+          "check": "Use a real refraction measurement and add alignment readings rather than reproducing textbook points with simulation.",
+          "sourceIds": []
+        },
+        {
+          "id": "malus",
+          "title": "Polarisation with imperfect filters",
+          "kind": "common",
+          "pick": true,
+          "question": "How does relative polariser angle affect transmission from a fixed LED source?",
+          "access": "Two sheet polarisers, LED and lux meter",
+          "data": "Transmission and dark background at each angle.",
+          "analysis": "Compare Malus's law with an offset model and quantify extinction at crossed axes.",
+          "check": "Avoid auto-exposure and sensor clipping, and identify the parallel alignment independently.",
+          "sourceIds": []
+        },
+        {
+          "id": "light-distance",
+          "title": "Where inverse-square illumination applies",
+          "kind": "common",
+          "pick": false,
+          "question": "At what distances does a finite LED source approximate an inverse-square illuminance model?",
+          "access": "Compact LED, tape measure and lux meter",
+          "data": "Ambient-corrected illuminance over near and far ranges.",
+          "analysis": "Compare log–log slopes and assess departure at distances comparable to the source size.",
+          "check": "Use fixed orientation and darken reflective surroundings before interpreting the fitted exponent.",
+          "sourceIds": [
+            "physics-lgb"
+          ],
+          "variants": [
+            "Calibrate LDR resistance against measured illuminance as a separate sensor-response question."
+          ]
+        },
+        {
+          "id": "solar-angle",
+          "title": "Tilt and output of a small solar cell",
+          "kind": "common",
+          "pick": false,
+          "question": "How does incidence angle affect the short-circuit current of one small photovoltaic cell under fixed illumination?",
+          "access": "Low-power solar cell, fixed LED lamp and meter",
+          "data": "Current at successive angles and repeated normal-incidence reference readings.",
+          "analysis": "Compare normalised response with a cosine law and discuss departures near grazing incidence.",
+          "check": "Keep the cell centre fixed and monitor lamp drift and cell temperature.",
+          "sourceIds": []
+        },
+        {
+          "id": "rc-discharge",
+          "title": "Resistance and capacitor discharge time",
+          "kind": "common",
+          "pick": false,
+          "question": "How does external resistance affect a capacitor's measured discharge time constant?",
+          "access": "Low-voltage school supply, approved resistors, capacitor and logger",
+          "data": "Voltage–time curves at several measured resistances.",
+          "analysis": "Fit exponential decay and compare time constants with measured resistance times capacitance.",
+          "check": "Know the logger's input resistance and sampling rate, and use components within their rated limits.",
+          "sourceIds": []
+        },
+        {
+          "id": "eddy-tube",
+          "title": "Eddy-current braking in a conductive tube",
+          "kind": "less-common",
+          "pick": false,
+          "question": "How does axial slotting affect the transit time of a school-approved encased magnet through matched conducting tubes?",
+          "access": "Teacher-prepared matched tubes, encased magnet and phone or gates",
+          "data": "Transit times, tube dimensions and a nonconducting control.",
+          "analysis": "Compare braking between intact and interrupted current paths and relate differences to induction.",
+          "check": "Use teacher-supplied slotted tubes and verify that the magnet never touches the sidewall.",
+          "sourceIds": []
+        },
+        {
+          "id": "coil-field",
+          "title": "Departure from the long-solenoid field model",
+          "kind": "less-common",
+          "pick": false,
+          "question": "How does position along the axis affect the field of a short air-core coil at fixed measured current?",
+          "access": "School-approved low-voltage coil, ruler and field probe",
+          "data": "Field versus distance from the coil centre, including current-off readings.",
+          "analysis": "Compare the measured profile with a finite-solenoid prediction after background subtraction.",
+          "check": "Maintain probe alignment and verify constant monitored current without warming the coil.",
+          "sourceIds": []
+        },
+        {
+          "id": "single-layer-insulation",
+          "title": "Cooling and thickness of one insulation",
+          "kind": "common",
+          "pick": false,
+          "question": "How does thickness of one insulating material affect the cooling constant of the same covered vessel?",
+          "access": "Safe warm water, equal vessels, insulation and temperature probe",
+          "data": "Water and ambient temperature time series at each thickness.",
+          "analysis": "Fit cooling constants over equivalent temperature ranges and test for diminishing returns.",
+          "check": "Insulate the top consistently and keep water volume and geometry fixed.",
+          "sourceIds": []
+        },
+        {
+          "id": "bridge-length",
+          "title": "Surface-wave speed versus water depth",
+          "kind": "less-common",
+          "pick": false,
+          "question": "How does shallow water depth affect pulse propagation speed in one straight tray?",
+          "access": "Straight shallow tray, ruler and overhead phone video",
+          "data": "Wavefront position over time at different measured water depths.",
+          "analysis": "Compare measured speed squared with depth within the shallow-water regime.",
+          "check": "Measure before reflections return and pilot depths where uneven tray bottom does not dominate.",
+          "sourceIds": [
+            "tracker"
+          ]
+        },
+        {
+          "id": "solar-rotation",
+          "title": "Tracing solar rotation in archive images",
+          "kind": "less-common",
+          "pick": true,
+          "question": "What apparent solar rotation rate follows from tracking one persistent sunspot group near the centre of the disk?",
+          "access": "NASA SDO HMI images and spreadsheet",
+          "data": "Time stamps, sunspot position and apparent disk size for consecutive observations.",
+          "analysis": "Fit projected longitude after correcting disk geometry and compare rates from independent tracks if available.",
+          "check": "Use a spot with a stable identity and known image orientation, avoid limb positions, and label the rate as synodic.",
+          "sourceIds": [
+            "sdo"
+          ]
+        },
+        {
+          "id": "tess-transits",
+          "title": "Measuring recurrence from a TESS light curve",
+          "kind": "less-common",
+          "pick": false,
+          "question": "How consistent is the orbital period inferred from separate transit times of one short-period planet across two TESS sectors?",
+          "access": "NASA MAST TESS light curves and spreadsheet or light-curve viewer",
+          "data": "Quality-filtered flux against time and individually fitted mid-transit times.",
+          "analysis": "Fit a linear ephemeris and compare sector-specific period estimates and timing residuals.",
+          "check": "Preview the target and require adequate cadence and multiple clean events per sector before committing.",
+          "sourceIds": [
+            "tess"
+          ]
+        }
+      ],
+      "id": "physics",
+      "assessment": "Physics (2025)",
+      "relatedPlannerPages": [
+        {
+          "label": "Physics",
+          "url": "https://eduninja.net/ib/physics/ia-planner"
+        }
+      ]
+    }
+  ]
+}

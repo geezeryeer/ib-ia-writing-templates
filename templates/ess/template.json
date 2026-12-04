@@ -1,0 +1,346 @@
+{
+  "schemaVersion": 1,
+  "title": "EduNinja IA Writing Templates",
+  "publisher": "EduNinja",
+  "website": "https://eduninja.net/",
+  "onlinePlanner": "https://eduninja.net/ib/ia-planner",
+  "license": {
+    "id": "CC-BY-NC-4.0",
+    "url": "https://creativecommons.org/licenses/by-nc/4.0/",
+    "notice": "© 2026 EduNinja. CC BY-NC 4.0. Commercial use requires separate permission."
+  },
+  "templates": [
+    {
+      "subject": "ESS",
+      "edition": "first-2026",
+      "revision": 3,
+      "guide": {
+        "task": "Individual environmental investigation",
+        "frame": "How does [environmental factor or comparison] relate to [defined indicator] in [place or population] over [time or study scope]?",
+        "session": "First assessment 2026 · SL and HL",
+        "totalMarks": 30,
+        "scoringNote": "Design an individual investigation that gathers and analyses data to answer a focused environmental research question. Primary or secondary data and qualitative or quantitative approaches are allowed. Write an individual report of up to 3,000 words. Begin with the title, candidate code, group members' codes if applicable and word count. The assessment uses the same six criteria at SL and HL, for 30 raw marks. The IA contributes 25% at SL and 20% at HL. The strategy discussion concerns an existing or developing response connected to the question. The outline below organizes planning around the criteria.",
+        "source": "https://www.ibo.org/globalassets/new-structure/university-admission/pdfs/subject-guides/environmental-systems-societies-guide.pdf#page=122",
+        "topics": [
+          {
+            "title": "Tree cover and surface temperature",
+            "question": "How does street-tree canopy cover relate to midday pavement temperature along a defined route?",
+            "evidence": "Canopy estimates, matched surface-temperature measurements and records of surface material and weather.",
+            "firstCheck": "Find matched safe sites and identify a real greening strategy with competing priorities such as shade and street space."
+          },
+          {
+            "title": "Transport and particulate pollution",
+            "question": "How do weekday and weekend PM₂.₅ patterns differ at a roadside monitor during one season?",
+            "evidence": "Public monitoring data with matched hours and weather. Consider a traffic-management strategy and who benefits or bears costs.",
+            "firstCheck": "Check data completeness and whether the site also has major non-traffic pollution sources."
+          }
+        ],
+        "criteria": [
+          {
+            "name": "A · Research question and inquiry",
+            "marks": 4,
+            "evidence": "1–2: background has gaps or errors, and the stated question is broad or weakly connected to the issue.\n3–4: use sufficient background research to explain a local or global environmental issue and show why the focused question addresses it. Cite traceable sources and define the scope tightly enough to investigate."
+          },
+          {
+            "name": "B · Strategy",
+            "marks": 4,
+            "evidence": "1–2: identify an existing or developing strategy linked to the question and describe a tension arising from differing perspectives.\n3–4: describe how the strategy addresses the issue and explain why conflicting priorities create a tension that can affect environmental or societal outcomes. Make the link to the research question explicit, even when the strategy concerns a related issue."
+          },
+          {
+            "name": "C · Method",
+            "marks": 4,
+            "evidence": "1–2: the method is not repeatable or the evidence it can yield is insufficient.\n3–4: describe a repeatable approach capable of yielding enough relevant data. Specify set-up, student contribution and sampling, surveying or dataset selection and data collection. A descriptive literature review alone does not constitute a repeatable data collection method."
+          },
+          {
+            "name": "D · Treatment of data",
+            "marks": 6,
+            "evidence": "1–2: raw and processed data are hard to follow, processing has major errors or the results fail to address the question.\n3–4: communication is clear, but methods address only part of the question or there are minor errors.\n5–6: raw and processed evidence is clear and detailed, and accurate, suitable processing answers the whole question. Use readable units, labels and precision where relevant."
+          },
+          {
+            "name": "E · Analysis and conclusion",
+            "marks": 6,
+            "evidence": "1–2: identify relevant patterns, with a conclusion that misses the question or lacks support.\n3–4: describe the patterns and some indicators of bias, reliability, validity and uncertainty, supporting the conclusion in part.\n5–6: explain all relevant patterns, assess these evidence-quality measures and use the analysis to justify an answer to the question."
+          },
+          {
+            "name": "F · Evaluation",
+            "marks": 6,
+            "evidence": "1–2: state generic methodological problems, resulting improvements and unresolved questions.\n3–4: describe the problems and matching improvements, and outline remaining questions.\n5–6: evaluate the impact of specific weaknesses and limitations on the conclusion, weigh targeted improvements and explain unresolved questions in terms of their consequences for the conclusion."
+          }
+        ],
+        "sections": [
+          {
+            "id": "inquiry",
+            "title": "Environmental issue and focused question",
+            "prompt": "Use background research to explain the environmental issue and define a bounded, measurable research question that addresses it.",
+            "criteria": [
+              "A · Research question and inquiry"
+            ]
+          },
+          {
+            "id": "strategy",
+            "title": "Strategy and tension between perspectives",
+            "prompt": "Find an existing or developing response to a credibly linked issue. Explain whose goals conflict, why and what that may mean for the outcome.",
+            "criteria": [
+              "B · Strategy"
+            ]
+          },
+          {
+            "id": "method",
+            "title": "Repeatable method",
+            "prompt": "Identify the data source or collection method, sampling rules, ethical or safety constraints and requirements for an adequate sample.",
+            "criteria": [
+              "C · Method"
+            ]
+          },
+          {
+            "id": "data",
+            "title": "Raw evidence and processing",
+            "prompt": "Plan how to record, label, process and present the data so the output addresses the whole question.",
+            "criteria": [
+              "D · Treatment of data"
+            ]
+          },
+          {
+            "id": "analysis",
+            "title": "Analysis and conclusion",
+            "prompt": "Plan how to explain the patterns, assess bias, reliability, validity and uncertainty, and justify a direct answer from the findings.",
+            "criteria": [
+              "E · Analysis and conclusion"
+            ]
+          },
+          {
+            "id": "evaluation",
+            "title": "Evaluation and unresolved questions",
+            "prompt": "Identify how you would evaluate study-specific problems, feasible improvements and questions that could change the conclusion.",
+            "criteria": [
+              "F · Evaluation"
+            ]
+          }
+        ],
+        "template": {
+          "schemaVersion": 1,
+          "blocks": [
+            {
+              "type": "heading",
+              "id": "heading-1",
+              "level": 1,
+              "text": "[Investigation title]"
+            },
+            {
+              "type": "paragraph",
+              "text": "Candidate personal code [ ]     Group members’ personal codes, where applicable [ ]     Word count [ ]"
+            },
+            {
+              "type": "heading",
+              "id": "heading-2",
+              "level": 1,
+              "text": "1. Introduction"
+            },
+            {
+              "type": "heading",
+              "id": "heading-3",
+              "level": 2,
+              "text": "Environmental issue and research question"
+            },
+            {
+              "type": "paragraph",
+              "text": "[Environmental issue] affects [location, system or population] through [environmental process, cite evidence]. At [place or scale], recent evidence shows [relevant measurement or change]. This investigation focuses on [bounded part of the issue] because [link to the wider issue]."
+            },
+            {
+              "type": "paragraph",
+              "text": "Research question: How does [factor or comparison] relate to [measurable environmental response and unit] across [locations, period or conditions]?"
+            },
+            {
+              "type": "heading",
+              "id": "heading-4",
+              "level": 1,
+              "text": "2. Strategy and perspectives"
+            },
+            {
+              "type": "paragraph",
+              "text": "[Existing or developing strategy] addresses [issue] by [mechanism]. It is relevant to the question because [explicit link]. [Stakeholder 1] prioritises [goal] due to [evidence or interest], whereas [stakeholder 2] prioritises [different goal]. This tension can influence [implementation or outcome] because [specific consequence]."
+            },
+            {
+              "type": "table",
+              "caption": "Table 1. Perspectives on [strategy]",
+              "columns": [
+                "Group or perspective",
+                "Priority and supporting source",
+                "Conflict",
+                "Consequence for the strategy"
+              ],
+              "rows": [
+                [
+                  "[ ]",
+                  "[ ]",
+                  "[ ]",
+                  "[ ]"
+                ],
+                [
+                  "[ ]",
+                  "[ ]",
+                  "[ ]",
+                  "[ ]"
+                ]
+              ]
+            },
+            {
+              "type": "heading",
+              "id": "heading-5",
+              "level": 1,
+              "text": "3. Method"
+            },
+            {
+              "type": "paragraph",
+              "text": "To answer the question I collected or selected [type of data] from [sites, respondents or source] over [period]. I used [sampling or selection procedure] because [reason]. [Describe steps, materials, how the response was measured, comparability between groups, and relevant ethical or environmental precautions.] [For secondary data, include versions, filters and comparability rules.]"
+            },
+            {
+              "type": "heading",
+              "id": "heading-6",
+              "level": 1,
+              "text": "4. Results and treatment of data"
+            },
+            {
+              "type": "paragraph",
+              "text": "Table 2 shows [raw records and relevant qualitative observations]. I processed [record or variable] using [formula, coding or aggregation and reason]. [One example or reproducible processing step]. [Explain units, uncertainty and changes to the data.]"
+            },
+            {
+              "type": "table",
+              "caption": "Table 2. Raw observations",
+              "columns": [
+                "Site or source",
+                "Date or condition",
+                "Reading and unit",
+                "Uncertainty or note"
+              ],
+              "rows": [
+                [
+                  "[ ]",
+                  "[ ]",
+                  "[ ]",
+                  "[ ]"
+                ],
+                [
+                  "[ ]",
+                  "[ ]",
+                  "[ ]",
+                  "[ ]"
+                ]
+              ]
+            },
+            {
+              "type": "table",
+              "caption": "Table 3. Processed environmental indicators",
+              "columns": [
+                "Group or location",
+                "Sample count",
+                "Indicator and unit",
+                "Variation or uncertainty"
+              ],
+              "rows": [
+                [
+                  "[ ]",
+                  "[ ]",
+                  "[ ]",
+                  "[ ]"
+                ],
+                [
+                  "[ ]",
+                  "[ ]",
+                  "[ ]",
+                  "[ ]"
+                ]
+              ]
+            },
+            {
+              "type": "figure",
+              "caption": "Figure 1. [Insert a graph, map or other visual showing the key comparison. Caption units, scale and source as appropriate.]",
+              "placeholder": "[Insert your own figure here]"
+            },
+            {
+              "type": "heading",
+              "id": "heading-7",
+              "level": 1,
+              "text": "5. Analysis and conclusion"
+            },
+            {
+              "type": "paragraph",
+              "text": "The largest [pattern or difference] is [specific supported comparison]. [Explain variation, bias, reliability, validity or uncertainty relevant to this result.] [Environmental process or systems relationship] provides a plausible explanation because [reason and source]. The evidence supports [direct answer to the research question] for [scope], with [qualification]."
+            },
+            {
+              "type": "heading",
+              "id": "heading-8",
+              "level": 1,
+              "text": "6. Evaluation"
+            },
+            {
+              "type": "paragraph",
+              "text": "[Specific weakness or limitation] affects [result or conclusion] by [mechanism and relative importance]. I would improve this by [realistic change and why it addresses the problem]. The remaining question is [question arising from the investigation]. Answering it using [additional evidence] would [explain how this could change or strengthen the conclusion]."
+            },
+            {
+              "type": "table",
+              "caption": "Table 4. Evaluation",
+              "columns": [
+                "Weakness or limitation",
+                "Effect on conclusion",
+                "Feasible improvement",
+                "Why it addresses the issue"
+              ],
+              "rows": [
+                [
+                  "[ ]",
+                  "[ ]",
+                  "[ ]",
+                  "[ ]"
+                ],
+                [
+                  "[ ]",
+                  "[ ]",
+                  "[ ]",
+                  "[ ]"
+                ]
+              ]
+            },
+            {
+              "type": "heading",
+              "id": "heading-9",
+              "level": 1,
+              "text": "References"
+            },
+            {
+              "type": "paragraph",
+              "text": "[Add sources for the issue, strategy and perspectives, method, datasets and figures.]"
+            }
+          ],
+          "sources": [
+            {
+              "title": "IB Environmental systems and societies guide, first assessment 2026, internal assessment",
+              "url": "https://www.ibo.org/globalassets/new-structure/university-admission/pdfs/subject-guides/environmental-systems-societies-guide.pdf#page=122"
+            },
+            {
+              "title": "IB examiner instructions for ESS",
+              "url": "https://ibpublishing.ibo.org/exinst/apps/exinst/index.html?chapter=5&doc=EX_instructions_2026_e&part=11"
+            },
+            {
+              "title": "My PYTR Class ESS IA report template",
+              "url": "https://mypytrclass.com/wp-content/uploads/2025/05/ess-ia-report-template.pdf"
+            },
+            {
+              "title": "Mr. Kremer’s criterion-based ESS IA teaching materials",
+              "url": "https://mrkremerscience.com/new-ess/new-ess-internal-assessment/"
+            }
+          ]
+        }
+      },
+      "citation": {
+        "title": "EduNinja ESS IA Writing Template",
+        "publisher": "EduNinja",
+        "canonicalUrl": "https://eduninja.net/ib/ess/ia-planner",
+        "packageVersion": "1.1.0",
+        "reviewedOn": "2026-12-04"
+      }
+    }
+  ],
+  "releaseVersion": "1.1.0",
+  "reviewedOn": "2026-12-04"
+}

@@ -1,0 +1,414 @@
+{
+  "schemaVersion": 1,
+  "version": "1.0.0",
+  "reviewedOn": "2026-12-04",
+  "publisher": "EduNinja",
+  "license": {
+    "id": "CC-BY-NC-4.0",
+    "url": "https://creativecommons.org/licenses/by-nc/4.0/"
+  },
+  "onlinePlanner": "https://eduninja.net/ib/ia-planner",
+  "boards": [
+    {
+      "subject": "Chemistry",
+      "edition": "first-2025",
+      "scope": "SL and HL scientific investigation. The board includes school-lab measurements and published datasets with a chemical mechanism or equilibrium at the centre.",
+      "caveats": [
+        "Have your school approve chemicals, instrumentation, personal protection and disposal. Use supervised, small-scale methods and school-approved reagents.",
+        "Pilot the lowest and highest planned conditions. Check that the observed effect can be separated from instrument precision, reagent blanks and sample interference.",
+        "For a database investigation, record the data release, units, filter choices and provenance. Derived values are useful as references when their assumptions are explicit."
+      ],
+      "sources": [
+        {
+          "id": "chem-guide",
+          "kind": "official",
+          "title": "IB Chemistry guide, scientific investigation",
+          "url": "https://ibo.org/globalassets/new-structure/university-admission/pdfs/subject-guides/chemistry-guide.pdf#page=79",
+          "note": "Assessment model, feasibility guidance and quantitative evidence requirements."
+        },
+        {
+          "id": "chem-pilot",
+          "kind": "community",
+          "title": "Reddit Chemistry IA feasibility discussion",
+          "url": "https://www.reddit.com/r/IBO/comments/1s28gpv/chem_ia_topic_advise/",
+          "note": "Shows students weighing conductivity and kinetic topics against the available equipment and pilot range."
+        },
+        {
+          "id": "chem-equipment",
+          "kind": "community",
+          "title": "Reddit Chemistry IA selection with basic supplies",
+          "url": "https://www.reddit.com/r/IBO/comments/1p4sb40/chemistry_ia_topic/",
+          "note": "Shows why specific measurements and materials matter when equipment is limited."
+        },
+        {
+          "id": "chem-examples",
+          "kind": "example",
+          "title": "Ms Mohoruk's Chemistry IA student example collection",
+          "url": "https://sites.google.com/view/ms-mohoruk/home/labs-and-ias/2016-example-ias",
+          "note": "School-hosted examples cover redox titration, surface tension, polarimetry and databases under earlier courses."
+        },
+        {
+          "id": "chem-dcpip",
+          "kind": "data",
+          "title": "Royal Society of Chemistry vitamin C and DCPIP measurement resource",
+          "url": "https://assets.ctfassets.net/pc40tpn1u6ef/file-114191/0b3ae2c95cddea7e63a2810a7f148cb3/Take_your_medicine_activity#page=3",
+          "note": "Educational method context for measuring ascorbic-acid equivalents with a redox indicator."
+        },
+        {
+          "id": "usgs-cl",
+          "kind": "data",
+          "title": "USGS observed conductance and chloride release",
+          "url": "https://www.usgs.gov/data/discrete-and-high-frequency-chloride-cl-and-specific-conductance-sc-data-sets-and-cl-sc",
+          "note": "Use the discrete paired observations among the download choices, excluding conductance-derived predictions."
+        },
+        {
+          "id": "nist-fluid",
+          "kind": "data",
+          "title": "NIST Chemistry WebBook fluid-property tables",
+          "url": "https://webbook.nist.gov/chemistry/fluid/",
+          "note": "Supports exporting saturation properties by temperature, including pressure and phase-specific values."
+        },
+        {
+          "id": "nist-guide",
+          "kind": "data",
+          "title": "NIST Chemistry WebBook dataset guide",
+          "url": "https://webbook.nist.gov/chemistry/guide/",
+          "note": "Defines thermochemical and Henry's-law entries and their available range and conventions."
+        }
+      ],
+      "topics": [
+        {
+          "id": "vitamin-c-storage",
+          "title": "Air exposure and vitamin C retention",
+          "kind": "common",
+          "pick": true,
+          "question": "How does the headspace volume above a standard ascorbic-acid solution influence retained ascorbic-acid equivalents after a fixed storage time?",
+          "access": "School lab, DCPIP or approved redox titration setup",
+          "data": "Blank-corrected titre after storage and a same-day standard plus an unaged control.",
+          "analysis": "Calculate retained equivalents and compare against initial concentration and measurement spread.",
+          "check": "Start with a colourless standard solution so the endpoint can be seen and do not infer oxygen consumption directly from titre.",
+          "sourceIds": [
+            "chem-examples",
+            "chem-dcpip"
+          ],
+          "variants": [
+            "In the same system, compare dark storage with a fixed light exposure while holding temperature constant."
+          ]
+        },
+        {
+          "id": "antacid-particle",
+          "title": "Antacid particle size and acid neutralised",
+          "kind": "common",
+          "pick": false,
+          "question": "At a fixed contact time, how does particle size of one calcium carbonate antacid affect the amount of acid neutralised per gram?",
+          "access": "School-approved dilute reagents, burette, sieve and one antacid formulation",
+          "data": "Blank-corrected back titration after matched contact times.",
+          "analysis": "Use stoichiometry to determine the acid neutralised and distinguish rate-related differences from eventual capacity.",
+          "check": "Prevent particles remaining in solution from continuing to react during the back titration and pilot times before complete neutralisation.",
+          "sourceIds": []
+        },
+        {
+          "id": "acetate-buffer",
+          "title": "Buffer ratio and resistance to acid",
+          "kind": "common",
+          "pick": true,
+          "question": "How does the starting acetate-to-acetic-acid ratio at fixed total concentration affect the local buffer capacity against added acid?",
+          "access": "School pH probe, buffers prepared from approved solutions and dilution equipment",
+          "data": "pH before and after small measured acid additions to the buffers.",
+          "analysis": "Compute local capacity per volume and compare patterns with buffer-equilibrium predictions.",
+          "check": "Calibrate the probe and define the same increment for each buffer so volume change and mixing do not swamp the effect.",
+          "sourceIds": []
+        },
+        {
+          "id": "vinegar-dilution",
+          "title": "Weak-acid ionisation across a dilution series",
+          "kind": "common",
+          "pick": false,
+          "question": "How well does the simple weak-acid approximation predict pH across a dilution series of a laboratory acetic-acid standard?",
+          "access": "School pH probe, dilution glassware and dilute acetic-acid standard",
+          "data": "Replicate pH values and independently prepared solution concentrations.",
+          "analysis": "Compare inferred dissociation estimates with exact and approximate equilibrium models.",
+          "check": "Avoid very dilute points unless the probe resolves them reproducibly and blank water effects have been assessed.",
+          "sourceIds": []
+        },
+        {
+          "id": "neutralisation-enthalpy",
+          "title": "Weak versus strong acid neutralisation by calorimetry",
+          "kind": "common",
+          "pick": false,
+          "question": "How does the acetic-acid fraction in a fixed total acid amount alter apparent molar heat of neutralisation by a common base?",
+          "access": "School calorimeter and teacher-approved dilute acid and base solutions",
+          "data": "Temperature–time curves, matched blank corrections and measured reactant amounts.",
+          "analysis": "Estimate temperature rise after heat-loss correction and compare molar enthalpies across mixture fractions.",
+          "check": "Pilot whether the contrast exceeds heat loss and temperature resolution before relying on a quantitative trend.",
+          "sourceIds": [
+            "chem-examples"
+          ]
+        },
+        {
+          "id": "effervescent-rate",
+          "title": "Temperature and the rate of carbon dioxide release",
+          "kind": "common",
+          "pick": false,
+          "question": "How does water temperature change the early mass-loss rate of one effervescent formulation?",
+          "access": "Open vessel, balance, temperature probe and one tablet formulation",
+          "data": "Time series of mass loss, with an evaporation blank at each temperature.",
+          "analysis": "Compare early slopes and discuss whether the temperature effect reflects gas evolution, gas solubility or both.",
+          "check": "Demonstrate that splashing, evaporation and dissolved gas do not dominate the recorded mass change.",
+          "sourceIds": [
+            "chem-pilot"
+          ],
+          "variants": [
+            "In the same system, vary exposed tablet area at a fixed temperature."
+          ]
+        },
+        {
+          "id": "hydrogen-carbonate-degassing",
+          "title": "Carbonate equilibrium in opened sparkling water",
+          "kind": "less-common",
+          "pick": false,
+          "question": "How does exposed liquid surface area affect pH recovery in aliquots of one freshly opened unflavoured sparkling water?",
+          "access": "Calibrated pH meter, geometrically controlled vessels and one batch of sparkling water",
+          "data": "pH readings over time, including an equilibrated control.",
+          "analysis": "Compare initial rates of pH change and relate them to carbon dioxide escape and carbonate speciation.",
+          "check": "Open samples together and treat pH as an indirect equilibrium response rather than as a direct mass-loss measurement.",
+          "sourceIds": []
+        },
+        {
+          "id": "chloride-lab",
+          "title": "Conductivity and molar conductivity of salt solutions",
+          "kind": "common",
+          "pick": false,
+          "question": "How does molar conductivity change with concentration for one strong electrolyte at a constant temperature?",
+          "access": "School conductivity probe, glassware and dilute salt standard",
+          "data": "Blank-corrected conductivity and independently prepared molar concentrations.",
+          "analysis": "Calculate molar conductivity and examine the dilute trend against square root of concentration.",
+          "check": "Confirm resolution at the low end and avoid a range where solution temperature drifts during the measurement.",
+          "sourceIds": [
+            "chem-pilot"
+          ]
+        },
+        {
+          "id": "chloride-field-transfer",
+          "title": "Can one stream calibrate conductivity for another?",
+          "kind": "less-common",
+          "pick": true,
+          "question": "How well does a chloride–conductance regression from one USGS stream predict independently measured chloride at a neighbouring station?",
+          "access": "USGS discrete paired measurements and spreadsheet",
+          "data": "Paired observed chloride concentration and specific conductance by station and date.",
+          "analysis": "Fit on one station only, assess prediction error at the other, and inspect residuals by season.",
+          "check": "Exclude estimated chloride derived from conductance and choose overlapping concentration ranges before fitting.",
+          "sourceIds": [
+            "usgs-cl"
+          ]
+        },
+        {
+          "id": "edta-hardness",
+          "title": "Boiling and temporary water hardness",
+          "kind": "common",
+          "pick": false,
+          "question": "How does boiling duration affect measurable hardness in aliquots of one hard water source?",
+          "access": "Supervised school lab, approved EDTA hardness titration and repeat aliquots",
+          "data": "Titration-derived calcium carbonate equivalents before and after boiling, corrected for water loss.",
+          "analysis": "Compare hardness removal across times while discussing carbonate equilibria and selective precipitation.",
+          "check": "Restore the starting volume after cooling, separate solids consistently and pilot endpoint precision.",
+          "sourceIds": []
+        },
+        {
+          "id": "kelvin-kcl",
+          "title": "Solubility curve for potassium chloride",
+          "kind": "common",
+          "pick": false,
+          "question": "How does temperature affect the solubility of potassium chloride in water across the available school range?",
+          "access": "Supervised warm water bath, balance and approved school method",
+          "data": "Equilibrated, clear aliquot concentration and temperature with replicate preparations.",
+          "analysis": "Fit a solubility curve and evaluate agreement against a cited reference with a consistent mass basis.",
+          "check": "Avoid entrained crystals and verify temperature and equilibrium before sampling.",
+          "sourceIds": []
+        },
+        {
+          "id": "galvanic-concentration",
+          "title": "Ion concentration and a galvanic-cell potential",
+          "kind": "common",
+          "pick": false,
+          "question": "How does one half-cell ion concentration affect open-circuit potential with the other half-cell held constant?",
+          "access": "Teacher-approved low-voltage galvanic cell, high-impedance voltmeter and approved dilute solutions",
+          "data": "Stable open-circuit voltage across a range of measured concentrations.",
+          "analysis": "Compare voltage against log of the reaction quotient and discuss deviations from ideal activities.",
+          "check": "Check voltage drift and use a controlled salt bridge with school-approved disposal of metal-containing mixtures.",
+          "sourceIds": [
+            "chem-pilot"
+          ]
+        },
+        {
+          "id": "steel-corrode",
+          "title": "Salinity and visible corrosion of one steel alloy",
+          "kind": "common",
+          "pick": false,
+          "question": "How does dissolved sodium chloride affect the fraction of a steel coupon covered by visible corrosion over a fixed time?",
+          "access": "Teacher-approved steel coupons, salt solutions and fixed camera",
+          "data": "Time-stamped images with consistent segmentation of visible corroded area.",
+          "analysis": "Compare coverage curves and explain the role of electrolyte conductivity and oxygen access.",
+          "check": "Treat image coverage as a surface outcome rather than total material lost, and use the same preparation for all coupons.",
+          "sourceIds": [
+            "chem-equipment"
+          ]
+        },
+        {
+          "id": "indicator-calibration",
+          "title": "Spectrum-based calibration of a plant indicator",
+          "kind": "common",
+          "pick": false,
+          "question": "Can a ratio of two colour channels from one anthocyanin extract distinguish adjacent pH values within a chosen range?",
+          "access": "School-approved buffer standards, colourimeter or fixed-light camera",
+          "data": "Colour-channel ratios or two-wavelength absorbance across buffer standards and validation samples.",
+          "analysis": "Build a calibration curve, estimate uncertainty on held-out standards and discuss the pigment's acid–base equilibria.",
+          "check": "Standardise extract concentration and light setting and exclude intervals where the response is not distinguishable.",
+          "sourceIds": [
+            "chem-equipment"
+          ]
+        },
+        {
+          "id": "dye-adsorption",
+          "title": "Dye removal and the amount of activated carbon",
+          "kind": "less-common",
+          "pick": true,
+          "question": "How does the mass of food-contact activated carbon affect equilibrium removal of a single aqueous food dye?",
+          "access": "School laboratory, approved granular carbon, single dye and colourimeter",
+          "data": "Calibration samples, filtered equilibrium absorbance and untreated controls.",
+          "analysis": "Estimate solution concentration and dye removed per gram, reporting both removal and mass-normalised uptake.",
+          "check": "Check equilibrium time in a pilot and use a filtration blank to control scatter from residual carbon.",
+          "sourceIds": []
+        },
+        {
+          "id": "surfactant-micelles",
+          "title": "Detecting micelle formation using surface-tension data",
+          "kind": "less-common",
+          "pick": true,
+          "question": "What concentration range marks the breakpoint in surface tension for one teacher-approved pure surfactant?",
+          "access": "Approved dilute single-surfactant solution and school surface-tension apparatus",
+          "data": "Repeated tension readings across logarithmically spaced concentrations at one temperature.",
+          "analysis": "Use a segmented comparison to estimate the breakpoint and report its uncertainty.",
+          "check": "Avoid formulated detergents with unknown mixtures and verify that reference blanks detect contamination.",
+          "sourceIds": [
+            "chem-examples",
+            "chem-equipment"
+          ]
+        },
+        {
+          "id": "capillary-viscosity",
+          "title": "Temperature and flow resistance of a standard liquid",
+          "kind": "less-common",
+          "pick": false,
+          "question": "How does temperature change the apparent viscosity of one glycerol–water mixture measured with a capillary viscometer?",
+          "access": "School viscometer, calibrated reference liquid and warm water bath",
+          "data": "Flow times and independent density estimates across controlled temperatures.",
+          "analysis": "Compute relative viscosity and inspect an Arrhenius-style plot over the tested interval.",
+          "check": "Avoid mixtures absorbing ambient moisture and ensure the sample equilibrates before timing.",
+          "sourceIds": [
+            "nist-fluid"
+          ]
+        },
+        {
+          "id": "paper-rf",
+          "title": "Solvent composition and dye separation on paper",
+          "kind": "less-common",
+          "pick": false,
+          "question": "How does the fraction of approved alcohol in an aqueous mobile phase change the separation of two food dyes on the same paper?",
+          "access": "School-approved chromatography solvents, chamber and two dye standards",
+          "data": "Spot and solvent-front distances with separate runs at each composition.",
+          "analysis": "Compare Rf values and separation, interpreting results through solute affinity for the two phases.",
+          "check": "Check that the spots do not streak or overlap and use school supervision for any flammable solvents.",
+          "sourceIds": []
+        },
+        {
+          "id": "alginate-gels",
+          "title": "Calcium concentration and swelling of alginate gels",
+          "kind": "less-common",
+          "pick": false,
+          "question": "How does calcium concentration during preparation affect water uptake of comparable alginate gel beads?",
+          "access": "Food-grade alginate, teacher-approved calcium solution, balance and size guide",
+          "data": "Mass change after a fixed soak and independent bead-size and starting-mass records.",
+          "analysis": "Compare normalised uptake and discuss the association between ionic crosslinking and swelling.",
+          "check": "Use a consistent blotting rule and separate bead batches rather than treating beads from one batch as independent preparations.",
+          "sourceIds": []
+        },
+        {
+          "id": "phosphate-colorimetry",
+          "title": "Can dilution remove a matrix effect in phosphate colourimetry?",
+          "kind": "less-common",
+          "pick": false,
+          "question": "How does diluting one standard-spiked water sample affect the recovery of dissolved reactive phosphorus from a school test kit?",
+          "access": "School-approved phosphate colourimetry kit, low-phosphate matrix and known standard",
+          "data": "Blank, calibration, unspiked and spiked absorbance with replicate dilution levels.",
+          "analysis": "Compare spike recovery against expected values to identify a workable matrix dilution.",
+          "check": "Use a kit approved for independent absorbance measurements, stay within its linear range and match measurement timing.",
+          "sourceIds": []
+        },
+        {
+          "id": "polarimetry",
+          "title": "Composition and optical rotation in mixed sugars",
+          "kind": "less-common",
+          "pick": false,
+          "question": "How does the glucose fraction in a fructose–glucose mixture at fixed total concentration change optical rotation?",
+          "access": "School polarimeter and known sugar standards",
+          "data": "Replicate rotation angles at matched path length, wavelength and total concentration.",
+          "analysis": "Compare observations with an additive optical-rotation model and inspect residuals for systematic departure.",
+          "check": "Allow glucose to reach a stable reading and use a path length that resolves the change across the range.",
+          "sourceIds": [
+            "chem-examples"
+          ]
+        },
+        {
+          "id": "vapor-pressure",
+          "title": "Where a constant enthalpy approximates water vaporisation",
+          "kind": "less-common",
+          "pick": true,
+          "question": "Across two temperature windows, how much does a constant-enthalpy model deviate from the evaluated saturation-pressure curve for water?",
+          "access": "NIST saturation data and spreadsheet",
+          "data": "Temperature and saturation pressure in a documented pair of windows.",
+          "analysis": "Fit ln pressure against inverse temperature and compare inferred local enthalpies and prediction errors.",
+          "check": "Identify that the downloadable table contains evaluated reference values and avoid counting neighbouring computed points as independent measurements.",
+          "sourceIds": [
+            "nist-fluid",
+            "nist-guide"
+          ]
+        },
+        {
+          "id": "henry-temperature",
+          "title": "Temperature sensitivity of gas solubility",
+          "kind": "less-common",
+          "pick": false,
+          "question": "How do temperature dependences of dissolved oxygen and nitrogen compare in compatible Henry-law data for pure water?",
+          "access": "NIST compound records, data provenance and spreadsheet",
+          "data": "Published Henry solubility coefficients and temperature-dependence parameters with units and references.",
+          "analysis": "Compare dimensionally consistent predicted changes over the shared valid range and discuss uncertainty between source series.",
+          "check": "Confirm matched conventions and usable parameter coverage before selecting gases, and identify results as comparisons of published models.",
+          "sourceIds": [
+            "nist-guide"
+          ]
+        },
+        {
+          "id": "emulsion-stability",
+          "title": "Ionic strength and a model food emulsion",
+          "kind": "less-common",
+          "pick": false,
+          "question": "How does salt concentration affect the separation rate of a fixed oil–water emulsion stabilised by one food-grade emulsifier?",
+          "access": "Kitchen-safe model ingredients, school balance and fixed camera",
+          "data": "Layer height over time in replicate preparations at each concentration.",
+          "analysis": "Compare separation rates and discuss how ionic strength may affect interfacial stabilisation.",
+          "check": "Keep mixing energy, phase ratio and emulsifier concentration fixed, and check whether visible creaming is reversible.",
+          "sourceIds": []
+        }
+      ],
+      "id": "chemistry",
+      "assessment": "Chemistry (2025)",
+      "relatedPlannerPages": [
+        {
+          "label": "Chemistry",
+          "url": "https://eduninja.net/ib/chemistry/ia-planner"
+        }
+      ]
+    }
+  ]
+}
